@@ -1,0 +1,6192 @@
+{
+ "_about": {
+  "desc": "中文模式译名表：中国大陆足球媒体通行译名；冷门球员按新华社《世界人名翻译大辞典》音译。zh=中文名，short=球队简称(≤4汉字)，en=规范英文展示写法，conf=high确定通行/mid有来源佐证或按规则音译/low无中文来源纯音译。键与 data/events.json/matches.json 原样写法一致。",
+  "generated": "2026-12-06",
+  "country": "用户 2026-12-06：球场一行写「球场，国家+城市」（卢赛尔体育场，卡塔尔卢赛尔）。countries = {键: {zh, en}}；cities.<城市>.country = 国家键；同名城市在两个国家的（Córdoba：西班牙 / 阿根廷）在 stadiums.<球场>.country 里覆盖；matches.json 里没有 city 的青年赛/奥运球场在 stadiums.<球场>.city = {zh, en} 里补城市。英格兰、苏格兰按足球习惯分开写。"
+ },
+ "teams": {
+  "AC Milan": {
+   "zh": "AC米兰",
+   "short": "米兰",
+   "en": "AC Milan",
+   "conf": "high",
+   "es": "Milan",
+   "zh_br": "AC|米兰"
+  },
+  "AD Ceuta": {
+   "zh": "休达",
+   "en": "AD Ceuta",
+   "conf": "mid",
+   "es": "Ceuta"
+  },
+  "APOEL": {
+   "zh": "希腊人竞技",
+   "en": "APOEL",
+   "conf": "high",
+   "zh_br": "希腊人|竞技"
+  },
+  "Ajaccio": {
+   "zh": "阿雅克肖",
+   "en": "Ajaccio",
+   "conf": "high"
+  },
+  "Ajax": {
+   "zh": "阿贾克斯",
+   "en": "Ajax",
+   "conf": "high"
+  },
+  "Al Ahly": {
+   "zh": "开罗国民",
+   "en": "Al Ahly",
+   "conf": "high",
+   "zh_br": "开罗|国民"
+  },
+  "Al-Sadd SC": {
+   "zh": "萨德",
+   "en": "Al Sadd",
+   "conf": "high"
+  },
+  "Alaves": {
+   "zh": "阿拉维斯",
+   "en": "Alavés",
+   "conf": "high"
+  },
+  "Albacete Balompie": {
+   "zh": "阿尔巴塞特",
+   "en": "Albacete Balompié",
+   "conf": "high",
+   "es": "Albacete"
+  },
+  "Almeria": {
+   "zh": "阿尔梅里亚",
+   "en": "Almería",
+   "conf": "high"
+  },
+  "Angers": {
+   "zh": "昂热",
+   "en": "Angers",
+   "conf": "high"
+  },
+  "Arsenal": {
+   "zh": "阿森纳",
+   "en": "Arsenal",
+   "conf": "high"
+  },
+  "Athletic Bilbao": {
+   "zh": "毕尔巴鄂竞技",
+   "short": "毕巴",
+   "en": "Athletic Bilbao",
+   "conf": "high",
+   "es": "Athletic Club",
+   "zh_br": "毕尔巴鄂|竞技"
+  },
+  "Atlanta United": {
+   "zh": "亚特兰大联",
+   "en": "Atlanta United",
+   "conf": "high"
+  },
+  "Atlante F.C.": {
+   "zh": "亚特兰特",
+   "en": "Atlante",
+   "conf": "high"
+  },
+  "Atlas": {
+   "zh": "阿特拉斯",
+   "en": "Atlas",
+   "conf": "high"
+  },
+  "Atletico Madrid": {
+   "zh": "马德里竞技",
+   "short": "马竞",
+   "en": "Atlético Madrid",
+   "conf": "high",
+   "es": "Atlético de Madrid",
+   "es_short": "Atlético",
+   "zh_br": "马德里|竞技"
+  },
+  "Austin": {
+   "zh": "奥斯汀",
+   "en": "Austin FC",
+   "conf": "high",
+   "es": "Austin"
+  },
+  "Auxerre": {
+   "zh": "欧塞尔",
+   "en": "Auxerre",
+   "conf": "high"
+  },
+  "BATE Borisov": {
+   "zh": "巴特鲍里索夫",
+   "short": "巴特",
+   "en": "BATE Borisov",
+   "conf": "high",
+   "zh_br": "巴特|鲍里索夫"
+  },
+  "Bayer Leverkusen": {
+   "zh": "勒沃库森",
+   "en": "Bayer Leverkusen",
+   "conf": "high",
+   "es_short": "Leverkusen"
+  },
+  "Bayern Munich": {
+   "zh": "拜仁慕尼黑",
+   "short": "拜仁",
+   "en": "Bayern Munich",
+   "conf": "high",
+   "es": "Bayern Múnich",
+   "zh_br": "拜仁|慕尼黑"
+  },
+  "Benfica": {
+   "zh": "本菲卡",
+   "en": "Benfica",
+   "conf": "high"
+  },
+  "Benidorm": {
+   "zh": "贝尼多姆",
+   "en": "Benidorm CF",
+   "conf": "mid",
+   "es": "Benidorm"
+  },
+  "Bordeaux": {
+   "zh": "波尔多",
+   "en": "Bordeaux",
+   "conf": "high",
+   "es": "Burdeos"
+  },
+  "Borussia Dortmund": {
+   "zh": "多特蒙德",
+   "short": "多特",
+   "en": "Borussia Dortmund",
+   "conf": "high",
+   "es_short": "Dortmund"
+  },
+  "Borussia Monchengladbach": {
+   "zh": "门兴格拉德巴赫",
+   "short": "门兴",
+   "en": "Borussia Mönchengladbach",
+   "conf": "high",
+   "es_short": "M'gladbach",
+   "zh_br": "门兴|格拉德巴赫"
+  },
+  "Brest": {
+   "zh": "布雷斯特",
+   "en": "Brest",
+   "conf": "high"
+  },
+  "Cadiz": {
+   "zh": "加的斯",
+   "en": "Cádiz",
+   "conf": "high"
+  },
+  "Cavalier": {
+   "zh": "卡瓦利尔",
+   "en": "Cavalier FC",
+   "conf": "mid",
+   "es": "Cavalier"
+  },
+  "Celta Vigo": {
+   "zh": "塞尔塔",
+   "en": "Celta Vigo",
+   "conf": "high",
+   "es": "Celta de Vigo",
+   "es_short": "Celta"
+  },
+  "Celtic": {
+   "zh": "凯尔特人",
+   "en": "Celtic",
+   "conf": "high"
+  },
+  "Charlotte FC": {
+   "zh": "夏洛特",
+   "en": "Charlotte FC",
+   "conf": "high",
+   "es": "Charlotte"
+  },
+  "Chelsea": {
+   "zh": "切尔西",
+   "en": "Chelsea",
+   "conf": "high"
+  },
+  "Chicago Fire": {
+   "zh": "芝加哥火焰",
+   "en": "Chicago Fire",
+   "conf": "high",
+   "zh_br": "芝加哥|火焰"
+  },
+  "Clermont Foot": {
+   "zh": "克莱蒙",
+   "en": "Clermont Foot",
+   "conf": "high",
+   "es": "Clermont"
+  },
+  "Club Brugge": {
+   "zh": "布鲁日",
+   "en": "Club Brugge",
+   "conf": "high",
+   "es": "Brujas"
+  },
+  "Colorado Rapids": {
+   "zh": "科罗拉多急流",
+   "short": "科罗拉多",
+   "en": "Colorado Rapids",
+   "conf": "high",
+   "zh_br": "科罗拉多|急流"
+  },
+  "Columbus": {
+   "zh": "哥伦布机员",
+   "en": "Columbus Crew",
+   "conf": "high",
+   "zh_br": "哥伦布|机员"
+  },
+  "Cordoba": {
+   "zh": "科尔多瓦",
+   "en": "Córdoba",
+   "conf": "high"
+  },
+  "Cruz Azul": {
+   "zh": "蓝十字",
+   "en": "Cruz Azul",
+   "conf": "high"
+  },
+  "Cultural Leonesa": {
+   "zh": "莱昂文化",
+   "en": "Cultural Leonesa",
+   "conf": "mid",
+   "zh_br": "莱昂|文化"
+  },
+  "DC United": {
+   "zh": "华盛顿特区联",
+   "en": "D.C. United",
+   "conf": "high"
+  },
+  "Deportivo La Coruna": {
+   "zh": "拉科鲁尼亚",
+   "short": "拉科",
+   "en": "Deportivo La Coruña",
+   "conf": "high",
+   "es": "Deportivo de La Coruña",
+   "es_short": "Deportivo"
+  },
+  "Dynamo Kyiv": {
+   "zh": "基辅迪纳摩",
+   "short": "基辅",
+   "en": "Dynamo Kyiv",
+   "conf": "high",
+   "es": "Dinamo de Kiev",
+   "es_short": "Dinamo Kiev",
+   "zh_br": "基辅|迪纳摩"
+  },
+  "Eibar": {
+   "zh": "埃瓦尔",
+   "en": "Eibar",
+   "conf": "high"
+  },
+  "Elche": {
+   "zh": "埃尔切",
+   "en": "Elche",
+   "conf": "high"
+  },
+  "Espanyol": {
+   "zh": "西班牙人",
+   "en": "Espanyol",
+   "conf": "high"
+  },
+  "Estudiantes": {
+   "zh": "拉普拉塔大学生",
+   "short": "大学生",
+   "en": "Estudiantes de La Plata",
+   "conf": "high",
+   "es_short": "Estudiantes",
+   "zh_br": "拉普拉塔|大学生"
+  },
+  "FC Basel": {
+   "zh": "巴塞尔",
+   "en": "FC Basel",
+   "conf": "high",
+   "es": "Basilea"
+  },
+  "FC Cincinnati": {
+   "zh": "辛辛那提",
+   "en": "FC Cincinnati",
+   "conf": "high",
+   "es": "Cincinnati"
+  },
+  "FC Copenhagen": {
+   "zh": "哥本哈根",
+   "en": "FC Copenhagen",
+   "conf": "high",
+   "es": "Copenhague"
+  },
+  "FC Dallas": {
+   "zh": "达拉斯",
+   "en": "FC Dallas",
+   "conf": "high",
+   "es": "Dallas"
+  },
+  "FC Porto": {
+   "zh": "波尔图",
+   "en": "FC Porto",
+   "conf": "high",
+   "es": "Oporto"
+  },
+  "Ferencvaros": {
+   "zh": "费伦茨瓦罗斯",
+   "en": "Ferencváros",
+   "conf": "high"
+  },
+  "Getafe": {
+   "zh": "赫塔费",
+   "en": "Getafe",
+   "conf": "high"
+  },
+  "Gimnastic": {
+   "zh": "塔拉戈纳体操",
+   "short": "塔拉戈纳",
+   "en": "Gimnàstic de Tarragona",
+   "conf": "high",
+   "es_short": "Gimnàstic",
+   "zh_br": "塔拉戈纳|体操"
+  },
+  "Girona": {
+   "zh": "赫罗纳",
+   "en": "Girona",
+   "conf": "high"
+  },
+  "Glasgow Rangers": {
+   "zh": "格拉斯哥流浪者",
+   "short": "流浪者",
+   "en": "Rangers",
+   "conf": "high",
+   "zh_br": "格拉斯哥|流浪者"
+  },
+  "Granada": {
+   "zh": "格拉纳达",
+   "en": "Granada",
+   "conf": "high"
+  },
+  "Hercules": {
+   "zh": "大力神",
+   "en": "Hércules",
+   "conf": "mid"
+  },
+  "Huelva": {
+   "zh": "韦尔瓦",
+   "en": "Recreativo de Huelva",
+   "conf": "high",
+   "es_short": "Recreativo"
+  },
+  "Huesca": {
+   "zh": "韦斯卡",
+   "en": "Huesca",
+   "conf": "high"
+  },
+  "Inter Milan": {
+   "zh": "国际米兰",
+   "short": "国米",
+   "en": "Inter Milan",
+   "conf": "high",
+   "es": "Inter de Milán",
+   "es_short": "Inter",
+   "zh_br": "国际|米兰"
+  },
+  "Juventus": {
+   "zh": "尤文图斯",
+   "short": "尤文",
+   "en": "Juventus",
+   "conf": "high"
+  },
+  "LA Galaxy": {
+   "zh": "洛杉矶银河",
+   "en": "LA Galaxy",
+   "conf": "high",
+   "zh_br": "洛杉矶|银河"
+  },
+  "LAFC": {
+   "zh": "洛杉矶FC",
+   "en": "Los Angeles FC",
+   "conf": "high",
+   "zh_br": "洛杉矶|FC"
+  },
+  "Las Palmas": {
+   "zh": "拉斯帕尔马斯",
+   "en": "Las Palmas",
+   "conf": "high",
+   "zh_br": "拉斯|帕尔马斯"
+  },
+  "Leganes": {
+   "zh": "莱加内斯",
+   "en": "Leganés",
+   "conf": "high"
+  },
+  "Lens": {
+   "zh": "朗斯",
+   "en": "Lens",
+   "conf": "high"
+  },
+  "Leon": {
+   "zh": "莱昂",
+   "en": "Club León",
+   "conf": "high",
+   "es": "León"
+  },
+  "Levante": {
+   "zh": "莱万特",
+   "en": "Levante",
+   "conf": "high"
+  },
+  "Lille": {
+   "zh": "里尔",
+   "en": "Lille",
+   "conf": "high"
+  },
+  "Liverpool": {
+   "zh": "利物浦",
+   "en": "Liverpool",
+   "conf": "high"
+  },
+  "Lorient": {
+   "zh": "洛里昂",
+   "en": "Lorient",
+   "conf": "high"
+  },
+  "Lyon": {
+   "zh": "里昂",
+   "en": "Lyon",
+   "conf": "high",
+   "es": "Olympique de Lyon",
+   "es_short": "Lyon"
+  },
+  "Maccabi Haifa": {
+   "zh": "海法马卡比",
+   "en": "Maccabi Haifa",
+   "conf": "high",
+   "zh_br": "海法|马卡比"
+  },
+  "Malaga": {
+   "zh": "马拉加",
+   "en": "Málaga",
+   "conf": "high"
+  },
+  "Mallorca": {
+   "zh": "马略卡",
+   "en": "Mallorca",
+   "conf": "high"
+  },
+  "Manchester City": {
+   "zh": "曼城",
+   "en": "Manchester City",
+   "conf": "high",
+   "es_short": "Man. City"
+  },
+  "Manchester United": {
+   "zh": "曼联",
+   "en": "Manchester United",
+   "conf": "high",
+   "es_short": "Man. United"
+  },
+  "Marseille": {
+   "zh": "马赛",
+   "en": "Marseille",
+   "conf": "high",
+   "es": "Olympique de Marsella",
+   "es_short": "Marsella"
+  },
+  "Metz": {
+   "zh": "梅斯",
+   "en": "Metz",
+   "conf": "high"
+  },
+  "Minnesota": {
+   "zh": "明尼苏达联",
+   "en": "Minnesota United",
+   "conf": "high"
+  },
+  "Monaco": {
+   "zh": "摩纳哥",
+   "en": "Monaco",
+   "conf": "high",
+   "es": "Mónaco"
+  },
+  "Monterrey": {
+   "zh": "蒙特雷",
+   "en": "Monterrey",
+   "conf": "high"
+  },
+  "Montpellier": {
+   "zh": "蒙彼利埃",
+   "en": "Montpellier",
+   "conf": "high"
+  },
+  "Montreal": {
+   "zh": "蒙特利尔",
+   "en": "CF Montréal",
+   "conf": "high",
+   "es": "Montréal"
+  },
+  "Nantes": {
+   "zh": "南特",
+   "en": "Nantes",
+   "conf": "high"
+  },
+  "Napoli": {
+   "zh": "那不勒斯",
+   "en": "Napoli",
+   "conf": "high",
+   "es": "Nápoles"
+  },
+  "Nashville SC": {
+   "zh": "纳什维尔",
+   "en": "Nashville SC",
+   "conf": "high",
+   "es": "Nashville"
+  },
+  "Necaxa": {
+   "zh": "内卡萨",
+   "en": "Necaxa",
+   "conf": "high"
+  },
+  "New England": {
+   "zh": "新英格兰革命",
+   "short": "新英格兰",
+   "en": "New England Revolution",
+   "conf": "high",
+   "es_short": "New England",
+   "zh_br": "新英格兰|革命"
+  },
+  "New York City": {
+   "zh": "纽约城",
+   "en": "New York City FC",
+   "conf": "high",
+   "es": "New York City"
+  },
+  "New York Red Bulls": {
+   "zh": "纽约红牛",
+   "en": "New York Red Bulls",
+   "conf": "high",
+   "es_short": "NY Red Bulls",
+   "zh_br": "纽约|红牛"
+  },
+  "Nice": {
+   "zh": "尼斯",
+   "en": "Nice",
+   "conf": "high",
+   "es": "Niza"
+  },
+  "Numancia": {
+   "zh": "努曼西亚",
+   "en": "Numancia",
+   "conf": "high"
+  },
+  "Olympiacos": {
+   "zh": "奥林匹亚科斯",
+   "en": "Olympiacos",
+   "conf": "high"
+  },
+  "Orlando City": {
+   "zh": "奥兰多城",
+   "en": "Orlando City",
+   "conf": "high"
+  },
+  "Osasuna": {
+   "zh": "奥萨苏纳",
+   "en": "Osasuna",
+   "conf": "high"
+  },
+  "PSV Eindhoven": {
+   "zh": "埃因霍温",
+   "en": "PSV Eindhoven",
+   "conf": "high"
+  },
+  "Palmeiras": {
+   "zh": "帕尔梅拉斯",
+   "en": "Palmeiras",
+   "conf": "high"
+  },
+  "Panathinaikos": {
+   "zh": "帕纳辛奈科斯",
+   "en": "Panathinaikos",
+   "conf": "high"
+  },
+  "Paris Saint-Germain": {
+   "zh": "巴黎圣日耳曼",
+   "short": "巴黎",
+   "en": "Paris Saint-Germain",
+   "conf": "high",
+   "es_short": "PSG",
+   "zh_br": "巴黎|圣日耳曼"
+  },
+  "Philadelphia Union": {
+   "zh": "费城联合",
+   "en": "Philadelphia Union",
+   "conf": "high",
+   "es_short": "Philadelphia",
+   "zh_br": "费城|联合"
+  },
+  "Portland Timbers": {
+   "zh": "波特兰伐木者",
+   "short": "波特兰",
+   "en": "Portland Timbers",
+   "conf": "high",
+   "zh_br": "波特兰|伐木者"
+  },
+  "RB Leipzig": {
+   "zh": "莱比锡红牛",
+   "short": "莱比锡",
+   "en": "RB Leipzig",
+   "conf": "high",
+   "zh_br": "莱比锡|红牛"
+  },
+  "Racing Santander": {
+   "zh": "桑坦德竞技",
+   "short": "桑坦德",
+   "en": "Racing Santander",
+   "conf": "high",
+   "es": "Racing de Santander",
+   "es_short": "Racing",
+   "zh_br": "桑坦德|竞技"
+  },
+  "Rayo Vallecano": {
+   "zh": "巴列卡诺",
+   "en": "Rayo Vallecano",
+   "conf": "high"
+  },
+  "Real Betis": {
+   "zh": "皇家贝蒂斯",
+   "short": "贝蒂斯",
+   "en": "Real Betis",
+   "conf": "high",
+   "zh_br": "皇家|贝蒂斯"
+  },
+  "Real Madrid": {
+   "zh": "皇家马德里",
+   "short": "皇马",
+   "en": "Real Madrid",
+   "conf": "high",
+   "zh_br": "皇家|马德里"
+  },
+  "Real Murcia": {
+   "zh": "皇家穆尔西亚",
+   "short": "穆尔西亚",
+   "en": "Real Murcia",
+   "conf": "high",
+   "zh_br": "皇家|穆尔西亚"
+  },
+  "Real Salt Lake": {
+   "zh": "皇家盐湖城",
+   "short": "盐湖城",
+   "en": "Real Salt Lake",
+   "conf": "high",
+   "zh_br": "皇家|盐湖城"
+  },
+  "Real Sociedad": {
+   "zh": "皇家社会",
+   "short": "皇社",
+   "en": "Real Sociedad",
+   "conf": "high",
+   "zh_br": "皇家|社会"
+  },
+  "Real Valladolid": {
+   "zh": "巴拉多利德",
+   "en": "Real Valladolid",
+   "conf": "high"
+  },
+  "Real Zaragoza": {
+   "zh": "萨拉戈萨",
+   "en": "Real Zaragoza",
+   "conf": "high"
+  },
+  "Reims": {
+   "zh": "兰斯",
+   "en": "Reims",
+   "conf": "high"
+  },
+  "Rennes": {
+   "zh": "雷恩",
+   "en": "Rennes",
+   "conf": "high"
+  },
+  "River Plate": {
+   "zh": "河床",
+   "en": "River Plate",
+   "conf": "high"
+  },
+  "Roma": {
+   "zh": "罗马",
+   "en": "Roma",
+   "conf": "high"
+  },
+  "Rubin Kazan": {
+   "zh": "喀山红宝石",
+   "short": "喀山",
+   "en": "Rubin Kazan",
+   "conf": "high",
+   "es": "Rubin Kazán",
+   "zh_br": "喀山|红宝石"
+  },
+  "San Diego": {
+   "zh": "圣迭戈",
+   "en": "San Diego FC",
+   "conf": "high",
+   "es": "San Diego"
+  },
+  "San Jose": {
+   "zh": "圣何塞地震",
+   "short": "圣何塞",
+   "en": "San Jose Earthquakes",
+   "conf": "high",
+   "es_short": "San Jose",
+   "zh_br": "圣何塞|地震"
+  },
+  "San Luis": {
+   "zh": "圣路易斯竞技",
+   "en": "Atlético San Luis",
+   "conf": "mid",
+   "zh_br": "圣路易斯|竞技"
+  },
+  "Santos": {
+   "zh": "桑托斯",
+   "en": "Santos",
+   "conf": "high"
+  },
+  "Seattle Sounders": {
+   "zh": "西雅图海湾人",
+   "short": "西雅图",
+   "en": "Seattle Sounders",
+   "conf": "high",
+   "zh_br": "西雅图|海湾人"
+  },
+  "Sevilla": {
+   "zh": "塞维利亚",
+   "en": "Sevilla",
+   "conf": "high"
+  },
+  "Shakhtar Donetsk": {
+   "zh": "顿涅茨克矿工",
+   "short": "矿工",
+   "en": "Shakhtar Donetsk",
+   "conf": "high",
+   "es_short": "Shakhtar",
+   "zh_br": "顿涅茨克|矿工"
+  },
+  "Slavia Prague": {
+   "zh": "布拉格斯拉维亚",
+   "short": "斯拉维亚",
+   "en": "Slavia Prague",
+   "conf": "high",
+   "es": "Slavia Praga",
+   "zh_br": "布拉格|斯拉维亚"
+  },
+  "Spartak Moscow": {
+   "zh": "莫斯科斯巴达",
+   "short": "斯巴达",
+   "en": "Spartak Moscow",
+   "conf": "high",
+   "es": "Spartak de Moscú",
+   "es_short": "Spartak",
+   "zh_br": "莫斯科|斯巴达"
+  },
+  "Sporting CP": {
+   "zh": "葡萄牙体育",
+   "short": "葡体",
+   "en": "Sporting CP",
+   "conf": "high",
+   "es": "Sporting de Lisboa",
+   "es_short": "Sporting CP",
+   "zh_br": "葡萄牙|体育"
+  },
+  "Sporting Gijon": {
+   "zh": "希洪竞技",
+   "short": "希洪",
+   "en": "Sporting Gijón",
+   "conf": "high",
+   "es": "Sporting de Gijón",
+   "es_short": "Sporting",
+   "zh_br": "希洪|竞技"
+  },
+  "Sporting Kansas City": {
+   "zh": "堪萨斯城体育",
+   "short": "堪萨斯城",
+   "en": "Sporting Kansas City",
+   "conf": "high",
+   "es_short": "Kansas City",
+   "zh_br": "堪萨斯城|体育"
+  },
+  "St Etienne": {
+   "zh": "圣埃蒂安",
+   "en": "Saint-Étienne",
+   "conf": "high"
+  },
+  "St. Louis": {
+   "zh": "圣路易斯城",
+   "en": "St. Louis City SC",
+   "conf": "high",
+   "es": "St. Louis City"
+  },
+  "Strasbourg": {
+   "zh": "斯特拉斯堡",
+   "en": "Strasbourg",
+   "conf": "high",
+   "es": "Estrasburgo"
+  },
+  "Tenerife": {
+   "zh": "特内里费",
+   "en": "Tenerife",
+   "conf": "high"
+  },
+  "Toronto": {
+   "zh": "多伦多",
+   "en": "Toronto FC",
+   "conf": "high",
+   "es": "Toronto"
+  },
+  "Tottenham Hotspur": {
+   "zh": "托特纳姆热刺",
+   "short": "热刺",
+   "en": "Tottenham Hotspur",
+   "conf": "high",
+   "es_short": "Tottenham",
+   "zh_br": "托特纳姆|热刺"
+  },
+  "Toulouse": {
+   "zh": "图卢兹",
+   "en": "Toulouse",
+   "conf": "high"
+  },
+  "Troyes": {
+   "zh": "特鲁瓦",
+   "en": "Troyes",
+   "conf": "high"
+  },
+  "UDA Gramenet": {
+   "zh": "格拉梅内特",
+   "en": "UDA Gramenet",
+   "conf": "mid",
+   "es": "Gramenet"
+  },
+  "Udinese": {
+   "zh": "乌迪内斯",
+   "en": "Udinese",
+   "conf": "high"
+  },
+  "Valencia": {
+   "zh": "瓦伦西亚",
+   "en": "Valencia",
+   "conf": "high"
+  },
+  "Vancouver": {
+   "zh": "温哥华白浪",
+   "short": "温哥华",
+   "en": "Vancouver Whitecaps",
+   "conf": "high",
+   "es_short": "Vancouver",
+   "zh_br": "温哥华|白浪"
+  },
+  "VfB Stuttgart": {
+   "zh": "斯图加特",
+   "en": "VfB Stuttgart",
+   "conf": "high",
+   "es": "Stuttgart"
+  },
+  "Viktoria Plzen": {
+   "zh": "比尔森胜利",
+   "short": "比尔森",
+   "en": "Viktoria Plzeň",
+   "conf": "high",
+   "zh_br": "比尔森|胜利"
+  },
+  "Villarreal": {
+   "zh": "比利亚雷亚尔",
+   "short": "黄潜",
+   "en": "Villarreal",
+   "conf": "high"
+  },
+  "Werder Bremen": {
+   "zh": "不来梅",
+   "en": "Werder Bremen",
+   "conf": "high"
+  },
+  "Xerez": {
+   "zh": "赫雷斯",
+   "en": "Xerez",
+   "conf": "high"
+  },
+  "Albania": {
+   "zh": "阿尔巴尼亚",
+   "en": "Albania",
+   "conf": "high"
+  },
+  "Algeria": {
+   "zh": "阿尔及利亚",
+   "en": "Algeria",
+   "conf": "high",
+   "es": "Argelia"
+  },
+  "Angola": {
+   "zh": "安哥拉",
+   "en": "Angola",
+   "conf": "high"
+  },
+  "Australia": {
+   "zh": "澳大利亚",
+   "en": "Australia",
+   "conf": "high"
+  },
+  "Austria": {
+   "zh": "奥地利",
+   "en": "Austria",
+   "conf": "high"
+  },
+  "Belgium": {
+   "zh": "比利时",
+   "en": "Belgium",
+   "conf": "high",
+   "es": "Bélgica"
+  },
+  "Benin": {
+   "zh": "贝宁",
+   "en": "Benin",
+   "conf": "high",
+   "es": "Benín"
+  },
+  "Bolivia": {
+   "zh": "玻利维亚",
+   "en": "Bolivia",
+   "conf": "high"
+  },
+  "Bosnia and Herzegovina": {
+   "zh": "波黑",
+   "en": "Bosnia and Herzegovina",
+   "conf": "high",
+   "es": "Bosnia y Herzegovina",
+   "es_short": "Bosnia"
+  },
+  "Brazil": {
+   "zh": "巴西",
+   "en": "Brazil",
+   "conf": "high",
+   "es": "Brasil"
+  },
+  "Canada": {
+   "zh": "加拿大",
+   "en": "Canada",
+   "conf": "high",
+   "es": "Canadá"
+  },
+  "Cape Verde": {
+   "zh": "佛得角",
+   "en": "Cape Verde",
+   "conf": "high",
+   "es": "Cabo Verde"
+  },
+  "Chile": {
+   "zh": "智利",
+   "en": "Chile",
+   "conf": "high"
+  },
+  "Colombia": {
+   "zh": "哥伦比亚",
+   "en": "Colombia",
+   "conf": "high"
+  },
+  "Costa Rica": {
+   "zh": "哥斯达黎加",
+   "en": "Costa Rica",
+   "conf": "high"
+  },
+  "Croatia": {
+   "zh": "克罗地亚",
+   "en": "Croatia",
+   "conf": "high",
+   "es": "Croacia"
+  },
+  "Curacao": {
+   "zh": "库拉索",
+   "en": "Curaçao",
+   "conf": "high",
+   "es": "Curazao"
+  },
+  "Ecuador": {
+   "zh": "厄瓜多尔",
+   "en": "Ecuador",
+   "conf": "high"
+  },
+  "Egypt": {
+   "zh": "埃及",
+   "en": "Egypt",
+   "conf": "high",
+   "es": "Egipto"
+  },
+  "England": {
+   "zh": "英格兰",
+   "en": "England",
+   "conf": "high",
+   "es": "Inglaterra"
+  },
+  "Estonia": {
+   "zh": "爱沙尼亚",
+   "en": "Estonia",
+   "conf": "high"
+  },
+  "France": {
+   "zh": "法国",
+   "en": "France",
+   "conf": "high",
+   "es": "Francia"
+  },
+  "Germany": {
+   "zh": "德国",
+   "en": "Germany",
+   "conf": "high",
+   "es": "Alemania"
+  },
+  "Greece": {
+   "zh": "希腊",
+   "en": "Greece",
+   "conf": "high",
+   "es": "Grecia"
+  },
+  "Guatemala": {
+   "zh": "危地马拉",
+   "en": "Guatemala",
+   "conf": "high"
+  },
+  "Haiti": {
+   "zh": "海地",
+   "en": "Haiti",
+   "conf": "high",
+   "es": "Haití"
+  },
+  "Honduras": {
+   "zh": "洪都拉斯",
+   "en": "Honduras",
+   "conf": "high"
+  },
+  "Hong Kong": {
+   "zh": "中国香港",
+   "en": "Hong Kong",
+   "conf": "high",
+   "zh_br": "中国|香港"
+  },
+  "Hungary": {
+   "zh": "匈牙利",
+   "en": "Hungary",
+   "conf": "high",
+   "es": "Hungría"
+  },
+  "Iceland": {
+   "zh": "冰岛",
+   "en": "Iceland",
+   "conf": "high",
+   "es": "Islandia"
+  },
+  "Iran": {
+   "zh": "伊朗",
+   "en": "Iran",
+   "conf": "high",
+   "es": "Irán"
+  },
+  "Italy": {
+   "zh": "意大利",
+   "en": "Italy",
+   "conf": "high",
+   "es": "Italia"
+  },
+  "Ivory Coast": {
+   "zh": "科特迪瓦",
+   "en": "Ivory Coast",
+   "conf": "high",
+   "es": "Costa de Marfil"
+  },
+  "Jamaica": {
+   "zh": "牙买加",
+   "en": "Jamaica",
+   "conf": "high"
+  },
+  "Japan": {
+   "zh": "日本",
+   "en": "Japan",
+   "conf": "high",
+   "es": "Japón"
+  },
+  "Jordan": {
+   "zh": "约旦",
+   "en": "Jordan",
+   "conf": "high",
+   "es": "Jordania"
+  },
+  "Mauritania": {
+   "zh": "毛里塔尼亚",
+   "en": "Mauritania",
+   "conf": "high"
+  },
+  "Mexico": {
+   "zh": "墨西哥",
+   "en": "Mexico",
+   "conf": "high",
+   "es": "México"
+  },
+  "Netherlands": {
+   "zh": "荷兰",
+   "en": "Netherlands",
+   "conf": "high",
+   "es": "Países Bajos"
+  },
+  "Nicaragua": {
+   "zh": "尼加拉瓜",
+   "en": "Nicaragua",
+   "conf": "high"
+  },
+  "Nigeria": {
+   "zh": "尼日利亚",
+   "en": "Nigeria",
+   "conf": "high"
+  },
+  "Norway": {
+   "zh": "挪威",
+   "en": "Norway",
+   "conf": "high",
+   "es": "Noruega"
+  },
+  "Panama": {
+   "zh": "巴拿马",
+   "en": "Panama",
+   "conf": "high",
+   "es": "Panamá"
+  },
+  "Paraguay": {
+   "zh": "巴拉圭",
+   "en": "Paraguay",
+   "conf": "high"
+  },
+  "Peru": {
+   "zh": "秘鲁",
+   "en": "Peru",
+   "conf": "high",
+   "es": "Perú"
+  },
+  "Poland": {
+   "zh": "波兰",
+   "en": "Poland",
+   "conf": "high",
+   "es": "Polonia"
+  },
+  "Portugal": {
+   "zh": "葡萄牙",
+   "en": "Portugal",
+   "conf": "high"
+  },
+  "Puerto Rico": {
+   "zh": "波多黎各",
+   "en": "Puerto Rico",
+   "conf": "high"
+  },
+  "Qatar": {
+   "zh": "卡塔尔",
+   "en": "Qatar",
+   "conf": "high",
+   "es": "Catar"
+  },
+  "Republic of Ireland": {
+   "zh": "爱尔兰",
+   "en": "Republic of Ireland",
+   "conf": "high",
+   "es": "Irlanda"
+  },
+  "Romania": {
+   "zh": "罗马尼亚",
+   "en": "Romania",
+   "conf": "high",
+   "es": "Rumania"
+  },
+  "Russia": {
+   "zh": "俄罗斯",
+   "en": "Russia",
+   "conf": "high",
+   "es": "Rusia"
+  },
+  "Saudi Arabia": {
+   "zh": "沙特阿拉伯",
+   "short": "沙特",
+   "en": "Saudi Arabia",
+   "conf": "high",
+   "es": "Arabia Saudita",
+   "zh_br": "沙特|阿拉伯"
+  },
+  "Serbia": {
+   "zh": "塞尔维亚和黑山",
+   "short": "塞黑",
+   "en": "Serbia and Montenegro",
+   "conf": "high",
+   "es": "Serbia y Montenegro",
+   "es_short": "Serbia y Mont.",
+   "zh_br": "塞尔维亚|和黑山"
+  },
+  "Slovenia": {
+   "zh": "斯洛文尼亚",
+   "en": "Slovenia",
+   "conf": "high",
+   "es": "Eslovenia"
+  },
+  "South Korea": {
+   "zh": "韩国",
+   "en": "South Korea",
+   "conf": "high",
+   "es": "Corea del Sur"
+  },
+  "Spain": {
+   "zh": "西班牙",
+   "en": "Spain",
+   "conf": "high",
+   "es": "España"
+  },
+  "Sweden": {
+   "zh": "瑞典",
+   "en": "Sweden",
+   "conf": "high",
+   "es": "Suecia"
+  },
+  "Switzerland": {
+   "zh": "瑞士",
+   "en": "Switzerland",
+   "conf": "high",
+   "es": "Suiza"
+  },
+  "Trinidad and Tobago": {
+   "zh": "特立尼达和多巴哥",
+   "short": "特多",
+   "en": "Trinidad and Tobago",
+   "conf": "high",
+   "es": "Trinidad y Tobago",
+   "es_short": "Trinidad",
+   "zh_br": "特立尼达|和多巴哥"
+  },
+  "USA": {
+   "zh": "美国",
+   "en": "United States",
+   "conf": "high",
+   "es": "Estados Unidos",
+   "es_short": "EE. UU."
+  },
+  "United Arab Emirates": {
+   "zh": "阿联酋",
+   "en": "United Arab Emirates",
+   "conf": "high",
+   "es": "Emiratos Árabes Unidos",
+   "es_short": "EAU"
+  },
+  "United States": {
+   "zh": "美国",
+   "en": "United States",
+   "conf": "high",
+   "es": "Estados Unidos",
+   "es_short": "EE. UU."
+  },
+  "Uruguay": {
+   "zh": "乌拉圭",
+   "en": "Uruguay",
+   "conf": "high"
+  },
+  "Venezuela": {
+   "zh": "委内瑞拉",
+   "en": "Venezuela",
+   "conf": "high"
+  },
+  "Zambia": {
+   "zh": "赞比亚",
+   "en": "Zambia",
+   "conf": "high"
+  }
+ },
+ "players": {
+  "Aarón Escandell": {
+   "zh": "埃斯坎德尔",
+   "en": "Aarón Escandell",
+   "conf": "mid"
+  },
+  "Achraf Hakimi": {
+   "zh": "阿什拉夫",
+   "en": "Achraf Hakimi",
+   "conf": "high"
+  },
+  "Adriano Correia": {
+   "zh": "阿德里亚诺",
+   "en": "Adriano",
+   "conf": "high"
+  },
+  "Adrián": {
+   "zh": "阿德里安",
+   "en": "Adrián",
+   "conf": "mid"
+  },
+  "Agustín Julio": {
+   "zh": "胡利奥",
+   "en": "Agustín Julio",
+   "conf": "low"
+  },
+  "Aitor Fernández Abarisketa": {
+   "zh": "艾托尔·费尔南德斯",
+   "en": "Aitor Fernández",
+   "conf": "mid"
+  },
+  "Alban Lafont": {
+   "zh": "拉丰",
+   "en": "Alban Lafont",
+   "conf": "high"
+  },
+  "Aleix Vidal": {
+   "zh": "阿莱克斯·比达尔",
+   "en": "Aleix Vidal",
+   "conf": "high"
+  },
+  "Alejandro Remiro": {
+   "zh": "雷米罗",
+   "en": "Álex Remiro",
+   "conf": "high"
+  },
+  "Aleksandr Gutor": {
+   "zh": "古托尔",
+   "en": "Aleksandr Gutor",
+   "conf": "low"
+  },
+  "Alexander Domínguez": {
+   "zh": "多明格斯",
+   "en": "Alexander Domínguez",
+   "conf": "mid"
+  },
+  "Alexander Hleb": {
+   "zh": "赫莱布",
+   "en": "Alexander Hleb",
+   "conf": "high"
+  },
+  "Alexander Schlager": {
+   "zh": "施拉格",
+   "en": "Alexander Schlager",
+   "conf": "mid"
+  },
+  "Alexandre Song": {
+   "zh": "宋",
+   "en": "Alex Song",
+   "conf": "high"
+  },
+  "Alexandros Tzorvas": {
+   "zh": "佐尔瓦斯",
+   "en": "Alexandros Tzorvas",
+   "conf": "mid"
+  },
+  "Alexis Mac Allister": {
+   "zh": "麦卡利斯特",
+   "en": "Alexis Mac Allister",
+   "conf": "high"
+  },
+  "Alexis Sánchez": {
+   "zh": "阿莱克西斯",
+   "en": "Alexis Sánchez",
+   "conf": "high"
+  },
+  "Alireza Haghighi": {
+   "zh": "哈吉吉",
+   "en": "Alireza Haghighi",
+   "conf": "mid"
+  },
+  "Alisson Ramses Becker Alisson": {
+   "zh": "阿利松",
+   "en": "Alisson",
+   "conf": "high"
+  },
+  "Aljaz Ivacic": {
+   "zh": "伊瓦契奇",
+   "en": "Aljaž Ivačič",
+   "conf": "low"
+  },
+  "Allan McGregor": {
+   "zh": "麦格雷戈",
+   "en": "Allan McGregor",
+   "conf": "high"
+  },
+  "Alvaro Fernandez": {
+   "zh": "阿尔瓦罗·费尔南德斯",
+   "en": "Álvaro Fernández",
+   "conf": "mid"
+  },
+  "Andre Blake": {
+   "zh": "布莱克",
+   "en": "Andre Blake",
+   "conf": "mid"
+  },
+  "Andres Sanchez": {
+   "zh": "安德烈斯·桑切斯",
+   "en": "Andrés Sánchez",
+   "conf": "low"
+  },
+  "Andrew Rick": {
+   "zh": "里克",
+   "en": "Andrew Rick",
+   "conf": "low"
+  },
+  "Andries Noppert": {
+   "zh": "诺佩尔特",
+   "en": "Andries Noppert",
+   "conf": "high"
+  },
+  "Andriy Dykan": {
+   "zh": "迪坎",
+   "en": "Andriy Dykan",
+   "conf": "mid"
+  },
+  "Andriy Pyatov": {
+   "zh": "皮亚托夫",
+   "en": "Andriy Pyatov",
+   "conf": "high"
+  },
+  "Andrés Fernández": {
+   "zh": "安德烈斯·费尔南德斯",
+   "en": "Andrés Fernández",
+   "conf": "mid"
+  },
+  "Andrés Gudiño": {
+   "zh": "古迪尼奥",
+   "en": "Andrés Gudiño",
+   "conf": "low"
+  },
+  "Andrés Iniesta": {
+   "zh": "伊涅斯塔",
+   "en": "Andrés Iniesta",
+   "conf": "high"
+  },
+  "Andrés Palop": {
+   "zh": "帕洛普",
+   "en": "Andrés Palop",
+   "conf": "high"
+  },
+  "Angel Di Maria": {
+   "zh": "迪马利亚",
+   "en": "Ángel Di María",
+   "conf": "high"
+  },
+  "Anthony Lopes": {
+   "zh": "安东尼·洛佩斯",
+   "en": "Anthony Lopes",
+   "conf": "high"
+  },
+  "Anthony Silva": {
+   "zh": "安东尼·席尔瓦",
+   "en": "Anthony Silva",
+   "conf": "mid"
+  },
+  "Antoine Griezmann": {
+   "zh": "格列兹曼",
+   "en": "Antoine Griezmann",
+   "conf": "high"
+  },
+  "Antonio Adán": {
+   "zh": "阿丹",
+   "en": "Antonio Adán",
+   "conf": "high"
+  },
+  "Antonio Doblas": {
+   "zh": "多布拉斯",
+   "en": "Antonio Doblas",
+   "conf": "mid"
+  },
+  "Antonio Rodríguez Martínez": {
+   "zh": "托尼奥",
+   "en": "Toño",
+   "conf": "mid"
+  },
+  "Arda Turan": {
+   "zh": "阿尔达·图兰",
+   "en": "Arda Turan",
+   "conf": "high"
+  },
+  "Arjan Beqaj": {
+   "zh": "贝卡伊",
+   "en": "Arjan Beqaj",
+   "conf": "low"
+  },
+  "Arthur Melo": {
+   "zh": "阿图尔",
+   "en": "Arthur",
+   "conf": "high"
+  },
+  "Artur Boruc": {
+   "zh": "博鲁茨",
+   "en": "Artur Boruc",
+   "conf": "high"
+  },
+  "Arturo Vidal": {
+   "zh": "比达尔",
+   "en": "Arturo Vidal",
+   "conf": "high"
+  },
+  "Asier Riesgo": {
+   "zh": "列斯戈",
+   "en": "Asier Riesgo",
+   "conf": "mid"
+  },
+  "Asmir Begovic": {
+   "zh": "贝戈维奇",
+   "en": "Asmir Begović",
+   "conf": "high"
+  },
+  "Axel Werner": {
+   "zh": "维尔纳",
+   "en": "Axel Werner",
+   "conf": "mid"
+  },
+  "Baltasar Rodriguez": {
+   "zh": "巴尔塔萨尔·罗德里格斯",
+   "en": "Baltasar Rodríguez",
+   "conf": "mid"
+  },
+  "Benja Cremaschi": {
+   "zh": "克雷马斯基",
+   "en": "Benjamin Cremaschi",
+   "conf": "mid"
+  },
+  "Benjamin Lecomte": {
+   "zh": "勒孔特",
+   "en": "Benjamin Lecomte",
+   "conf": "high"
+  },
+  "Benjamin Leroy": {
+   "zh": "勒鲁瓦",
+   "en": "Benjamin Leroy",
+   "conf": "mid"
+  },
+  "Bernd Leno": {
+   "zh": "莱诺",
+   "en": "Bernd Leno",
+   "conf": "high"
+  },
+  "Beto": {
+   "zh": "贝托",
+   "en": "Beto",
+   "conf": "high"
+  },
+  "Bojan Krkić": {
+   "zh": "博扬",
+   "en": "Bojan Krkić",
+   "conf": "high"
+  },
+  "Brad Stuver": {
+   "zh": "斯图弗",
+   "en": "Brad Stuver",
+   "conf": "low"
+  },
+  "Bradley Guzan": {
+   "zh": "古赞",
+   "en": "Brad Guzan",
+   "conf": "high"
+  },
+  "Brian Schwake": {
+   "zh": "施瓦克",
+   "en": "Brian Schwake",
+   "conf": "low"
+  },
+  "Brice Samba": {
+   "zh": "桑巴",
+   "en": "Brice Samba",
+   "conf": "high"
+  },
+  "CJ dos Santos": {
+   "zh": "多斯桑托斯",
+   "en": "CJ dos Santos",
+   "conf": "low"
+  },
+  "Carlos Coronel": {
+   "zh": "科罗内尔",
+   "en": "Carlos Coronel",
+   "conf": "mid"
+  },
+  "Carlos Emilio Lampe": {
+   "zh": "兰佩",
+   "en": "Carlos Lampe",
+   "conf": "mid"
+  },
+  "Carlos Tévez": {
+   "zh": "特维斯",
+   "en": "Carlos Tévez",
+   "conf": "high"
+  },
+  "Casto Espinosa Barriga": {
+   "zh": "卡斯托",
+   "en": "Casto",
+   "conf": "mid"
+  },
+  "Cesc Fábregas": {
+   "zh": "法布雷加斯",
+   "en": "Cesc Fábregas",
+   "conf": "high"
+  },
+  "Christian Abbiati": {
+   "zh": "阿比亚蒂",
+   "en": "Christian Abbiati",
+   "conf": "high"
+  },
+  "Claudio Bravo": {
+   "zh": "布拉沃",
+   "en": "Claudio Bravo",
+   "conf": "high"
+  },
+  "Cláudio Ramos": {
+   "zh": "克劳迪奥·拉莫斯",
+   "en": "Cláudio Ramos",
+   "conf": "mid"
+  },
+  "Craig Gordon": {
+   "zh": "戈登",
+   "en": "Craig Gordon",
+   "conf": "high"
+  },
+  "Cristian Darío Álvarez": {
+   "zh": "克里斯蒂安·阿尔瓦雷斯",
+   "en": "Cristian Álvarez",
+   "conf": "mid"
+  },
+  "Cristian Pavón": {
+   "zh": "帕冯",
+   "en": "Cristian Pavón",
+   "conf": "high"
+  },
+  "Cristian Tello": {
+   "zh": "特略",
+   "en": "Cristian Tello",
+   "conf": "high"
+  },
+  "César Sánchez": {
+   "zh": "塞萨尔·桑切斯",
+   "en": "César Sánchez",
+   "conf": "mid"
+  },
+  "Damián Albil": {
+   "zh": "阿尔维尔",
+   "en": "Damián Albil",
+   "conf": "low"
+  },
+  "Dani Alves": {
+   "zh": "阿尔维斯",
+   "en": "Dani Alves",
+   "conf": "high"
+  },
+  "Dani Hernández": {
+   "zh": "达尼·埃尔南德斯",
+   "en": "Dani Hernández",
+   "conf": "mid"
+  },
+  "Daniel Aranzubia": {
+   "zh": "阿兰苏比亚",
+   "en": "Daniel Aranzubia",
+   "conf": "mid"
+  },
+  "Daniel Vaca": {
+   "zh": "瓦卡",
+   "en": "Daniel Vaca",
+   "conf": "low"
+  },
+  "David Cobeño": {
+   "zh": "科贝尼奥",
+   "en": "David Cobeño",
+   "conf": "mid"
+  },
+  "David De Gea": {
+   "zh": "德赫亚",
+   "en": "David de Gea",
+   "conf": "high"
+  },
+  "David Ospina": {
+   "zh": "奥斯皮纳",
+   "en": "David Ospina",
+   "conf": "high"
+  },
+  "David Ruíz": {
+   "zh": "大卫·鲁伊斯",
+   "en": "David Ruiz",
+   "conf": "mid"
+  },
+  "David Soria": {
+   "zh": "索里亚",
+   "en": "David Soria",
+   "conf": "mid"
+  },
+  "David Villa": {
+   "zh": "比利亚",
+   "en": "David Villa",
+   "conf": "high"
+  },
+  "Dayne St. Clair": {
+   "zh": "圣克莱尔",
+   "en": "Dayne St. Clair",
+   "conf": "mid"
+  },
+  "Deco": {
+   "zh": "德科",
+   "en": "Deco",
+   "conf": "high"
+  },
+  "Denis Suarez": {
+   "zh": "德尼斯·苏亚雷斯",
+   "en": "Denis Suárez",
+   "conf": "high"
+  },
+  "Diego Alves": {
+   "zh": "迭戈·阿尔维斯",
+   "en": "Diego Alves",
+   "conf": "high"
+  },
+  "Diego Benaglio": {
+   "zh": "贝纳利奥",
+   "en": "Diego Benaglio",
+   "conf": "high"
+  },
+  "Diego Calzado": {
+   "zh": "卡尔萨多",
+   "en": "Diego Calzado",
+   "conf": "low"
+  },
+  "Diego Gómez": {
+   "zh": "迭戈·戈麦斯",
+   "en": "Diego Gómez",
+   "conf": "mid"
+  },
+  "Diego López": {
+   "zh": "迭戈·洛佩斯",
+   "en": "Diego López",
+   "conf": "high"
+  },
+  "Diego Marino": {
+   "zh": "马里尼奥",
+   "en": "Diego Mariño",
+   "conf": "mid"
+  },
+  "Dimitry Bertaud": {
+   "zh": "贝尔托",
+   "en": "Dimitry Bertaud",
+   "conf": "low"
+  },
+  "Dominik Livaković": {
+   "zh": "利瓦科维奇",
+   "en": "Dominik Livaković",
+   "conf": "high"
+  },
+  "Dorus de Vries": {
+   "zh": "德弗里斯",
+   "en": "Dorus de Vries",
+   "conf": "mid"
+  },
+  "Dragoslav Jevrić": {
+   "zh": "耶夫里奇",
+   "en": "Dragoslav Jevrić",
+   "conf": "mid"
+  },
+  "Dudu Aouate": {
+   "zh": "阿瓦特",
+   "en": "Dudu Aouate",
+   "conf": "mid"
+  },
+  "Dénes Dibusz": {
+   "zh": "迪布斯",
+   "en": "Dénes Dibusz",
+   "conf": "mid"
+  },
+  "Ederson": {
+   "zh": "埃德森",
+   "en": "Ederson",
+   "conf": "high"
+  },
+  "Edgar Badia": {
+   "zh": "巴迪亚",
+   "en": "Édgar Badía",
+   "conf": "mid"
+  },
+  "Edwin van der Sar": {
+   "zh": "范德萨",
+   "en": "Edwin van der Sar",
+   "conf": "high"
+  },
+  "Elias Olafsson": {
+   "zh": "奥拉夫松",
+   "en": "Elías Rafn Ólafsson",
+   "conf": "low"
+  },
+  "Elliot Panicco": {
+   "zh": "帕尼科",
+   "en": "Elliot Panicco",
+   "conf": "low"
+  },
+  "Eloy Room": {
+   "zh": "鲁姆",
+   "en": "Eloy Room",
+   "conf": "low"
+  },
+  "Enzo Fernandez": {
+   "zh": "恩佐·费尔南德斯",
+   "en": "Enzo Fernández",
+   "conf": "high"
+  },
+  "Enzo Pérez": {
+   "zh": "恩佐·佩雷斯",
+   "en": "Enzo Pérez",
+   "conf": "high"
+  },
+  "Esteban Andrés Suárez": {
+   "zh": "埃斯特万",
+   "en": "Esteban",
+   "conf": "mid"
+  },
+  "Exequiel Palacios": {
+   "zh": "帕拉西奥斯",
+   "en": "Exequiel Palacios",
+   "conf": "high"
+  },
+  "Ezequeil Lavezzi": {
+   "zh": "拉维奇",
+   "en": "Ezequiel Lavezzi",
+   "conf": "high"
+  },
+  "Eñaut Zubikarai": {
+   "zh": "苏比卡拉伊",
+   "en": "Eñaut Zubikarai",
+   "conf": "mid"
+  },
+  "Fabian Ruiz": {
+   "zh": "法比安·鲁伊斯",
+   "en": "Fabián Ruiz",
+   "conf": "high"
+  },
+  "Fabricio": {
+   "zh": "法布里西奥",
+   "en": "Fabricio",
+   "conf": "mid"
+  },
+  "Facundo Medina": {
+   "zh": "梅迪纳",
+   "en": "Facundo Medina",
+   "conf": "high"
+  },
+  "Federico Vilar": {
+   "zh": "比拉尔",
+   "en": "Federico Vilar",
+   "conf": "mid"
+  },
+  "Fernando Gago": {
+   "zh": "加戈",
+   "en": "Fernando Gago",
+   "conf": "high"
+  },
+  "Fernando Muslera": {
+   "zh": "穆斯莱拉",
+   "en": "Fernando Muslera",
+   "conf": "high"
+  },
+  "Fernando Pacheco": {
+   "zh": "帕切科",
+   "en": "Fernando Pacheco",
+   "conf": "mid"
+  },
+  "Francesc Arnau": {
+   "zh": "阿尔瑙",
+   "en": "Francesc Arnau",
+   "conf": "mid"
+  },
+  "Francis Uzoho": {
+   "zh": "乌佐霍",
+   "en": "Francis Uzoho",
+   "conf": "mid"
+  },
+  "Franco Costanzo": {
+   "zh": "科斯坦索",
+   "en": "Franco Costanzo",
+   "conf": "mid"
+  },
+  "Franco Negri": {
+   "zh": "内格里",
+   "en": "Franco Negri",
+   "conf": "mid"
+  },
+  "Fraser Forster": {
+   "zh": "福斯特",
+   "en": "Fraser Forster",
+   "conf": "high"
+  },
+  "Fredson Tavares": {
+   "zh": "弗雷德森",
+   "en": "Fredson Tavares",
+   "conf": "low"
+  },
+  "Frenkie de Jong": {
+   "zh": "德容",
+   "en": "Frenkie de Jong",
+   "conf": "high"
+  },
+  "Gauthier Gallon": {
+   "zh": "加隆",
+   "en": "Gauthier Gallon",
+   "conf": "low"
+  },
+  "Gerard Piqué": {
+   "zh": "皮克",
+   "en": "Gerard Piqué",
+   "conf": "high"
+  },
+  "German Berterame": {
+   "zh": "贝特拉梅",
+   "en": "Germán Berterame",
+   "conf": "mid"
+  },
+  "Germán Lux": {
+   "zh": "卢克斯",
+   "en": "Germán Lux",
+   "conf": "mid"
+  },
+  "Geronimo Rulli": {
+   "zh": "鲁利",
+   "en": "Gerónimo Rulli",
+   "conf": "high"
+  },
+  "Gianluigi Buffon": {
+   "zh": "布冯",
+   "en": "Gianluigi Buffon",
+   "conf": "high"
+  },
+  "Giovani Lo Celso": {
+   "zh": "洛塞尔索",
+   "en": "Giovani Lo Celso",
+   "conf": "high"
+  },
+  "Giovanni Van Bronckhorst": {
+   "zh": "范布隆克霍斯特",
+   "en": "Giovanni van Bronckhorst",
+   "conf": "high"
+  },
+  "Gonzalo Higuain": {
+   "zh": "伊瓜因",
+   "en": "Gonzalo Higuaín",
+   "conf": "high"
+  },
+  "Gonzalo Montiel": {
+   "zh": "蒙铁尔",
+   "en": "Gonzalo Montiel",
+   "conf": "high"
+  },
+  "Gorka Iraizoz": {
+   "zh": "伊拉伊索斯",
+   "en": "Gorka Iraizoz",
+   "conf": "mid"
+  },
+  "Grégory Coupet": {
+   "zh": "库佩",
+   "en": "Grégory Coupet",
+   "conf": "high"
+  },
+  "Guillermo Ochoa": {
+   "zh": "奥乔亚",
+   "en": "Guillermo Ochoa",
+   "conf": "high"
+  },
+  "Guillermo Viscarra": {
+   "zh": "比斯卡拉",
+   "en": "Guillermo Viscarra",
+   "conf": "low"
+  },
+  "Gustavo Munúa": {
+   "zh": "穆努阿",
+   "en": "Gustavo Munúa",
+   "conf": "mid"
+  },
+  "Hans-Jörg Butt": {
+   "zh": "布特",
+   "en": "Hans-Jörg Butt",
+   "conf": "high"
+  },
+  "Henrich Ravas": {
+   "zh": "拉瓦什",
+   "en": "Henrich Ravas",
+   "conf": "low"
+  },
+  "Hernan Galindez": {
+   "zh": "加林德斯",
+   "en": "Hernán Galíndez",
+   "conf": "mid"
+  },
+  "Hugo Lloris": {
+   "zh": "洛里斯",
+   "en": "Hugo Lloris",
+   "conf": "high"
+  },
+  "Hugo Marques": {
+   "zh": "雨果·马克斯",
+   "en": "Hugo Marques",
+   "conf": "low"
+  },
+  "Hung Fai Yapp": {
+   "zh": "叶鸿辉",
+   "en": "Yapp Hung Fai",
+   "conf": "high"
+  },
+  "Hélton": {
+   "zh": "埃尔顿",
+   "en": "Hélton",
+   "conf": "high"
+  },
+  "Iago Herrerín": {
+   "zh": "埃雷林",
+   "en": "Iago Herrerín",
+   "conf": "mid"
+  },
+  "Ian Fray": {
+   "zh": "弗雷",
+   "en": "Ian Fray",
+   "conf": "mid"
+  },
+  "Ibrahim Afellay": {
+   "zh": "阿费莱",
+   "en": "Ibrahim Afellay",
+   "conf": "high"
+  },
+  "Idriss Kaméni": {
+   "zh": "卡梅尼",
+   "en": "Carlos Kameni",
+   "conf": "high"
+  },
+  "Iker Casillas": {
+   "zh": "卡西利亚斯",
+   "en": "Iker Casillas",
+   "conf": "high"
+  },
+  "Ivan Rakitić": {
+   "zh": "拉基蒂奇",
+   "en": "Ivan Rakitić",
+   "conf": "high"
+  },
+  "Ivo Grbic": {
+   "zh": "格尔比奇",
+   "en": "Ivo Grbić",
+   "conf": "mid"
+  },
+  "Iván Cuéllar": {
+   "zh": "奎利亚尔",
+   "en": "Iván Cuéllar",
+   "conf": "mid"
+  },
+  "Iván Villar": {
+   "zh": "伊万·比利亚尔",
+   "en": "Iván Villar",
+   "conf": "mid"
+  },
+  "Iñaki Goitia": {
+   "zh": "戈伊蒂亚",
+   "en": "Iñaki Goitia",
+   "conf": "mid"
+  },
+  "Iñaki Lafuente": {
+   "zh": "拉富恩特",
+   "en": "Iñaki Lafuente",
+   "conf": "mid"
+  },
+  "Jacobo": {
+   "zh": "哈科沃",
+   "en": "Jacobo",
+   "conf": "mid"
+  },
+  "Jaime Jiménez Merlo": {
+   "zh": "海梅·希门尼斯",
+   "en": "Jaime Jiménez",
+   "conf": "low"
+  },
+  "Jaime Penedo": {
+   "zh": "佩内多",
+   "en": "Jaime Penedo",
+   "conf": "mid"
+  },
+  "James Pantemis": {
+   "zh": "潘特米斯",
+   "en": "James Pantemis",
+   "conf": "low"
+  },
+  "Jan Oblak": {
+   "zh": "奥布拉克",
+   "en": "Jan Oblak",
+   "conf": "high"
+  },
+  "Jasper Cillessen": {
+   "zh": "西莱森",
+   "en": "Jasper Cillessen",
+   "conf": "high"
+  },
+  "Jaume Doménech": {
+   "zh": "多梅内克",
+   "en": "Jaume Doménech",
+   "conf": "mid"
+  },
+  "Javi Varas": {
+   "zh": "瓦拉斯",
+   "en": "Javi Varas",
+   "conf": "mid"
+  },
+  "Javier López Vallejo": {
+   "zh": "洛佩斯·巴列霍",
+   "en": "López Vallejo",
+   "conf": "low"
+  },
+  "Javier Mascherano": {
+   "zh": "马斯切拉诺",
+   "en": "Javier Mascherano",
+   "conf": "high"
+  },
+  "Jayden Hibbert": {
+   "zh": "希伯特",
+   "en": "Jayden Hibbert",
+   "conf": "low"
+  },
+  "Jean-Louis Leca": {
+   "zh": "莱卡",
+   "en": "Jean-Louis Leca",
+   "conf": "mid"
+  },
+  "Jens Lehmann": {
+   "zh": "莱曼",
+   "en": "Jens Lehmann",
+   "conf": "high"
+  },
+  "Jeremias Ledesma": {
+   "zh": "莱德斯马",
+   "en": "Jeremías Ledesma",
+   "conf": "mid"
+  },
+  "Jeroen Zoet": {
+   "zh": "佐特",
+   "en": "Jeroen Zoet",
+   "conf": "mid"
+  },
+  "Jesús Fernández Collado": {
+   "zh": "赫苏斯·费尔南德斯",
+   "en": "Jesús Fernández",
+   "conf": "low"
+  },
+  "Joe Hart": {
+   "zh": "哈特",
+   "en": "Joe Hart",
+   "conf": "high"
+  },
+  "Joe Willis": {
+   "zh": "威利斯",
+   "en": "Joe Willis",
+   "conf": "low"
+  },
+  "Joel Robles": {
+   "zh": "罗夫莱斯",
+   "en": "Joel Robles",
+   "conf": "mid"
+  },
+  "Johan Sellberg-Wiland": {
+   "zh": "维兰德",
+   "en": "Johan Wiland",
+   "conf": "mid"
+  },
+  "John McCarthy": {
+   "zh": "麦卡锡",
+   "en": "John McCarthy",
+   "conf": "mid"
+  },
+  "John Pulskamp": {
+   "zh": "普尔斯坎普",
+   "en": "John Pulskamp",
+   "conf": "low"
+  },
+  "Johny Placide": {
+   "zh": "普拉西德",
+   "en": "Johny Placide",
+   "conf": "mid"
+  },
+  "Jon Ander Serantes": {
+   "zh": "塞兰特斯",
+   "en": "Jon Ander Serantes",
+   "conf": "mid"
+  },
+  "Jonathan Sirois": {
+   "zh": "西罗伊斯",
+   "en": "Jonathan Sirois",
+   "conf": "low"
+  },
+  "Jordi Alba": {
+   "zh": "阿尔巴",
+   "en": "Jordi Alba",
+   "conf": "high"
+  },
+  "Jordi Codina": {
+   "zh": "科迪纳",
+   "en": "Jordi Codina",
+   "conf": "mid"
+  },
+  "Jordi Masip": {
+   "zh": "马西普",
+   "en": "Jordi Masip",
+   "conf": "mid"
+  },
+  "Jose Guerra": {
+   "zh": "何塞·格拉",
+   "en": "José Guerra",
+   "conf": "low"
+  },
+  "Josef Martínez": {
+   "zh": "约瑟夫·马丁内斯",
+   "en": "Josef Martínez",
+   "conf": "high"
+  },
+  "Josh Cohen": {
+   "zh": "科恩",
+   "en": "Josh Cohen",
+   "conf": "mid"
+  },
+  "Josimar Jose Evora Dias": {
+   "zh": "沃齐尼亚",
+   "en": "Vozinha",
+   "conf": "low"
+  },
+  "José Manuel Pinto": {
+   "zh": "平托",
+   "en": "José Manuel Pinto",
+   "conf": "high"
+  },
+  "José Manuel Reina": {
+   "zh": "雷纳",
+   "en": "Pepe Reina",
+   "conf": "high"
+  },
+  "Juan Calatayud": {
+   "zh": "卡拉塔尤德",
+   "en": "Juan Calatayud",
+   "conf": "mid"
+  },
+  "Juan Carlos": {
+   "zh": "胡安·卡洛斯",
+   "en": "Juan Carlos",
+   "conf": "mid"
+  },
+  "Juan Carlos Caballero": {
+   "zh": "胡安·卡洛斯·卡瓦列罗",
+   "en": "Juan Carlos Caballero",
+   "conf": "low"
+  },
+  "Juan Guillermo Castillo": {
+   "zh": "卡斯蒂略",
+   "en": "Juan Guillermo Castillo",
+   "conf": "mid"
+  },
+  "Juan Pablo Carrizo": {
+   "zh": "卡里索",
+   "en": "Juan Pablo Carrizo",
+   "conf": "high"
+  },
+  "Juan Pablo Colinas": {
+   "zh": "科利纳斯",
+   "en": "Juan Pablo Colinas",
+   "conf": "mid"
+  },
+  "Juan Riquelme": {
+   "zh": "里克尔梅",
+   "en": "Juan Román Riquelme",
+   "conf": "high"
+  },
+  "Juan Soriano Oropesa": {
+   "zh": "胡安·索里亚诺",
+   "en": "Juan Soriano",
+   "conf": "low"
+  },
+  "Julio Ricardo Cruz": {
+   "zh": "克鲁斯",
+   "en": "Julio Cruz",
+   "conf": "high"
+  },
+  "Julián Cuesta": {
+   "zh": "奎斯塔",
+   "en": "Julián Cuesta",
+   "conf": "mid"
+  },
+  "Julián Álvarez": {
+   "zh": "阿尔瓦雷斯",
+   "en": "Julián Álvarez",
+   "conf": "high"
+  },
+  "Justo Lorente": {
+   "zh": "洛伦特",
+   "en": "Justo Lorente",
+   "conf": "low"
+  },
+  "Justo Villar": {
+   "zh": "比利亚尔",
+   "en": "Justo Villar",
+   "conf": "mid"
+  },
+  "Júlio César Jacobi": {
+   "zh": "儒利奥·塞萨尔",
+   "en": "Júlio César",
+   "conf": "low"
+  },
+  "Kasper Schmeichel": {
+   "zh": "舒梅切尔",
+   "en": "Kasper Schmeichel",
+   "conf": "high"
+  },
+  "Kenneth Vermeer": {
+   "zh": "费尔默",
+   "en": "Kenneth Vermeer",
+   "conf": "mid"
+  },
+  "Kepa Arrizabalaga": {
+   "zh": "凯帕",
+   "en": "Kepa Arrizabalaga",
+   "conf": "high"
+  },
+  "Kevin Mier": {
+   "zh": "米尔",
+   "en": "Kevin Mier",
+   "conf": "low"
+  },
+  "Kevin Trapp": {
+   "zh": "特拉普",
+   "en": "Kevin Trapp",
+   "conf": "high"
+  },
+  "Keylor Navas": {
+   "zh": "纳瓦斯",
+   "en": "Keylor Navas",
+   "conf": "high"
+  },
+  "Khalid Eisa": {
+   "zh": "哈立德·伊萨",
+   "en": "Khalid Eisa",
+   "conf": "low"
+  },
+  "Kiko Casilla": {
+   "zh": "基科·卡西利亚",
+   "en": "Kiko Casilla",
+   "conf": "high"
+  },
+  "Kristijan Kahlina": {
+   "zh": "卡赫利纳",
+   "en": "Kristijan Kahlina",
+   "conf": "low"
+  },
+  "Kylian Mbappé": {
+   "zh": "姆巴佩",
+   "en": "Kylian Mbappé",
+   "conf": "high"
+  },
+  "Lautaro Martínez": {
+   "zh": "劳塔罗",
+   "en": "Lautaro Martínez",
+   "conf": "high"
+  },
+  "Leandro Chichizola": {
+   "zh": "奇奇索拉",
+   "en": "Leandro Chichizola",
+   "conf": "mid"
+  },
+  "Leandro Paredes": {
+   "zh": "帕雷德斯",
+   "en": "Leandro Paredes",
+   "conf": "high"
+  },
+  "Leao Butrón": {
+   "zh": "布特隆",
+   "en": "Leao Butrón",
+   "conf": "mid"
+  },
+  "Leo Franco": {
+   "zh": "莱奥·佛朗哥",
+   "en": "Leo Franco",
+   "conf": "mid"
+  },
+  "Leonardo Campana": {
+   "zh": "坎帕纳",
+   "en": "Leonardo Campana",
+   "conf": "mid"
+  },
+  "Leonardo Cesar Jardim": {
+   "zh": "莱奥·雅尔丁",
+   "en": "Léo Jardim",
+   "conf": "mid"
+  },
+  "Lisandro Martínez": {
+   "zh": "利桑德罗·马丁内斯",
+   "en": "Lisandro Martínez",
+   "conf": "high"
+  },
+  "Lovre Kalinić": {
+   "zh": "卡利尼奇",
+   "en": "Lovre Kalinić",
+   "conf": "mid"
+  },
+  "Luca Zidane": {
+   "zh": "卢卡·齐达内",
+   "en": "Luca Zidane",
+   "conf": "high"
+  },
+  "Lucas Chevalier": {
+   "zh": "舍瓦利耶",
+   "en": "Lucas Chevalier",
+   "conf": "mid"
+  },
+  "Lucas Digne": {
+   "zh": "迪涅",
+   "en": "Lucas Digne",
+   "conf": "high"
+  },
+  "Lucas Hoyos": {
+   "zh": "奥约斯",
+   "en": "Lucas Hoyos",
+   "conf": "low"
+  },
+  "Ludovic Giuly": {
+   "zh": "久利",
+   "en": "Ludovic Giuly",
+   "conf": "high"
+  },
+  "Luis Aurelio Lopez Fernandez": {
+   "zh": "路易斯·洛佩斯",
+   "en": "Luis López",
+   "conf": "low"
+  },
+  "Luis Barraza": {
+   "zh": "巴拉萨",
+   "en": "Luis Barraza",
+   "conf": "low"
+  },
+  "Luis García": {
+   "zh": "路易斯·加西亚",
+   "en": "Luis García",
+   "conf": "mid"
+  },
+  "Luis Suárez": {
+   "zh": "苏亚雷斯",
+   "en": "Luis Suárez",
+   "conf": "high"
+  },
+  "Luka Gavran": {
+   "zh": "加夫兰",
+   "en": "Luka Gavran",
+   "conf": "low"
+  },
+  "Maarten Paes": {
+   "zh": "帕斯",
+   "en": "Maarten Paes",
+   "conf": "mid"
+  },
+  "Malcom Malcom": {
+   "zh": "马尔科姆",
+   "en": "Malcom",
+   "conf": "high"
+  },
+  "Manu Fernández Muñíz": {
+   "zh": "马努·费尔南德斯",
+   "en": "Manu Fernández",
+   "conf": "low"
+  },
+  "Manuel Almunia": {
+   "zh": "阿尔穆尼亚",
+   "en": "Manuel Almunia",
+   "conf": "high"
+  },
+  "Manuel Neuer": {
+   "zh": "诺伊尔",
+   "en": "Manuel Neuer",
+   "conf": "high"
+  },
+  "Manuel Reina Rodríguez": {
+   "zh": "曼努埃尔·雷纳",
+   "en": "Manolo Reina",
+   "conf": "low"
+  },
+  "Marc Bartra": {
+   "zh": "巴尔特拉",
+   "en": "Marc Bartra",
+   "conf": "high"
+  },
+  "Marc-André ter Stegen": {
+   "zh": "特尔施特根",
+   "en": "Marc-André ter Stegen",
+   "conf": "high"
+  },
+  "Marcel Dandjinou": {
+   "zh": "丹吉努",
+   "en": "Marcel Dandjinou",
+   "conf": "low"
+  },
+  "Marcelo Barovero": {
+   "zh": "巴罗韦罗",
+   "en": "Marcelo Barovero",
+   "conf": "mid"
+  },
+  "Marcelo Weigandt": {
+   "zh": "魏甘特",
+   "en": "Marcelo Weigandt",
+   "conf": "mid"
+  },
+  "Marco Amelia": {
+   "zh": "阿梅利亚",
+   "en": "Marco Amelia",
+   "conf": "high"
+  },
+  "Marco Storari": {
+   "zh": "斯托拉里",
+   "en": "Marco Storari",
+   "conf": "high"
+  },
+  "Marco Wölfli": {
+   "zh": "沃尔夫利",
+   "en": "Marco Wölfli",
+   "conf": "mid"
+  },
+  "Marcos Rojo": {
+   "zh": "罗霍",
+   "en": "Marcos Rojo",
+   "conf": "high"
+  },
+  "Mario Fernández": {
+   "zh": "马里奥·费尔南德斯",
+   "en": "Mario Fernández",
+   "conf": "low"
+  },
+  "Mario Galinović": {
+   "zh": "加利诺维奇",
+   "en": "Mario Galinović",
+   "conf": "mid"
+  },
+  "Marko Dmitrovic": {
+   "zh": "德米特罗维奇",
+   "en": "Marko Dmitrović",
+   "conf": "mid"
+  },
+  "Martin Braithwaite": {
+   "zh": "布雷斯韦特",
+   "en": "Martin Braithwaite",
+   "conf": "high"
+  },
+  "Martín Campaña": {
+   "zh": "坎帕尼亚",
+   "en": "Martín Campaña",
+   "conf": "mid"
+  },
+  "Martín Montoya": {
+   "zh": "蒙托亚",
+   "en": "Martín Montoya",
+   "conf": "high"
+  },
+  "Mateo Silvetti": {
+   "zh": "西尔韦蒂",
+   "en": "Mateo Silvetti",
+   "conf": "low"
+  },
+  "Mathew Ryan": {
+   "zh": "瑞安",
+   "en": "Mathew Ryan",
+   "conf": "high"
+  },
+  "Mathieu Gorgelin": {
+   "zh": "戈尔热兰",
+   "en": "Mathieu Gorgelin",
+   "conf": "low"
+  },
+  "Matt Turner": {
+   "zh": "特纳",
+   "en": "Matt Turner",
+   "conf": "high"
+  },
+  "Matthew Freese": {
+   "zh": "弗里斯",
+   "en": "Matthew Freese",
+   "conf": "low"
+  },
+  "Matthieu Dreyer": {
+   "zh": "德雷耶",
+   "en": "Matthieu Dreyer",
+   "conf": "low"
+  },
+  "Matvei Igonen": {
+   "zh": "伊戈宁",
+   "en": "Matvei Igonen",
+   "conf": "low"
+  },
+  "Matz Sels": {
+   "zh": "塞尔斯",
+   "en": "Matz Sels",
+   "conf": "mid"
+  },
+  "Maxime Crepeau": {
+   "zh": "克雷波",
+   "en": "Maxime Crépeau",
+   "conf": "mid"
+  },
+  "Maxime Dupe": {
+   "zh": "迪佩",
+   "en": "Maxime Dupé",
+   "conf": "low"
+  },
+  "Maximo Banguera": {
+   "zh": "班格拉",
+   "en": "Máximo Banguera",
+   "conf": "mid"
+  },
+  "Maxwell": {
+   "zh": "麦斯威尔",
+   "en": "Maxwell",
+   "conf": "high"
+  },
+  "Miguel Pinto": {
+   "zh": "米格尔·平托",
+   "en": "Miguel Pinto",
+   "conf": "mid"
+  },
+  "Miguel Ángel Moya": {
+   "zh": "莫亚",
+   "en": "Miguel Ángel Moya",
+   "conf": "high"
+  },
+  "Mikel Saizar": {
+   "zh": "赛萨尔",
+   "en": "Mikel Saizar",
+   "conf": "low"
+  },
+  "Milton Casco": {
+   "zh": "卡斯科",
+   "en": "Milton Casco",
+   "conf": "mid"
+  },
+  "Mohammed Al-Owais": {
+   "zh": "奥瓦伊斯",
+   "en": "Mohammed Al-Owais",
+   "conf": "high"
+  },
+  "Moisés Muñoz": {
+   "zh": "穆尼奥斯",
+   "en": "Moisés Muñoz",
+   "conf": "mid"
+  },
+  "Mory Diaw": {
+   "zh": "迪奥",
+   "en": "Mory Diaw",
+   "conf": "low"
+  },
+  "Mostafa Shobeir": {
+   "zh": "舒贝尔",
+   "en": "Mostafa Shobeir",
+   "conf": "low"
+  },
+  "Munir El Haddadi": {
+   "zh": "穆尼尔",
+   "en": "Munir El Haddadi",
+   "conf": "high"
+  },
+  "Nahuel Molina": {
+   "zh": "莫利纳",
+   "en": "Nahuel Molina",
+   "conf": "high"
+  },
+  "Nauzet Perez": {
+   "zh": "瑙泽特",
+   "en": "Nauzet Pérez",
+   "conf": "low"
+  },
+  "Nelson Semedo": {
+   "zh": "塞梅多",
+   "en": "Nelson Semedo",
+   "conf": "high"
+  },
+  "Neymar": {
+   "zh": "内马尔",
+   "en": "Neymar",
+   "conf": "high"
+  },
+  "Nicholas Hagen": {
+   "zh": "哈根",
+   "en": "Nicholas Hagen",
+   "conf": "low"
+  },
+  "Nico Paz": {
+   "zh": "尼科·帕斯",
+   "en": "Nico Paz",
+   "conf": "high"
+  },
+  "Nicolás Iván González": {
+   "zh": "尼古拉斯·冈萨雷斯",
+   "en": "Nicolás González",
+   "conf": "high"
+  },
+  "Nicolás Otamendi": {
+   "zh": "奥塔门迪",
+   "en": "Nicolás Otamendi",
+   "conf": "high"
+  },
+  "Noah Allen": {
+   "zh": "诺亚·艾伦",
+   "en": "Noah Allen",
+   "conf": "low"
+  },
+  "Norberto Murara Neto": {
+   "zh": "内托",
+   "en": "Neto",
+   "conf": "high"
+  },
+  "Nordi Mukiele": {
+   "zh": "穆基勒",
+   "en": "Nordi Mukiele",
+   "conf": "high"
+  },
+  "Novak Micovic": {
+   "zh": "米乔维奇",
+   "en": "Novak Mićović",
+   "conf": "low"
+  },
+  "Nuno Mendes": {
+   "zh": "努诺·门德斯",
+   "en": "Nuno Mendes",
+   "conf": "high"
+  },
+  "Odysseas Vlachodimos": {
+   "zh": "弗拉霍迪莫斯",
+   "en": "Odysseas Vlachodimos",
+   "conf": "mid"
+  },
+  "Oier Olazábal": {
+   "zh": "奥伊尔",
+   "en": "Oier",
+   "conf": "mid"
+  },
+  "Oleksandr Shovkovskiy": {
+   "zh": "绍夫科夫斯基",
+   "en": "Oleksandr Shovkovskyi",
+   "conf": "high"
+  },
+  "Ondrej Kolar": {
+   "zh": "科拉日",
+   "en": "Ondřej Kolář",
+   "conf": "low"
+  },
+  "Osvaldo Gaitan": {
+   "zh": "加伊坦",
+   "en": "Nicolás Gaitán",
+   "conf": "high"
+  },
+  "Oswaldo Sánchez": {
+   "zh": "奥斯瓦尔多·桑切斯",
+   "en": "Oswaldo Sánchez",
+   "conf": "high"
+  },
+  "Ousmane Dembélé": {
+   "zh": "登贝莱",
+   "en": "Ousmane Dembélé",
+   "conf": "high"
+  },
+  "Pablo Aimar": {
+   "zh": "艾马尔",
+   "en": "Pablo Aimar",
+   "conf": "high"
+  },
+  "Paco Alcacér": {
+   "zh": "阿尔卡塞尔",
+   "en": "Paco Alcácer",
+   "conf": "high"
+  },
+  "Papu Gomez": {
+   "zh": "帕普·戈麦斯",
+   "en": "Papu Gómez",
+   "conf": "high"
+  },
+  "Patrick Schulte": {
+   "zh": "舒尔特",
+   "en": "Patrick Schulte",
+   "conf": "low"
+  },
+  "Pau López": {
+   "zh": "保·洛佩斯",
+   "en": "Pau López",
+   "conf": "high"
+  },
+  "Paul Bernadrdoni": {
+   "zh": "贝尔纳多尼",
+   "en": "Paul Bernardoni",
+   "conf": "mid"
+  },
+  "Paulinho": {
+   "zh": "保利尼奥",
+   "en": "Paulinho",
+   "conf": "high"
+  },
+  "Pedri": {
+   "zh": "佩德里",
+   "en": "Pedri",
+   "conf": "high"
+  },
+  "Pedro Gallese": {
+   "zh": "加莱塞",
+   "en": "Pedro Gallese",
+   "conf": "mid"
+  },
+  "Pedro Rodriguez": {
+   "zh": "佩德罗",
+   "en": "Pedro",
+   "conf": "high"
+  },
+  "Peter Gulacsi": {
+   "zh": "古拉奇",
+   "en": "Péter Gulácsi",
+   "conf": "high"
+  },
+  "Petr Cech": {
+   "zh": "切赫",
+   "en": "Petr Čech",
+   "conf": "high"
+  },
+  "Phillipe Coutinho": {
+   "zh": "库蒂尼奥",
+   "en": "Philippe Coutinho",
+   "conf": "high"
+  },
+  "Przemysław Tytoń": {
+   "zh": "蒂通",
+   "en": "Przemysław Tytoń",
+   "conf": "mid"
+  },
+  "Rafael Cabral": {
+   "zh": "拉斐尔·卡布拉尔",
+   "en": "Rafael Cabral",
+   "conf": "mid"
+  },
+  "Rafael Romo": {
+   "zh": "罗莫",
+   "en": "Rafael Romo",
+   "conf": "mid"
+  },
+  "Rafinha": {
+   "zh": "拉菲尼亚",
+   "en": "Rafinha",
+   "conf": "high"
+  },
+  "Raphael Schäfer": {
+   "zh": "舍费尔",
+   "en": "Raphael Schäfer",
+   "conf": "mid"
+  },
+  "Raúl Valbuena": {
+   "zh": "巴尔武埃纳",
+   "en": "Raúl Valbuena",
+   "conf": "low"
+  },
+  "Renny Vega": {
+   "zh": "维加",
+   "en": "Renny Vega",
+   "conf": "mid"
+  },
+  "Ricard Puig": {
+   "zh": "里基·普伊格",
+   "en": "Riqui Puig",
+   "conf": "high"
+  },
+  "Ricardo Jerez": {
+   "zh": "里卡多·赫雷斯",
+   "en": "Ricardo Jerez",
+   "conf": "low"
+  },
+  "Ricardo López Felipe": {
+   "zh": "里卡多",
+   "en": "Ricardo",
+   "conf": "mid"
+  },
+  "Robert Taylor": {
+   "zh": "泰勒",
+   "en": "Robert Taylor",
+   "conf": "mid"
+  },
+  "Roberto Fernández Alvarellos": {
+   "zh": "罗伯托·费尔南德斯",
+   "en": "Roberto",
+   "conf": "low"
+  },
+  "Roberto Jiménez Gago": {
+   "zh": "罗伯托·希门尼斯",
+   "en": "Roberto Jiménez",
+   "conf": "mid"
+  },
+  "Roberto Junior Fernández": {
+   "zh": "胡尼奥尔·费尔南德斯",
+   "en": "Roberto Junior Fernández",
+   "conf": "low"
+  },
+  "Rodrigo De Paul": {
+   "zh": "德保罗",
+   "en": "Rodrigo De Paul",
+   "conf": "high"
+  },
+  "Roman Burki": {
+   "zh": "比尔基",
+   "en": "Roman Bürki",
+   "conf": "high"
+  },
+  "Roman Celentano": {
+   "zh": "切伦塔诺",
+   "en": "Roman Celentano",
+   "conf": "low"
+  },
+  "Roman Pavlík": {
+   "zh": "帕夫利克",
+   "en": "Roman Pavlík",
+   "conf": "low"
+  },
+  "Ronaldinho": {
+   "zh": "罗纳尔迪尼奥",
+   "en": "Ronaldinho",
+   "conf": "high"
+  },
+  "Ruben Blanco": {
+   "zh": "鲁文·布兰科",
+   "en": "Rubén Blanco",
+   "conf": "mid"
+  },
+  "Rubén Martínez Andrade": {
+   "zh": "鲁文·马丁内斯",
+   "en": "Rubén Martínez",
+   "conf": "low"
+  },
+  "Rubén Pérez Chueca": {
+   "zh": "鲁文·佩雷斯",
+   "en": "Rubén Pérez",
+   "conf": "low"
+  },
+  "Rui Patricio": {
+   "zh": "帕特里西奥",
+   "en": "Rui Patrício",
+   "conf": "high"
+  },
+  "Rui Silva": {
+   "zh": "鲁伊·席尔瓦",
+   "en": "Rui Silva",
+   "conf": "mid"
+  },
+  "Ruslan Neshcheret": {
+   "zh": "涅谢列特",
+   "en": "Ruslan Neshcheret",
+   "conf": "low"
+  },
+  "Rémy Vercoutre": {
+   "zh": "韦尔库特",
+   "en": "Rémy Vercoutre",
+   "conf": "mid"
+  },
+  "Salvatore Sirigu": {
+   "zh": "西里古",
+   "en": "Salvatore Sirigu",
+   "conf": "high"
+  },
+  "Samir Hadjaoui": {
+   "zh": "哈贾维",
+   "en": "Samir Hadjaoui",
+   "conf": "low"
+  },
+  "Samuel Eto'o": {
+   "zh": "埃托奥",
+   "en": "Samuel Eto'o",
+   "conf": "high"
+  },
+  "Santiago Morales": {
+   "zh": "莫拉莱斯",
+   "en": "Santiago Morales",
+   "conf": "low"
+  },
+  "Sean Johnson": {
+   "zh": "肖恩·约翰逊",
+   "en": "Sean Johnson",
+   "conf": "mid"
+  },
+  "Sergi Roberto": {
+   "zh": "塞尔吉·罗伯托",
+   "en": "Sergi Roberto",
+   "conf": "high"
+  },
+  "Sergio Agüero": {
+   "zh": "阿圭罗",
+   "en": "Sergio Agüero",
+   "conf": "high"
+  },
+  "Sergio Alvarez": {
+   "zh": "塞尔吉奥·阿尔瓦雷斯",
+   "en": "Sergio Álvarez",
+   "conf": "mid"
+  },
+  "Sergio Aragoneses": {
+   "zh": "阿拉贡内塞斯",
+   "en": "Sergio Aragoneses",
+   "conf": "low"
+  },
+  "Sergio Asenjo": {
+   "zh": "阿森霍",
+   "en": "Sergio Asenjo",
+   "conf": "high"
+  },
+  "Sergio Busquets": {
+   "zh": "布斯克茨",
+   "en": "Sergio Busquets",
+   "conf": "high"
+  },
+  "Sergio Herrera Piron": {
+   "zh": "塞尔吉奥·埃雷拉",
+   "en": "Sergio Herrera",
+   "conf": "mid"
+  },
+  "Sergio Ramos": {
+   "zh": "拉莫斯",
+   "en": "Sergio Ramos",
+   "conf": "high"
+  },
+  "Sergio Reguilon": {
+   "zh": "雷吉隆",
+   "en": "Sergio Reguilón",
+   "conf": "high"
+  },
+  "Sergio Rico": {
+   "zh": "里科",
+   "en": "Sergio Rico",
+   "conf": "high"
+  },
+  "Sergio Sánchez Sánchez": {
+   "zh": "塞尔吉奥·桑切斯",
+   "en": "Sergio Sánchez",
+   "conf": "low"
+  },
+  "Seydou Keita": {
+   "zh": "凯塔",
+   "en": "Seydou Keita",
+   "conf": "high"
+  },
+  "Silvio Proto": {
+   "zh": "普罗托",
+   "en": "Silvio Proto",
+   "conf": "mid"
+  },
+  "Simon Mignolet": {
+   "zh": "米尼奥莱",
+   "en": "Simon Mignolet",
+   "conf": "high"
+  },
+  "Stefan Frei": {
+   "zh": "弗赖",
+   "en": "Stefan Frei",
+   "conf": "mid"
+  },
+  "Stefano Sorrentino": {
+   "zh": "索伦蒂诺",
+   "en": "Stefano Sorrentino",
+   "conf": "mid"
+  },
+  "Steve Mandanda": {
+   "zh": "曼丹达",
+   "en": "Steve Mandanda",
+   "conf": "high"
+  },
+  "Stipe Pletikosa": {
+   "zh": "普莱蒂科萨",
+   "en": "Stipe Pletikosa",
+   "conf": "high"
+  },
+  "Stole Dimitrievski": {
+   "zh": "迪米特里耶夫斯基",
+   "en": "Stole Dimitrievski",
+   "conf": "mid"
+  },
+  "Sylvinho": {
+   "zh": "西尔维尼奥",
+   "en": "Sylvinho",
+   "conf": "high"
+  },
+  "Telasco Segovia": {
+   "zh": "塞哥维亚",
+   "en": "Telasco Segovia",
+   "conf": "mid"
+  },
+  "Thiago Alcântara": {
+   "zh": "蒂亚戈",
+   "en": "Thiago",
+   "conf": "high"
+  },
+  "Thiago Almada": {
+   "zh": "阿尔马达",
+   "en": "Thiago Almada",
+   "conf": "high"
+  },
+  "Thibaut Courtois": {
+   "zh": "库尔图瓦",
+   "en": "Thibaut Courtois",
+   "conf": "high"
+  },
+  "Thierry Henry": {
+   "zh": "亨利",
+   "en": "Thierry Henry",
+   "conf": "high"
+  },
+  "Thomas Gillier": {
+   "zh": "吉利耶",
+   "en": "Thomas Gillier",
+   "conf": "low"
+  },
+  "Tim Melia": {
+   "zh": "梅利亚",
+   "en": "Tim Melia",
+   "conf": "low"
+  },
+  "Tim Wiese": {
+   "zh": "维泽",
+   "en": "Tim Wiese",
+   "conf": "high"
+  },
+  "Timo Hildebrand": {
+   "zh": "希尔德布兰德",
+   "en": "Timo Hildebrand",
+   "conf": "high"
+  },
+  "Tomás Vaclik": {
+   "zh": "瓦茨利克",
+   "en": "Tomáš Vaclík",
+   "conf": "mid"
+  },
+  "Trincão": {
+   "zh": "特林康",
+   "en": "Trincão",
+   "conf": "high"
+  },
+  "Unai Simon": {
+   "zh": "乌奈·西蒙",
+   "en": "Unai Simón",
+   "conf": "high"
+  },
+  "Urko Pardo": {
+   "zh": "乌尔科·帕尔多",
+   "en": "Urko Pardo",
+   "conf": "mid"
+  },
+  "Vicente Guaita": {
+   "zh": "瓜伊塔",
+   "en": "Vicente Guaita",
+   "conf": "high"
+  },
+  "Victor": {
+   "zh": "维克托",
+   "en": "Victor",
+   "conf": "mid"
+  },
+  "Vid Belec": {
+   "zh": "贝莱茨",
+   "en": "Vid Belec",
+   "conf": "low"
+  },
+  "Vincent Enyeama": {
+   "zh": "恩耶亚马",
+   "en": "Vincent Enyeama",
+   "conf": "high"
+  },
+  "Vino Barclett": {
+   "zh": "巴克利特",
+   "en": "Vino Barclett",
+   "conf": "low"
+  },
+  "Vladan Kujović": {
+   "zh": "库约维奇",
+   "en": "Vladan Kujović",
+   "conf": "low"
+  },
+  "Vladimir Stojković": {
+   "zh": "斯托伊科维奇",
+   "en": "Vladimir Stojković",
+   "conf": "mid"
+  },
+  "Wilfredo Caballero": {
+   "zh": "卡瓦列罗",
+   "en": "Willy Caballero",
+   "conf": "high"
+  },
+  "Willard Mwanza": {
+   "zh": "姆万扎",
+   "en": "Willard Mwanza",
+   "conf": "low"
+  },
+  "Wojciech Szczęsny": {
+   "zh": "什琴斯尼",
+   "en": "Wojciech Szczęsny",
+   "conf": "high"
+  },
+  "Wuilker Farinez": {
+   "zh": "法里涅斯",
+   "en": "Wuilker Fariñez",
+   "conf": "mid"
+  },
+  "Xabi Irureta": {
+   "zh": "伊鲁雷塔",
+   "en": "Xabi Irureta",
+   "conf": "low"
+  },
+  "Xavi": {
+   "zh": "哈维",
+   "en": "Xavi",
+   "conf": "high"
+  },
+  "Yann Sommer": {
+   "zh": "索默",
+   "en": "Yann Sommer",
+   "conf": "high"
+  },
+  "Yassine Bounou": {
+   "zh": "布努",
+   "en": "Yassine Bounou",
+   "conf": "high"
+  },
+  "Yaya Touré": {
+   "zh": "亚亚·图雷",
+   "en": "Yaya Touré",
+   "conf": "high"
+  },
+  "Yazeed Abulaila": {
+   "zh": "阿布莱拉",
+   "en": "Yazeed Abulaila",
+   "conf": "low"
+  },
+  "Yoel Rodríguez Oterino": {
+   "zh": "约埃尔",
+   "en": "Yoel Rodríguez",
+   "conf": "mid"
+  },
+  "Zackary Steffen": {
+   "zh": "斯特芬",
+   "en": "Zack Steffen",
+   "conf": "high"
+  },
+  "Zlatan Ibrahimović": {
+   "zh": "伊布拉希莫维奇",
+   "en": "Zlatan Ibrahimović",
+   "conf": "high"
+  },
+  "Éric Abidal": {
+   "zh": "阿比达尔",
+   "en": "Éric Abidal",
+   "conf": "high"
+  },
+  "Éver Banega": {
+   "zh": "巴内加",
+   "en": "Éver Banega",
+   "conf": "high"
+  },
+  "Óscar Ustari": {
+   "zh": "乌斯塔里",
+   "en": "Óscar Ustari",
+   "conf": "mid"
+  },
+  "Anssumane Fati": {
+   "zh": "安苏·法蒂",
+   "en": "Ansu Fati",
+   "conf": "high"
+  },
+  "Augusto Fernández": {
+   "zh": "奥古斯托·费尔南德斯",
+   "en": "Augusto Fernández",
+   "conf": "high"
+  },
+  "Carles Aleña": {
+   "zh": "阿莱尼亚",
+   "en": "Carles Aleñá",
+   "conf": "high"
+  },
+  "Carles Puyol": {
+   "zh": "普约尔",
+   "en": "Carles Puyol",
+   "conf": "high"
+  },
+  "Carlos Soler": {
+   "zh": "卡洛斯·索莱尔",
+   "en": "Carlos Soler",
+   "conf": "high"
+  },
+  "Casemiro": {
+   "zh": "卡塞米罗",
+   "en": "Casemiro",
+   "conf": "high"
+  },
+  "Clément Lenglet": {
+   "zh": "朗格莱",
+   "en": "Clément Lenglet",
+   "conf": "high"
+  },
+  "Cristian Gabriel Romero": {
+   "zh": "克里斯蒂安·罗梅罗",
+   "en": "Cristian Romero",
+   "conf": "high"
+  },
+  "Fafa Picault": {
+   "zh": "法法·皮科",
+   "en": "Fafà Picault",
+   "conf": "mid"
+  },
+  "Gabriel Mercado": {
+   "zh": "梅尔卡多",
+   "en": "Gabriel Mercado",
+   "conf": "high"
+  },
+  "Giovani Dos Santos": {
+   "zh": "吉奥瓦尼·多斯桑托斯",
+   "en": "Giovani dos Santos",
+   "conf": "high"
+  },
+  "Guido Rodríguez": {
+   "zh": "吉多·罗德里格斯",
+   "en": "Guido Rodríguez",
+   "conf": "high"
+  },
+  "Hernán Crespo": {
+   "zh": "克雷斯波",
+   "en": "Hernán Crespo",
+   "conf": "high"
+  },
+  "Ilaix Kourouma": {
+   "zh": "伊莱克斯·莫里巴",
+   "en": "Ilaix Moriba",
+   "conf": "mid"
+  },
+  "Javier Pastore": {
+   "zh": "帕斯托雷",
+   "en": "Javier Pastore",
+   "conf": "high"
+  },
+  "Jérémy Mathieu": {
+   "zh": "马蒂厄",
+   "en": "Jérémy Mathieu",
+   "conf": "high"
+  },
+  "Lucas Pratto": {
+   "zh": "普拉托",
+   "en": "Lucas Pratto",
+   "conf": "high"
+  },
+  "Marco Verratti": {
+   "zh": "维拉蒂",
+   "en": "Marco Verratti",
+   "conf": "high"
+  },
+  "Marquinhos": {
+   "zh": "马尔基尼奥斯",
+   "en": "Marquinhos",
+   "conf": "high"
+  },
+  "Martín Demichelis": {
+   "zh": "德米凯利斯",
+   "en": "Martín Demichelis",
+   "conf": "high"
+  },
+  "Matias Rojas": {
+   "zh": "马蒂亚斯·罗哈斯",
+   "en": "Matías Rojas",
+   "conf": "high"
+  },
+  "Micael": {
+   "zh": "米卡埃尔",
+   "en": "Micael",
+   "conf": "mid"
+  },
+  "Oscar Mingueza": {
+   "zh": "明格萨",
+   "en": "Óscar Mingueza",
+   "conf": "high"
+  },
+  "Paulo Dybala": {
+   "zh": "迪巴拉",
+   "en": "Paulo Dybala",
+   "conf": "high"
+  },
+  "Presnel Kimpembe": {
+   "zh": "金彭贝",
+   "en": "Presnel Kimpembe",
+   "conf": "high"
+  },
+  "Ronald Araujo": {
+   "zh": "阿劳霍",
+   "en": "Ronald Araújo",
+   "conf": "high"
+  },
+  "Samuel Umtiti": {
+   "zh": "乌姆蒂蒂",
+   "en": "Samuel Umtiti",
+   "conf": "high"
+  },
+  "Sandro Ramírez": {
+   "zh": "桑德罗·拉米雷斯",
+   "en": "Sandro Ramírez",
+   "conf": "high"
+  },
+  "Sergino Dest": {
+   "zh": "德斯特",
+   "en": "Sergiño Dest",
+   "conf": "high"
+  },
+  "Tadeo Allende": {
+   "zh": "塔德奥·阿连德",
+   "en": "Tadeo Allende",
+   "conf": "mid"
+  },
+  "Tomas Aviles": {
+   "zh": "托马斯·阿维莱斯",
+   "en": "Tomás Avilés",
+   "conf": "mid"
+  },
+  "Ángel Di María": {
+   "zh": "迪马利亚",
+   "en": "Ángel Di María",
+   "conf": "high"
+  },
+  "Érik Lamela": {
+   "zh": "拉梅拉",
+   "en": "Érik Lamela",
+   "conf": "high"
+  }
+ },
+ "stadiums": {
+  "AT&T Stadium": {
+   "zh": "AT&T体育场",
+   "en": "AT&T Stadium",
+   "conf": "high"
+  },
+  "Ahmad bin Ali Stadium": {
+   "zh": "艾哈迈德·本·阿里体育场",
+   "en": "Ahmad bin Ali Stadium",
+   "conf": "high",
+   "es": "Estadio Ahmad bin Ali"
+  },
+  "Allianz Field": {
+   "zh": "安联球场（圣保罗）",
+   "en": "Allianz Field",
+   "conf": "mid"
+  },
+  "Allianz Riviera": {
+   "zh": "安联里维埃拉球场",
+   "en": "Allianz Riviera",
+   "conf": "high"
+  },
+  "Amsterdam Arena": {
+   "zh": "阿姆斯特丹竞技场",
+   "en": "Amsterdam Arena",
+   "conf": "high"
+  },
+  "Anoeta": {
+   "zh": "阿诺埃塔球场",
+   "en": "Anoeta",
+   "conf": "high"
+  },
+  "Arena AufSchalke": {
+   "zh": "傲赴沙尔克球场",
+   "en": "Arena AufSchalke",
+   "conf": "mid"
+  },
+  "Arena Corinthians": {
+   "zh": "科林蒂安竞技场",
+   "en": "Arena Corinthians",
+   "conf": "high"
+  },
+  "Arena Pantanal": {
+   "zh": "潘塔纳尔竞技场",
+   "en": "Arena Pantanal",
+   "conf": "high"
+  },
+  "Arke Stadion, Enschede": {
+   "zh": "阿尔克球场",
+   "en": "Arke Stadion",
+   "conf": "mid",
+   "city": {
+    "zh": "恩斯赫德",
+    "en": "Enschede"
+   },
+   "country": "netherlands"
+  },
+  "Arrowhead Stadium": {
+   "zh": "箭头体育场",
+   "en": "Arrowhead Stadium",
+   "conf": "high"
+  },
+  "BBVA Compass Stadium": {
+   "zh": "BBVA康帕斯体育场",
+   "en": "BBVA Compass Stadium",
+   "conf": "mid"
+  },
+  "BMO Field": {
+   "zh": "BMO球场",
+   "en": "BMO Field",
+   "conf": "high"
+  },
+  "BMO Stadium": {
+   "zh": "BMO体育场",
+   "en": "BMO Stadium",
+   "conf": "high"
+  },
+  "Bangabandhu National Stadium": {
+   "zh": "邦加班度国家体育场",
+   "en": "Bangabandhu National Stadium",
+   "conf": "mid",
+   "es": "Estadio Nacional Bangabandhu"
+  },
+  "BayArena": {
+   "zh": "拜耳竞技场",
+   "en": "BayArena",
+   "conf": "high"
+  },
+  "Beijing National Stadium, Beijing": {
+   "zh": "国家体育场（鸟巢）",
+   "en": "Beijing National Stadium",
+   "conf": "high",
+   "city": {
+    "zh": "北京",
+    "en": "Beijing",
+    "es": "Pekín"
+   },
+   "country": "china",
+   "es": "Estadio Nacional de Pekín"
+  },
+  "Beijing Workers' Stadium, Beijing": {
+   "zh": "北京工人体育场",
+   "en": "Beijing Workers' Stadium",
+   "conf": "high",
+   "city": {
+    "zh": "北京",
+    "en": "Beijing",
+    "es": "Pekín"
+   },
+   "country": "china",
+   "es": "Estadio de los Trabajadores de Pekín"
+  },
+  "Bloomfield Stadium": {
+   "zh": "布卢姆菲尔德球场",
+   "en": "Bloomfield Stadium",
+   "conf": "high",
+   "es": "Estadio Bloomfield"
+  },
+  "Boris Paichadze Dinamo Arena": {
+   "zh": "鲍里斯·派恰泽迪纳摩竞技场",
+   "en": "Boris Paichadze Dinamo Arena",
+   "conf": "mid"
+  },
+  "Camp Nou": {
+   "zh": "诺坎普球场",
+   "en": "Camp Nou",
+   "conf": "high"
+  },
+  "Celtic Park": {
+   "zh": "凯尔特公园球场",
+   "en": "Celtic Park",
+   "conf": "high"
+  },
+  "Chase Stadium": {
+   "zh": "大通球场",
+   "en": "Chase Stadium",
+   "conf": "high"
+  },
+  "Children’s Mercy Park": {
+   "zh": "儿童慈善公园球场",
+   "en": "Children's Mercy Park",
+   "conf": "mid"
+  },
+  "Citi Field": {
+   "zh": "花旗球场",
+   "en": "Citi Field",
+   "conf": "high"
+  },
+  "Ciudad de Valencia": {
+   "zh": "瓦伦西亚城球场",
+   "en": "Estadi Ciutat de València",
+   "conf": "high",
+   "es": "Estadio Ciudad de Valencia"
+  },
+  "Coliseum Alfonso Pérez": {
+   "zh": "阿方索·佩雷斯竞技场",
+   "en": "Coliseum Alfonso Pérez",
+   "conf": "high"
+  },
+  "Commerzbank Arena": {
+   "zh": "商业银行竞技场",
+   "en": "Commerzbank Arena",
+   "conf": "high"
+  },
+  "DRV PNK Stadium": {
+   "zh": "DRV PNK球场",
+   "en": "DRV PNK Stadium",
+   "conf": "high"
+  },
+  "Dignity Health Sports Park": {
+   "zh": "尊严健康运动公园",
+   "en": "Dignity Health Sports Park",
+   "conf": "mid"
+  },
+  "Donbass Arena": {
+   "zh": "顿巴斯竞技场",
+   "en": "Donbass Arena",
+   "conf": "high"
+  },
+  "Dynamo Stadium": {
+   "zh": "迪纳摩体育场",
+   "en": "Dynamo Stadium",
+   "conf": "mid"
+  },
+  "El Madrigal": {
+   "zh": "马德里加尔球场",
+   "en": "El Madrigal",
+   "conf": "high"
+  },
+  "El Sardinero": {
+   "zh": "萨迪内罗球场",
+   "en": "El Sardinero",
+   "conf": "high"
+  },
+  "Emirates Stadium": {
+   "zh": "酋长球场",
+   "en": "Emirates Stadium",
+   "conf": "high"
+  },
+  "Empower Field at Mile High": {
+   "zh": "里高Empower球场",
+   "en": "Empower Field at Mile High",
+   "conf": "mid"
+  },
+  "Estadi Municipal de Montilivi": {
+   "zh": "蒙蒂利维球场",
+   "en": "Estadi Municipal de Montilivi",
+   "conf": "high",
+   "es": "Estadio Municipal de Montilivi"
+  },
+  "Estadi Olímpic Lluís Companys": {
+   "zh": "路易斯·孔帕尼斯奥林匹克体育场",
+   "en": "Estadi Olímpic Lluís Companys",
+   "conf": "high",
+   "es": "Estadio Olímpico Lluís Companys"
+  },
+  "Estadi de Son Moix": {
+   "zh": "松莫伊斯球场",
+   "en": "Estadi de Son Moix",
+   "conf": "high",
+   "es": "Estadio de Son Moix"
+  },
+  "Estadio BBVA Bancomer": {
+   "zh": "BBVA球场",
+   "en": "Estadio BBVA",
+   "conf": "mid"
+  },
+  "Estadio Balaídos": {
+   "zh": "巴拉伊多斯球场",
+   "en": "Estadio Balaídos",
+   "conf": "high"
+  },
+  "Estadio Benito Villamarin": {
+   "zh": "贝尼托·比利亚马林球场",
+   "en": "Estadio Benito Villamarín",
+   "conf": "high"
+  },
+  "Estadio Bernabéu": {
+   "zh": "伯纳乌球场",
+   "en": "Estadio Santiago Bernabéu",
+   "conf": "high"
+  },
+  "Estadio Brigadier General Estanislao López": {
+   "zh": "埃斯塔尼斯劳·洛佩斯准将球场",
+   "en": "Estadio Brigadier General Estanislao López",
+   "conf": "mid"
+  },
+  "Estadio Centenario, Armenia": {
+   "zh": "亚美尼亚百年纪念球场",
+   "en": "Estadio Centenario (Armenia)",
+   "conf": "low",
+   "city": {
+    "zh": "亚美尼亚",
+    "en": "Armenia"
+   },
+   "country": "colombia",
+   "es": "Estadio Centenario"
+  },
+  "Estadio Ciudad de La Plata": {
+   "zh": "拉普拉塔城球场",
+   "en": "Estadio Ciudad de La Plata",
+   "conf": "mid"
+  },
+  "Estadio Cornellà-El Prat": {
+   "zh": "科内利亚-埃尔普拉特球场",
+   "en": "Estadio Cornellà-El Prat",
+   "conf": "high"
+  },
+  "Estadio Defensores del Chaco": {
+   "zh": "查科守卫者球场",
+   "en": "Estadio Defensores del Chaco",
+   "conf": "high"
+  },
+  "Estadio El Alcoraz": {
+   "zh": "阿尔科拉斯球场",
+   "en": "Estadio El Alcoraz",
+   "conf": "mid"
+  },
+  "Estadio El Molinón": {
+   "zh": "莫利农球场",
+   "en": "Estadio El Molinón",
+   "conf": "high"
+  },
+  "Estadio El Sadar": {
+   "zh": "萨达尔球场",
+   "en": "Estadio El Sadar",
+   "conf": "high"
+  },
+  "Estadio Heliodoro Rodríguez López": {
+   "zh": "埃利奥多罗·罗德里格斯·洛佩斯球场",
+   "en": "Estadio Heliodoro Rodríguez López",
+   "conf": "mid"
+  },
+  "Estadio Hernán Ramírez Villegas, Pereira, Colombia": {
+   "zh": "埃尔南·拉米雷斯·比列加斯球场",
+   "en": "Estadio Hernán Ramírez Villegas",
+   "conf": "low",
+   "city": {
+    "zh": "佩雷拉",
+    "en": "Pereira"
+   },
+   "country": "colombia"
+  },
+  "Estadio José Pachencho Romero": {
+   "zh": "何塞·帕琴乔·罗梅罗球场",
+   "en": "Estadio José Pachencho Romero",
+   "conf": "mid"
+  },
+  "Estadio José Rico Pérez": {
+   "zh": "何塞·里科·佩雷斯球场",
+   "en": "Estadio José Rico Pérez",
+   "conf": "mid"
+  },
+  "Estadio La Portada": {
+   "zh": "拉波塔达球场",
+   "en": "Estadio La Portada",
+   "conf": "mid"
+  },
+  "Estadio La Romareda": {
+   "zh": "罗马雷达球场",
+   "en": "Estadio La Romareda",
+   "conf": "high"
+  },
+  "Estadio La Rosaleda": {
+   "zh": "罗萨莱达球场",
+   "en": "Estadio La Rosaleda",
+   "conf": "high"
+  },
+  "Estadio Malvinas Argentinas": {
+   "zh": "马尔维纳斯阿根廷球场",
+   "en": "Estadio Malvinas Argentinas",
+   "conf": "mid"
+  },
+  "Estadio Mario Alberto Kempes": {
+   "zh": "马里奥·肯佩斯球场",
+   "en": "Estadio Mario Alberto Kempes",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "Estadio Martínez Valero": {
+   "zh": "马丁内斯·巴莱罗球场",
+   "en": "Estadio Martínez Valero",
+   "conf": "mid"
+  },
+  "Estadio Mateo Flores": {
+   "zh": "马特奥·弗洛雷斯球场",
+   "en": "Estadio Mateo Flores",
+   "conf": "mid"
+  },
+  "Estadio Mendizorroza": {
+   "zh": "门迪索罗萨球场",
+   "en": "Estadio Mendizorroza",
+   "conf": "high"
+  },
+  "Estadio Metropolitano Roberto Meléndez": {
+   "zh": "罗伯托·梅伦德斯都会球场",
+   "en": "Estadio Metropolitano Roberto Meléndez",
+   "conf": "mid"
+  },
+  "Estadio Metropolitano de Lara": {
+   "zh": "拉腊都会球场",
+   "en": "Estadio Metropolitano de Lara",
+   "conf": "mid"
+  },
+  "Estadio Monumental 'Antonio Vespucio Liberti'": {
+   "zh": "纪念碑球场",
+   "en": "Estadio Monumental",
+   "conf": "high"
+  },
+  "Estadio Municipal José Zorrilla": {
+   "zh": "何塞·索里利亚球场",
+   "en": "Estadio Municipal José Zorrilla",
+   "conf": "high"
+  },
+  "Estadio Municipal de Butarque": {
+   "zh": "布塔克球场",
+   "en": "Estadio Municipal de Butarque",
+   "conf": "high"
+  },
+  "Estadio Municipal de Chapín": {
+   "zh": "查平球场",
+   "en": "Estadio Municipal de Chapín",
+   "conf": "mid"
+  },
+  "Estadio Municipal de Concepción": {
+   "zh": "康塞普西翁市政球场",
+   "en": "Estadio Municipal de Concepción",
+   "conf": "mid"
+  },
+  "Estadio Municipal de Ipurúa": {
+   "zh": "伊普鲁阿球场",
+   "en": "Estadio Municipal de Ipurúa",
+   "conf": "high"
+  },
+  "Estadio Nacional": {
+   "zh": "秘鲁国家体育场",
+   "en": "Estadio Nacional (Lima)",
+   "conf": "mid"
+  },
+  "Estadio Nacional Julio Martínez Prádanos": {
+   "zh": "智利国家体育场",
+   "en": "Estadio Nacional Julio Martínez Prádanos",
+   "conf": "high"
+  },
+  "Estadio Nemesio Camacho 'El Campín'": {
+   "zh": "坎平球场",
+   "en": "Estadio El Campín",
+   "conf": "mid"
+  },
+  "Estadio Nuevo Arcángel": {
+   "zh": "新阿坎赫尔球场",
+   "en": "Estadio Nuevo Arcángel",
+   "conf": "mid"
+  },
+  "Estadio Nuevo Colombino": {
+   "zh": "新哥伦比诺球场",
+   "en": "Estadio Nuevo Colombino",
+   "conf": "mid"
+  },
+  "Estadio Nuevo Condomina": {
+   "zh": "新孔多米纳球场",
+   "en": "Estadio Nuevo Condomina",
+   "conf": "mid"
+  },
+  "Estadio Olímpico Atahualpa": {
+   "zh": "阿塔瓦尔帕奥林匹克体育场",
+   "en": "Estadio Olímpico Atahualpa",
+   "conf": "mid"
+  },
+  "Estadio Palogrande, Manizales": {
+   "zh": "帕洛格兰德球场",
+   "en": "Estadio Palogrande",
+   "conf": "low",
+   "city": {
+    "zh": "马尼萨莱斯",
+    "en": "Manizales"
+   },
+   "country": "colombia"
+  },
+  "Estadio Polideportivo Cachamay": {
+   "zh": "卡查迈综合体育场",
+   "en": "Estadio Polideportivo Cachamay",
+   "conf": "low"
+  },
+  "Estadio Ramón Sánchez Pizjuan": {
+   "zh": "皮斯胡安球场",
+   "en": "Estadio Ramón Sánchez-Pizjuán",
+   "conf": "high"
+  },
+  "Estadio Ramón de Carranza": {
+   "zh": "卡兰萨球场",
+   "en": "Estadio Ramón de Carranza",
+   "conf": "high"
+  },
+  "Estadio Reyno de Navarra": {
+   "zh": "纳瓦拉王国球场",
+   "en": "Estadio Reyno de Navarra",
+   "conf": "high"
+  },
+  "Estadio Riazor": {
+   "zh": "里亚索球场",
+   "en": "Estadio Riazor",
+   "conf": "high"
+  },
+  "Estadio San Juan del Bicentenario": {
+   "zh": "圣胡安两百周年球场",
+   "en": "Estadio San Juan del Bicentenario",
+   "conf": "mid"
+  },
+  "Estadio Vicente Calderón": {
+   "zh": "卡尔德隆球场",
+   "en": "Estadio Vicente Calderón",
+   "conf": "high"
+  },
+  "Estadio Wanda Metropolitano": {
+   "zh": "万达大都会球场",
+   "en": "Estadio Wanda Metropolitano",
+   "conf": "high"
+  },
+  "Estadio de Gran Canaria": {
+   "zh": "大加那利球场",
+   "en": "Estadio de Gran Canaria",
+   "conf": "high"
+  },
+  "Estadio de La Cartuja": {
+   "zh": "卡尔图哈球场",
+   "en": "Estadio de La Cartuja",
+   "conf": "high"
+  },
+  "Estadio de la Cerámica": {
+   "zh": "陶瓷球场",
+   "en": "Estadio de la Cerámica",
+   "conf": "high"
+  },
+  "Estadio de los Juegos Mediterráneos": {
+   "zh": "地中海运动会球场",
+   "en": "Estadio de los Juegos Mediterráneos",
+   "conf": "high"
+  },
+  "Estadio Único Madre de Ciudades": {
+   "zh": "城市之母球场",
+   "en": "Estadio Único Madre de Ciudades",
+   "conf": "mid"
+  },
+  "Estádio 11 de Novembro": {
+   "zh": "11月11日体育场",
+   "en": "Estádio 11 de Novembro",
+   "conf": "mid",
+   "es": "Estadio 11 de Noviembre"
+  },
+  "Estádio Beira-Rio": {
+   "zh": "贝拉里奥球场",
+   "en": "Estádio Beira-Rio",
+   "conf": "high",
+   "es": "Estadio Beira-Rio"
+  },
+  "Estádio José Alvalade": {
+   "zh": "阿尔瓦拉德球场",
+   "en": "Estádio José Alvalade",
+   "conf": "high",
+   "es": "Estadio José Alvalade"
+  },
+  "Estádio Maracanã": {
+   "zh": "马拉卡纳球场",
+   "en": "Estádio Maracanã",
+   "conf": "high",
+   "es": "Estadio Maracaná"
+  },
+  "Estádio Mineirão": {
+   "zh": "米内朗球场",
+   "en": "Estádio Mineirão",
+   "conf": "high",
+   "es": "Estadio Mineirão"
+  },
+  "Estádio Nacional Mané Garrincha": {
+   "zh": "加林查国家体育场",
+   "en": "Estádio Nacional Mané Garrincha",
+   "conf": "high",
+   "es": "Estadio Nacional Mané Garrincha"
+  },
+  "Estádio Olímpico Nilton Santos": {
+   "zh": "尼尔顿·桑托斯奥林匹克体育场",
+   "en": "Estádio Olímpico Nilton Santos",
+   "conf": "high",
+   "es": "Estadio Olímpico Nilton Santos"
+  },
+  "Estádio Olímpico Pedro Ludovico Teixeira": {
+   "zh": "佩德罗·卢多维科奥林匹克体育场",
+   "en": "Estádio Olímpico Pedro Ludovico Teixeira",
+   "conf": "mid",
+   "es": "Estadio Olímpico Pedro Ludovico Teixeira"
+  },
+  "Estádio da Luz": {
+   "zh": "光明球场",
+   "en": "Estádio da Luz",
+   "conf": "high",
+   "es": "Estadio da Luz"
+  },
+  "Etihad Stadium": {
+   "zh": "伊蒂哈德球场",
+   "en": "Etihad Stadium",
+   "conf": "high"
+  },
+  "FedEx Field": {
+   "zh": "联邦快递球场",
+   "en": "FedExField",
+   "conf": "high"
+  },
+  "Friends Arena": {
+   "zh": "友谊竞技场",
+   "en": "Friends Arena",
+   "conf": "high"
+  },
+  "GSP Stadium": {
+   "zh": "GSP体育场",
+   "en": "GSP Stadium",
+   "conf": "mid",
+   "es": "Estadio GSP"
+  },
+  "Galgenwaard Stadion, Utrecht": {
+   "zh": "加尔亨瓦尔德球场",
+   "en": "Stadion Galgenwaard",
+   "conf": "low",
+   "city": {
+    "zh": "乌得勒支",
+    "en": "Utrecht"
+   },
+   "country": "netherlands"
+  },
+  "Geodis Park": {
+   "zh": "吉奥迪斯公园球场",
+   "en": "Geodis Park",
+   "conf": "mid"
+  },
+  "Gillette Stadium": {
+   "zh": "吉列体育场",
+   "en": "Gillette Stadium",
+   "conf": "high"
+  },
+  "Gottlieb-Daimler-Stadion": {
+   "zh": "戈特利布-戴姆勒球场",
+   "en": "Gottlieb-Daimler-Stadion",
+   "conf": "high"
+  },
+  "Hard Rock Stadium": {
+   "zh": "硬石体育场",
+   "en": "Hard Rock Stadium",
+   "conf": "high"
+  },
+  "Hong Kong Stadium": {
+   "zh": "香港大球场",
+   "en": "Hong Kong Stadium",
+   "conf": "high",
+   "es": "Estadio de Hong Kong"
+  },
+  "Iberostar Estadi": {
+   "zh": "伊贝罗之星球场",
+   "en": "Iberostar Estadi",
+   "conf": "mid"
+  },
+  "Inter&Co Stadium": {
+   "zh": "Inter&Co球场",
+   "en": "Inter&Co Stadium",
+   "conf": "mid"
+  },
+  "International Stadium Yokohama": {
+   "zh": "横滨国际综合竞技场",
+   "en": "International Stadium Yokohama",
+   "conf": "high",
+   "es": "Estadio Internacional de Yokohama"
+  },
+  "Jassim Bin Hamad Stadium": {
+   "zh": "贾西姆·本·哈马德体育场",
+   "en": "Jassim Bin Hamad Stadium",
+   "conf": "high",
+   "es": "Estadio Jassim bin Hamad"
+  },
+  "Jordan–Hare Stadium": {
+   "zh": "乔丹-黑尔体育场",
+   "en": "Jordan-Hare Stadium",
+   "conf": "mid"
+  },
+  "Juventus Stadium": {
+   "zh": "尤文图斯球场",
+   "en": "Juventus Stadium",
+   "conf": "high"
+  },
+  "Kazan Arena": {
+   "zh": "喀山竞技场",
+   "en": "Kazan Arena",
+   "conf": "high"
+  },
+  "Khalifa International Stadium": {
+   "zh": "哈里发国际体育场",
+   "en": "Khalifa International Stadium",
+   "conf": "high",
+   "es": "Estadio Internacional Khalifa"
+  },
+  "King Abdullah Sports City": {
+   "zh": "阿卜杜拉国王体育城",
+   "en": "King Abdullah Sports City",
+   "conf": "high",
+   "es": "Ciudad Deportiva Rey Abdalá"
+  },
+  "King Fahd International Stadium": {
+   "zh": "法赫德国王国际体育场",
+   "en": "King Fahd International Stadium",
+   "conf": "high",
+   "es": "Estadio Internacional Rey Fahd"
+  },
+  "La Bombonera": {
+   "zh": "糖果盒球场",
+   "en": "La Bombonera",
+   "conf": "high"
+  },
+  "Lower.com Field": {
+   "zh": "Lower.com球场",
+   "en": "Lower.com Field",
+   "conf": "mid"
+  },
+  "Lusail Iconic Stadium": {
+   "zh": "卢赛尔体育场",
+   "en": "Lusail Iconic Stadium",
+   "conf": "high",
+   "es": "Estadio de Lusail"
+  },
+  "Luzhniki Stadium": {
+   "zh": "卢日尼基体育场",
+   "en": "Luzhniki Stadium",
+   "conf": "high",
+   "es": "Estadio Luzhniki"
+  },
+  "M&T Bank Stadium": {
+   "zh": "M&T银行体育场",
+   "en": "M&T Bank Stadium",
+   "conf": "mid"
+  },
+  "Melbourne Cricket Ground": {
+   "zh": "墨尔本板球场",
+   "en": "Melbourne Cricket Ground",
+   "conf": "high"
+  },
+  "Mercedes-Benz Stadium": {
+   "zh": "梅赛德斯-奔驰体育场",
+   "en": "Mercedes-Benz Stadium",
+   "conf": "high"
+  },
+  "Mestalla": {
+   "zh": "梅斯塔利亚球场",
+   "en": "Mestalla",
+   "conf": "high"
+  },
+  "MetLife Stadium": {
+   "zh": "大都会人寿体育场",
+   "en": "MetLife Stadium",
+   "conf": "high"
+  },
+  "Mohammed bin Zayed Stadium": {
+   "zh": "穆罕默德·本·扎耶德体育场",
+   "en": "Mohammed bin Zayed Stadium",
+   "conf": "high",
+   "es": "Estadio Mohammed bin Zayed"
+  },
+  "NRG Stadium": {
+   "zh": "NRG体育场",
+   "en": "NRG Stadium",
+   "conf": "high"
+  },
+  "NSC Olimpiyskiy": {
+   "zh": "基辅奥林匹克体育场",
+   "en": "NSC Olimpiyskiy",
+   "conf": "high",
+   "es": "Estadio Olímpico de Kiev"
+  },
+  "Nou Estadi de Tarragona": {
+   "zh": "塔拉戈纳新球场",
+   "en": "Nou Estadi de Tarragona",
+   "conf": "mid"
+  },
+  "Nu Stadium": {
+   "zh": "Nu体育场",
+   "en": "Nu Stadium",
+   "conf": "mid"
+  },
+  "Nuevo Los Cármenes": {
+   "zh": "新洛斯卡门内斯球场",
+   "en": "Nuevo Los Cármenes",
+   "conf": "high"
+  },
+  "ONO Estadi": {
+   "zh": "ONO球场",
+   "en": "ONO Estadi",
+   "conf": "mid"
+  },
+  "Olympiakó Stádio \"Spiros Louis\"": {
+   "zh": "雅典奥林匹克体育场",
+   "en": "Olympic Stadium (Athens)",
+   "conf": "high",
+   "es": "Estadio Olímpico (Atenas)"
+  },
+  "Olympiastadion": {
+   "zh": "柏林奥林匹克球场",
+   "en": "Olympiastadion Berlin",
+   "conf": "high",
+   "es": "Estadio Olímpico (Berlín)"
+  },
+  "Parc Olympique Lyonnais": {
+   "zh": "里昂奥林匹克公园球场",
+   "en": "Parc Olympique Lyonnais",
+   "conf": "high"
+  },
+  "Parc des Princes": {
+   "zh": "王子公园球场",
+   "en": "Parc des Princes",
+   "conf": "high"
+  },
+  "Parken Stadium": {
+   "zh": "帕肯球场",
+   "en": "Parken Stadium",
+   "conf": "high",
+   "es": "Parken"
+  },
+  "Peter Mokaba Stadium": {
+   "zh": "彼得·莫卡巴体育场",
+   "en": "Peter Mokaba Stadium",
+   "conf": "high",
+   "es": "Estadio Peter Mokaba"
+  },
+  "Philips Stadion": {
+   "zh": "飞利浦球场",
+   "en": "Philips Stadion",
+   "conf": "high"
+  },
+  "Power8 Stadium": {
+   "zh": "Power8球场",
+   "en": "Power8 Stadium",
+   "conf": "mid"
+  },
+  "RCDE Stadium": {
+   "zh": "RCDE球场",
+   "en": "RCDE Stadium",
+   "conf": "high"
+  },
+  "RSK Olimpijskyj": {
+   "zh": "顿涅茨克奥林匹克体育场",
+   "en": "RSK Olimpiyskyi",
+   "conf": "mid"
+  },
+  "Red Bull Arena (New Jersey)": {
+   "zh": "红牛竞技场",
+   "en": "Red Bull Arena",
+   "conf": "high"
+  },
+  "Salt Lake Stadium": {
+   "zh": "盐湖体育场",
+   "en": "Salt Lake Stadium",
+   "conf": "high",
+   "es": "Estadio Salt Lake"
+  },
+  "Sammy Ofer Stadium": {
+   "zh": "萨米·奥弗体育场",
+   "en": "Sammy Ofer Stadium",
+   "conf": "mid",
+   "es": "Estadio Sammy Ofer"
+  },
+  "San Diego Sports Arena": {
+   "zh": "圣迭戈体育馆",
+   "en": "San Diego Sports Arena",
+   "conf": "low"
+  },
+  "San Mamés": {
+   "zh": "圣马梅斯球场",
+   "en": "San Mamés",
+   "conf": "high"
+  },
+  "San Mamés (Old)": {
+   "zh": "老圣马梅斯球场",
+   "en": "San Mamés (1913)",
+   "conf": "high"
+  },
+  "San Siro": {
+   "zh": "圣西罗球场",
+   "en": "San Siro",
+   "conf": "high"
+  },
+  "Sankt Jakob-Park": {
+   "zh": "圣雅各布公园球场",
+   "en": "St. Jakob-Park",
+   "conf": "high"
+  },
+  "Saputo Stadium": {
+   "zh": "萨普托体育场",
+   "en": "Saputo Stadium",
+   "conf": "mid",
+   "es": "Estadio Saputo"
+  },
+  "Shanghai Stadium, Shanghai": {
+   "zh": "上海体育场",
+   "en": "Shanghai Stadium",
+   "conf": "high",
+   "city": {
+    "zh": "上海",
+    "en": "Shanghai",
+    "es": "Shanghái"
+   },
+   "country": "china",
+   "es": "Estadio de Shanghái"
+  },
+  "Sinobo Stadium": {
+   "zh": "西诺博球场",
+   "en": "Sinobo Stadium",
+   "conf": "mid"
+  },
+  "Soccer City Stadium": {
+   "zh": "足球城体育场",
+   "en": "Soccer City",
+   "conf": "high"
+  },
+  "Soldier Field": {
+   "zh": "军人球场",
+   "en": "Soldier Field",
+   "conf": "high"
+  },
+  "Sports Illustrated Stadium": {
+   "zh": "体育画报球场",
+   "en": "Sports Illustrated Stadium",
+   "conf": "mid"
+  },
+  "Stade Francis-Le Blé": {
+   "zh": "弗朗西斯-勒布莱球场",
+   "en": "Stade Francis-Le Blé",
+   "conf": "mid"
+  },
+  "Stade François Coty": {
+   "zh": "弗朗索瓦·科蒂球场",
+   "en": "Stade François Coty",
+   "conf": "mid"
+  },
+  "Stade Gabriel Montpied": {
+   "zh": "加布里埃尔·蒙皮耶球场",
+   "en": "Stade Gabriel Montpied",
+   "conf": "mid"
+  },
+  "Stade Geoffroy-Guichard": {
+   "zh": "若弗鲁瓦-吉夏尔球场",
+   "en": "Stade Geoffroy-Guichard",
+   "conf": "high"
+  },
+  "Stade Ibn Batouta": {
+   "zh": "伊本·白图泰球场",
+   "en": "Stade Ibn Batouta",
+   "conf": "high",
+   "es": "Estadio Ibn Batouta"
+  },
+  "Stade Louis II": {
+   "zh": "路易二世球场",
+   "en": "Stade Louis II",
+   "conf": "high"
+  },
+  "Stade Pierre-Mauroy": {
+   "zh": "皮埃尔·莫鲁瓦球场",
+   "en": "Stade Pierre-Mauroy",
+   "conf": "high"
+  },
+  "Stade Raymond-Kopa": {
+   "zh": "雷蒙·科帕球场",
+   "en": "Stade Raymond-Kopa",
+   "conf": "mid"
+  },
+  "Stade Vélodrome": {
+   "zh": "韦洛德罗姆球场",
+   "en": "Stade Vélodrome",
+   "conf": "high"
+  },
+  "Stade de Genève": {
+   "zh": "日内瓦球场",
+   "en": "Stade de Genève",
+   "conf": "high"
+  },
+  "Stade de Gerland": {
+   "zh": "热尔兰球场",
+   "en": "Stade de Gerland",
+   "conf": "high"
+  },
+  "Stade de Suisse": {
+   "zh": "瑞士球场",
+   "en": "Stade de Suisse",
+   "conf": "high"
+  },
+  "Stade de l'Abbé-Deschamps": {
+   "zh": "阿贝-德尚球场",
+   "en": "Stade de l'Abbé-Deschamps",
+   "conf": "mid"
+  },
+  "Stade de la Beaujoire": {
+   "zh": "博茹瓦尔球场",
+   "en": "Stade de la Beaujoire",
+   "conf": "high"
+  },
+  "Stade de la Meinau": {
+   "zh": "梅诺球场",
+   "en": "Stade de la Meinau",
+   "conf": "mid"
+  },
+  "Stade de la Mosson": {
+   "zh": "莫松球场",
+   "en": "Stade de la Mosson",
+   "conf": "mid"
+  },
+  "Stadio Olimpico": {
+   "zh": "罗马奥林匹克球场",
+   "en": "Stadio Olimpico",
+   "conf": "high",
+   "es": "Estadio Olímpico (Roma)"
+  },
+  "Stadium East": {
+   "zh": "东体育场",
+   "en": "Stadium East (Kingston)",
+   "conf": "low"
+  },
+  "Stadium Municipal": {
+   "zh": "图卢兹市政球场",
+   "en": "Stadium de Toulouse",
+   "conf": "mid"
+  },
+  "Stamford Bridge": {
+   "zh": "斯坦福桥球场",
+   "en": "Stamford Bridge",
+   "conf": "high"
+  },
+  "Subaru Park": {
+   "zh": "斯巴鲁公园球场",
+   "en": "Subaru Park",
+   "conf": "high"
+  },
+  "Synot Tip Aréna": {
+   "zh": "西诺特竞技场",
+   "en": "Synot Tip Arena",
+   "conf": "mid"
+  },
+  "TQL Stadium": {
+   "zh": "TQL球场",
+   "en": "TQL Stadium",
+   "conf": "high"
+  },
+  "Toyota Stadium": {
+   "zh": "丰田体育场",
+   "en": "Toyota Stadium",
+   "conf": "high"
+  },
+  "Univé Stadion, Emmen": {
+   "zh": "尤尼维球场",
+   "en": "Univé Stadion",
+   "conf": "low",
+   "city": {
+    "zh": "埃门",
+    "en": "Emmen"
+   },
+   "country": "netherlands"
+  },
+  "Upton Park": {
+   "zh": "厄普顿公园球场",
+   "en": "Upton Park",
+   "conf": "high"
+  },
+  "Vallecas": {
+   "zh": "巴列卡斯球场",
+   "en": "Estadio de Vallecas",
+   "conf": "high"
+  },
+  "Wembley Stadium": {
+   "zh": "温布利球场",
+   "en": "Wembley Stadium",
+   "conf": "high",
+   "es": "Estadio de Wembley"
+  },
+  "Weserstadion": {
+   "zh": "威悉球场",
+   "en": "Weserstadion",
+   "conf": "high"
+  },
+  "Workers Stadium": {
+   "zh": "北京工人体育场",
+   "en": "Workers' Stadium",
+   "conf": "high",
+   "es": "Estadio de los Trabajadores"
+  },
+  "Yankee Stadium": {
+   "zh": "洋基体育场",
+   "en": "Yankee Stadium",
+   "conf": "high"
+  },
+  "Zayed Sports City Stadium": {
+   "zh": "扎耶德体育城体育场",
+   "en": "Zayed Sports City Stadium",
+   "conf": "high",
+   "es": "Estadio de la Ciudad Deportiva Zayed"
+  },
+  "Zenit Arena": {
+   "zh": "泽尼特竞技场",
+   "en": "Zenit Arena",
+   "conf": "high"
+  },
+  "Allianz Arena": {
+   "zh": "安联球场",
+   "en": "Allianz Arena",
+   "conf": "high"
+  },
+  "America First Field": {
+   "zh": "美国第一球场",
+   "en": "America First Field",
+   "conf": "mid"
+  },
+  "Anfield": {
+   "zh": "安菲尔德球场",
+   "en": "Anfield",
+   "conf": "high"
+  },
+  "Arena Fonte Nova": {
+   "zh": "新水源竞技场",
+   "en": "Arena Fonte Nova",
+   "conf": "high"
+  },
+  "Arena Națională": {
+   "zh": "布加勒斯特国家竞技场",
+   "en": "Arena Națională",
+   "conf": "mid"
+  },
+  "Arena do Grêmio": {
+   "zh": "格雷米奥竞技场",
+   "en": "Arena do Grêmio",
+   "conf": "high"
+  },
+  "Aviva Stadium": {
+   "zh": "英杰华球场",
+   "en": "Aviva Stadium",
+   "conf": "high"
+  },
+  "BC Place": {
+   "zh": "BC广场体育场",
+   "en": "BC Place",
+   "conf": "high"
+  },
+  "Bank of America Stadium": {
+   "zh": "美国银行体育场",
+   "en": "Bank of America Stadium",
+   "conf": "high"
+  },
+  "Cape Town Stadium": {
+   "zh": "开普敦体育场",
+   "en": "Cape Town Stadium",
+   "conf": "high",
+   "es": "Estadio de Ciudad del Cabo"
+  },
+  "Central Stadium (Kazan)": {
+   "zh": "喀山中央体育场",
+   "en": "Central Stadium (Kazan)",
+   "conf": "high",
+   "es": "Estadio Central (Kazán)"
+  },
+  "CenturyLink Field": {
+   "zh": "世纪互联球场",
+   "en": "CenturyLink Field",
+   "conf": "high"
+  },
+  "Ellis Park Stadium": {
+   "zh": "埃利斯公园球场",
+   "en": "Ellis Park Stadium",
+   "conf": "high",
+   "es": "Estadio Ellis Park"
+  },
+  "Estadio Alfredo Di Stéfano": {
+   "zh": "迪斯蒂法诺球场",
+   "en": "Estadio Alfredo Di Stéfano",
+   "conf": "high"
+  },
+  "Estadio Campeón del Siglo": {
+   "zh": "世纪冠军球场",
+   "en": "Estadio Campeón del Siglo",
+   "conf": "high"
+  },
+  "Estadio Carlos Belmonte": {
+   "zh": "卡洛斯·贝尔蒙特球场",
+   "en": "Estadio Carlos Belmonte",
+   "conf": "high"
+  },
+  "Estadio Centenario": {
+   "zh": "百年纪念球场",
+   "en": "Estadio Centenario",
+   "conf": "high"
+  },
+  "Estadio Gigante de Arroyito": {
+   "zh": "阿罗伊托巨人球场",
+   "en": "Estadio Gigante de Arroyito",
+   "conf": "high"
+  },
+  "Estadio Hernando Siles": {
+   "zh": "埃尔南多·西莱斯球场",
+   "en": "Estadio Hernando Siles",
+   "conf": "high"
+  },
+  "Estadio José Antonio Anzoátegui": {
+   "zh": "何塞·安东尼奥·安索阿特吉球场",
+   "en": "Estadio José Antonio Anzoátegui",
+   "conf": "mid"
+  },
+  "Estadio Manuel Ruiz de Lopera": {
+   "zh": "鲁伊斯·德洛佩拉球场",
+   "en": "Estadio Manuel Ruiz de Lopera",
+   "conf": "high"
+  },
+  "Estadio Monumental 'U'": {
+   "zh": "利马纪念碑球场",
+   "en": "Estadio Monumental (Lima)",
+   "conf": "mid"
+  },
+  "Estadio Monumental Isidro Romero Carbo": {
+   "zh": "瓜亚基尔纪念碑球场",
+   "en": "Estadio Monumental Isidro Romero Carbo",
+   "conf": "mid"
+  },
+  "Estadio Monumental de Maturín": {
+   "zh": "马图林纪念碑球场",
+   "en": "Estadio Monumental de Maturín",
+   "conf": "mid"
+  },
+  "Estadio Olímpico de la UCV": {
+   "zh": "委内瑞拉中央大学奥林匹克体育场",
+   "en": "Estadio Olímpico de la UCV",
+   "conf": "mid"
+  },
+  "Estadio Sausalito": {
+   "zh": "索萨利托球场",
+   "en": "Estadio Sausalito",
+   "conf": "high"
+  },
+  "Ferenc Puskás Stadium": {
+   "zh": "普斯卡什体育场",
+   "en": "Ferenc Puskás Stadium",
+   "conf": "high",
+   "es": "Estadio Ferenc Puskás"
+  },
+  "Giants Stadium": {
+   "zh": "巨人体育场",
+   "en": "Giants Stadium",
+   "conf": "high"
+  },
+  "Ibrox Stadium": {
+   "zh": "艾布罗克斯球场",
+   "en": "Ibrox Stadium",
+   "conf": "high",
+   "es": "Ibrox"
+  },
+  "Jan Breydel Stadium": {
+   "zh": "扬·布雷德尔球场",
+   "en": "Jan Breydel Stadium",
+   "conf": "high",
+   "es": "Estadio Jan Breydel"
+  },
+  "Karaiskakis Stadium": {
+   "zh": "卡莱斯卡基斯球场",
+   "en": "Karaiskakis Stadium",
+   "conf": "high",
+   "es": "Estadio Georgios Karaiskakis"
+  },
+  "Los Angeles Memorial Coliseum": {
+   "zh": "洛杉矶纪念体育场",
+   "en": "Los Angeles Memorial Coliseum",
+   "conf": "high"
+  },
+  "Lumen Field": {
+   "zh": "流明球场",
+   "en": "Lumen Field",
+   "conf": "high"
+  },
+  "Mercedes-Benz Arena": {
+   "zh": "梅赛德斯-奔驰竞技场",
+   "en": "Mercedes-Benz Arena",
+   "conf": "high"
+  },
+  "Nizhny Novgorod Stadium": {
+   "zh": "下诺夫哥罗德体育场",
+   "en": "Nizhny Novgorod Stadium",
+   "conf": "high",
+   "es": "Estadio de Nizhni Nóvgorod"
+  },
+  "Nou Camp Municipal": {
+   "zh": "圣科洛马市政球场",
+   "en": "Nou Camp Municipal (Santa Coloma)",
+   "conf": "mid"
+  },
+  "Nuevo Estadio Los Pajaritos": {
+   "zh": "新帕哈里托斯球场",
+   "en": "Nuevo Estadio Los Pajaritos",
+   "conf": "mid"
+  },
+  "Old Trafford": {
+   "zh": "老特拉福德球场",
+   "en": "Old Trafford",
+   "conf": "high"
+  },
+  "Otkritie Arena": {
+   "zh": "开放竞技场",
+   "en": "Otkritie Arena",
+   "conf": "high"
+  },
+  "PayPal Park": {
+   "zh": "贝宝公园球场",
+   "en": "PayPal Park",
+   "conf": "mid"
+  },
+  "Roazhon Park": {
+   "zh": "罗阿宗公园球场",
+   "en": "Roazhon Park",
+   "conf": "high"
+  },
+  "Saitama Stadium 2002": {
+   "zh": "埼玉2002体育场",
+   "en": "Saitama Stadium 2002",
+   "conf": "high",
+   "es": "Estadio Saitama 2002"
+  },
+  "Signal Iduna Park": {
+   "zh": "威斯特法伦球场",
+   "en": "Signal Iduna Park",
+   "conf": "high"
+  },
+  "Stade Auguste-Delaune": {
+   "zh": "奥古斯特·德洛纳球场",
+   "en": "Stade Auguste-Delaune",
+   "conf": "high"
+  },
+  "Stade Bollaert-Delelis": {
+   "zh": "博拉尔-德勒利斯球场",
+   "en": "Stade Bollaert-Delelis",
+   "conf": "high"
+  },
+  "Stade du Moustoir": {
+   "zh": "穆斯图瓦尔球场",
+   "en": "Stade du Moustoir",
+   "conf": "high"
+  },
+  "Stadio Arechi": {
+   "zh": "阿雷基球场",
+   "en": "Stadio Arechi",
+   "conf": "high"
+  },
+  "Stadio San Paolo": {
+   "zh": "圣保罗球场",
+   "en": "Stadio San Paolo",
+   "conf": "high"
+  },
+  "Stadium 974": {
+   "zh": "974球场",
+   "en": "Stadium 974",
+   "conf": "high",
+   "es": "Estadio 974"
+  },
+  "Ullevaal Stadion": {
+   "zh": "乌勒沃尔球场",
+   "en": "Ullevaal Stadion",
+   "conf": "high"
+  },
+  "Zentralstadion": {
+   "zh": "莱比锡中央球场",
+   "en": "Zentralstadion",
+   "conf": "high"
+  }
+ },
+ "cities": {
+  "A Coruña": {
+   "zh": "拉科鲁尼亚",
+   "en": "A Coruña",
+   "conf": "high",
+   "country": "spain",
+   "es": "La Coruña"
+  },
+  "Abu Dhabi": {
+   "zh": "阿布扎比",
+   "en": "Abu Dhabi",
+   "conf": "high",
+   "country": "uae",
+   "es": "Abu Dabi"
+  },
+  "Ajaccio": {
+   "zh": "阿雅克肖",
+   "en": "Ajaccio",
+   "conf": "high",
+   "country": "france"
+  },
+  "Al Rayyan": {
+   "zh": "赖扬",
+   "en": "Al Rayyan",
+   "conf": "high",
+   "country": "qatar",
+   "es": "Al Rayan"
+  },
+  "Alicante": {
+   "zh": "阿利坎特",
+   "en": "Alicante",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Almería": {
+   "zh": "阿尔梅里亚",
+   "en": "Almería",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Amsterdam": {
+   "zh": "阿姆斯特丹",
+   "en": "Amsterdam",
+   "conf": "high",
+   "country": "netherlands",
+   "es": "Ámsterdam"
+  },
+  "Angers": {
+   "zh": "昂热",
+   "en": "Angers",
+   "conf": "high",
+   "country": "france"
+  },
+  "Arlington": {
+   "zh": "阿灵顿",
+   "en": "Arlington",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Asunción": {
+   "zh": "亚松森",
+   "en": "Asunción",
+   "conf": "high",
+   "country": "paraguay"
+  },
+  "Athens": {
+   "zh": "雅典",
+   "en": "Athens",
+   "conf": "high",
+   "country": "greece",
+   "es": "Atenas"
+  },
+  "Atlanta": {
+   "zh": "亚特兰大",
+   "en": "Atlanta",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Auburn": {
+   "zh": "奥本",
+   "en": "Auburn",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Auxerre": {
+   "zh": "欧塞尔",
+   "en": "Auxerre",
+   "conf": "high",
+   "country": "france"
+  },
+  "Baltimore": {
+   "zh": "巴尔的摩",
+   "en": "Baltimore",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Barcelona": {
+   "zh": "巴塞罗那",
+   "en": "Barcelona",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Barquisimeto": {
+   "zh": "巴基西梅托",
+   "en": "Barquisimeto",
+   "conf": "high",
+   "country": "venezuela"
+  },
+  "Barranquilla": {
+   "zh": "巴兰基亚",
+   "en": "Barranquilla",
+   "conf": "high",
+   "country": "colombia"
+  },
+  "Basel": {
+   "zh": "巴塞尔",
+   "en": "Basel",
+   "conf": "high",
+   "country": "switzerland",
+   "es": "Basilea"
+  },
+  "Beijing": {
+   "zh": "北京",
+   "en": "Beijing",
+   "conf": "high",
+   "country": "china",
+   "es": "Pekín"
+  },
+  "Belo Horizonte": {
+   "zh": "贝洛奥里藏特",
+   "en": "Belo Horizonte",
+   "conf": "high",
+   "country": "brazil"
+  },
+  "Berlin": {
+   "zh": "柏林",
+   "en": "Berlin",
+   "conf": "high",
+   "country": "germany",
+   "es": "Berlín"
+  },
+  "Bern": {
+   "zh": "伯尔尼",
+   "en": "Bern",
+   "conf": "high",
+   "country": "switzerland",
+   "es": "Berna"
+  },
+  "Bilbao": {
+   "zh": "毕尔巴鄂",
+   "en": "Bilbao",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Bogotá": {
+   "zh": "波哥大",
+   "en": "Bogotá",
+   "conf": "high",
+   "country": "colombia"
+  },
+  "Brasília": {
+   "zh": "巴西利亚",
+   "en": "Brasília",
+   "conf": "high",
+   "country": "brazil",
+   "es": "Brasilia"
+  },
+  "Bremen": {
+   "zh": "不来梅",
+   "en": "Bremen",
+   "conf": "high",
+   "country": "germany"
+  },
+  "Brest": {
+   "zh": "布雷斯特",
+   "en": "Brest",
+   "conf": "high",
+   "country": "france"
+  },
+  "Buenos Aires": {
+   "zh": "布宜诺斯艾利斯",
+   "en": "Buenos Aires",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "Carson": {
+   "zh": "卡森",
+   "en": "Carson",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Chicago": {
+   "zh": "芝加哥",
+   "en": "Chicago",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Cincinnati": {
+   "zh": "辛辛那提",
+   "en": "Cincinnati",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Clermont-Ferrand": {
+   "zh": "克莱蒙费朗",
+   "en": "Clermont-Ferrand",
+   "conf": "high",
+   "country": "france"
+  },
+  "Columbus": {
+   "zh": "哥伦布",
+   "en": "Columbus",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Concepción": {
+   "zh": "康塞普西翁",
+   "en": "Concepción",
+   "conf": "high",
+   "country": "chile"
+  },
+  "Copenhagen": {
+   "zh": "哥本哈根",
+   "en": "Copenhagen",
+   "conf": "high",
+   "country": "denmark",
+   "es": "Copenhague"
+  },
+  "Cuiabá": {
+   "zh": "库亚巴",
+   "en": "Cuiabá",
+   "conf": "high",
+   "country": "brazil"
+  },
+  "Cádiz": {
+   "zh": "加的斯",
+   "en": "Cádiz",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Córdoba": {
+   "zh": "科尔多瓦",
+   "en": "Córdoba",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Dallas": {
+   "zh": "达拉斯",
+   "en": "Dallas",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Denver": {
+   "zh": "丹佛",
+   "en": "Denver",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Dhaka": {
+   "zh": "达卡",
+   "en": "Dhaka",
+   "conf": "high",
+   "country": "bangladesh",
+   "es": "Daca"
+  },
+  "Doha": {
+   "zh": "多哈",
+   "en": "Doha",
+   "conf": "high",
+   "country": "qatar"
+  },
+  "Donetsk": {
+   "zh": "顿涅茨克",
+   "en": "Donetsk",
+   "conf": "high",
+   "country": "ukraine"
+  },
+  "East Rutherford": {
+   "zh": "东卢瑟福",
+   "en": "East Rutherford",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Eibar": {
+   "zh": "埃瓦尔",
+   "en": "Eibar",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Eindhoven": {
+   "zh": "埃因霍温",
+   "en": "Eindhoven",
+   "conf": "high",
+   "country": "netherlands"
+  },
+  "Elche": {
+   "zh": "埃尔切",
+   "en": "Elche",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Foxborough": {
+   "zh": "福克斯伯勒",
+   "en": "Foxborough",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Frankfurt": {
+   "zh": "法兰克福",
+   "en": "Frankfurt",
+   "conf": "high",
+   "country": "germany",
+   "es": "Fráncfort"
+  },
+  "Gelsenkirchen": {
+   "zh": "盖尔森基兴",
+   "en": "Gelsenkirchen",
+   "conf": "high",
+   "country": "germany"
+  },
+  "Geneva": {
+   "zh": "日内瓦",
+   "en": "Geneva",
+   "conf": "high",
+   "country": "switzerland",
+   "es": "Ginebra"
+  },
+  "Getafe": {
+   "zh": "赫塔费",
+   "en": "Getafe",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Gijón": {
+   "zh": "希洪",
+   "en": "Gijón",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Girona": {
+   "zh": "赫罗纳",
+   "en": "Girona",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Glasgow": {
+   "zh": "格拉斯哥",
+   "en": "Glasgow",
+   "conf": "high",
+   "country": "scotland"
+  },
+  "Goiânia": {
+   "zh": "戈亚尼亚",
+   "en": "Goiânia",
+   "conf": "high",
+   "country": "brazil"
+  },
+  "Granada": {
+   "zh": "格拉纳达",
+   "en": "Granada",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Guadalupe": {
+   "zh": "瓜达卢佩",
+   "en": "Guadalupe",
+   "conf": "high",
+   "country": "mexico"
+  },
+  "Guatemala City": {
+   "zh": "危地马拉城",
+   "en": "Guatemala City",
+   "conf": "high",
+   "country": "guatemala",
+   "es": "Ciudad de Guatemala"
+  },
+  "Haifa": {
+   "zh": "海法",
+   "en": "Haifa",
+   "conf": "high",
+   "country": "israel"
+  },
+  "Harrison": {
+   "zh": "哈里森",
+   "en": "Harrison",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Hong Kong": {
+   "zh": "香港",
+   "en": "Hong Kong",
+   "conf": "high",
+   "country": "china"
+  },
+  "Houston": {
+   "zh": "休斯敦",
+   "en": "Houston",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Huelva": {
+   "zh": "韦尔瓦",
+   "en": "Huelva",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Huesca": {
+   "zh": "韦斯卡",
+   "en": "Huesca",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Jeddah": {
+   "zh": "吉达",
+   "en": "Jeddah",
+   "conf": "high",
+   "country": "saudi",
+   "es": "Yeda"
+  },
+  "Jerez de la Frontera": {
+   "zh": "赫雷斯-德拉弗龙特拉",
+   "en": "Jerez de la Frontera",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Johannesburg": {
+   "zh": "约翰内斯堡",
+   "en": "Johannesburg",
+   "conf": "high",
+   "country": "south-africa",
+   "es": "Johannesburgo"
+  },
+  "Kansas City": {
+   "zh": "堪萨斯城",
+   "en": "Kansas City",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Kazan": {
+   "zh": "喀山",
+   "en": "Kazan",
+   "conf": "high",
+   "country": "russia",
+   "es": "Kazán"
+  },
+  "Kingston": {
+   "zh": "金斯敦",
+   "en": "Kingston",
+   "conf": "high",
+   "country": "jamaica"
+  },
+  "Kolkata": {
+   "zh": "加尔各答",
+   "en": "Kolkata",
+   "conf": "high",
+   "country": "india",
+   "es": "Calcuta"
+  },
+  "Kyiv": {
+   "zh": "基辅",
+   "en": "Kyiv",
+   "conf": "high",
+   "country": "ukraine",
+   "es": "Kiev"
+  },
+  "La Plata": {
+   "zh": "拉普拉塔",
+   "en": "La Plata",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "La Serena": {
+   "zh": "拉塞雷纳",
+   "en": "La Serena",
+   "conf": "high",
+   "country": "chile"
+  },
+  "Landover": {
+   "zh": "兰德弗",
+   "en": "Landover",
+   "conf": "mid",
+   "country": "usa"
+  },
+  "Las Palmas": {
+   "zh": "拉斯帕尔马斯",
+   "en": "Las Palmas",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Leganés": {
+   "zh": "莱加内斯",
+   "en": "Leganés",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Leverkusen": {
+   "zh": "勒沃库森",
+   "en": "Leverkusen",
+   "conf": "high",
+   "country": "germany"
+  },
+  "Lille": {
+   "zh": "里尔",
+   "en": "Lille",
+   "conf": "high",
+   "country": "france"
+  },
+  "Lima": {
+   "zh": "利马",
+   "en": "Lima",
+   "conf": "high",
+   "country": "peru"
+  },
+  "Lisbon": {
+   "zh": "里斯本",
+   "en": "Lisbon",
+   "conf": "high",
+   "country": "portugal",
+   "es": "Lisboa"
+  },
+  "London": {
+   "zh": "伦敦",
+   "en": "London",
+   "conf": "high",
+   "country": "england",
+   "es": "Londres"
+  },
+  "Los Angeles": {
+   "zh": "洛杉矶",
+   "en": "Los Angeles",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Luanda": {
+   "zh": "罗安达",
+   "en": "Luanda",
+   "conf": "high",
+   "country": "angola"
+  },
+  "Lusail": {
+   "zh": "卢赛尔",
+   "en": "Lusail",
+   "conf": "high",
+   "country": "qatar"
+  },
+  "Lyon": {
+   "zh": "里昂",
+   "en": "Lyon",
+   "conf": "high",
+   "country": "france"
+  },
+  "Madrid": {
+   "zh": "马德里",
+   "en": "Madrid",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Manchester": {
+   "zh": "曼彻斯特",
+   "en": "Manchester",
+   "conf": "high",
+   "country": "england"
+  },
+  "Maracaibo": {
+   "zh": "马拉开波",
+   "en": "Maracaibo",
+   "conf": "high",
+   "country": "venezuela"
+  },
+  "Marseille": {
+   "zh": "马赛",
+   "en": "Marseille",
+   "conf": "high",
+   "country": "france",
+   "es": "Marsella"
+  },
+  "Melbourne": {
+   "zh": "墨尔本",
+   "en": "Melbourne",
+   "conf": "high",
+   "country": "australia"
+  },
+  "Mendoza": {
+   "zh": "门多萨",
+   "en": "Mendoza",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "Miami": {
+   "zh": "迈阿密",
+   "en": "Miami",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Milan": {
+   "zh": "米兰",
+   "en": "Milan",
+   "conf": "high",
+   "country": "italy",
+   "es": "Milán"
+  },
+  "Minsk": {
+   "zh": "明斯克",
+   "en": "Minsk",
+   "conf": "high",
+   "country": "belarus"
+  },
+  "Monaco": {
+   "zh": "摩纳哥",
+   "en": "Monaco",
+   "conf": "high",
+   "country": "monaco",
+   "es": "Mónaco"
+  },
+  "Montpellier": {
+   "zh": "蒙彼利埃",
+   "en": "Montpellier",
+   "conf": "high",
+   "country": "france"
+  },
+  "Montreal": {
+   "zh": "蒙特利尔",
+   "en": "Montreal",
+   "conf": "high",
+   "country": "canada"
+  },
+  "Moscow": {
+   "zh": "莫斯科",
+   "en": "Moscow",
+   "conf": "high",
+   "country": "russia",
+   "es": "Moscú"
+  },
+  "Murcia": {
+   "zh": "穆尔西亚",
+   "en": "Murcia",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Málaga": {
+   "zh": "马拉加",
+   "en": "Málaga",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Nantes": {
+   "zh": "南特",
+   "en": "Nantes",
+   "conf": "high",
+   "country": "france"
+  },
+  "Nashville": {
+   "zh": "纳什维尔",
+   "en": "Nashville",
+   "conf": "high",
+   "country": "usa"
+  },
+  "New York": {
+   "zh": "纽约",
+   "en": "New York",
+   "conf": "high",
+   "country": "usa",
+   "es": "Nueva York"
+  },
+  "Nice": {
+   "zh": "尼斯",
+   "en": "Nice",
+   "conf": "high",
+   "country": "france",
+   "es": "Niza"
+  },
+  "Nicosia": {
+   "zh": "尼科西亚",
+   "en": "Nicosia",
+   "conf": "high",
+   "country": "cyprus"
+  },
+  "Orlando": {
+   "zh": "奥兰多",
+   "en": "Orlando",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Palma de Mallorca": {
+   "zh": "帕尔马",
+   "en": "Palma",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Pamplona": {
+   "zh": "潘普洛纳",
+   "en": "Pamplona",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Paris": {
+   "zh": "巴黎",
+   "en": "Paris",
+   "conf": "high",
+   "country": "france",
+   "es": "París"
+  },
+  "Philadelphia": {
+   "zh": "费城",
+   "en": "Philadelphia",
+   "conf": "high",
+   "country": "usa",
+   "es": "Filadelfia"
+  },
+  "Polokwane": {
+   "zh": "波罗克瓦尼",
+   "en": "Polokwane",
+   "conf": "high",
+   "country": "south-africa"
+  },
+  "Porto Alegre": {
+   "zh": "阿雷格里港",
+   "en": "Porto Alegre",
+   "conf": "high",
+   "country": "brazil"
+  },
+  "Prague": {
+   "zh": "布拉格",
+   "en": "Prague",
+   "conf": "high",
+   "country": "czechia",
+   "es": "Praga"
+  },
+  "Puerto Ordaz": {
+   "zh": "奥尔达斯港",
+   "en": "Puerto Ordaz",
+   "conf": "high",
+   "country": "venezuela"
+  },
+  "Quito": {
+   "zh": "基多",
+   "en": "Quito",
+   "conf": "high",
+   "country": "ecuador"
+  },
+  "Rio de Janeiro": {
+   "zh": "里约热内卢",
+   "en": "Rio de Janeiro",
+   "conf": "high",
+   "country": "brazil",
+   "es": "Río de Janeiro"
+  },
+  "Riyadh": {
+   "zh": "利雅得",
+   "en": "Riyadh",
+   "conf": "high",
+   "country": "saudi",
+   "es": "Riad"
+  },
+  "Rome": {
+   "zh": "罗马",
+   "en": "Rome",
+   "conf": "high",
+   "country": "italy",
+   "es": "Roma"
+  },
+  "Saint Paul": {
+   "zh": "圣保罗（美国）",
+   "en": "Saint Paul",
+   "conf": "high",
+   "country": "usa"
+  },
+  "Saint Petersburg": {
+   "zh": "圣彼得堡",
+   "en": "Saint Petersburg",
+   "conf": "high",
+   "country": "russia",
+   "es": "San Petersburgo"
+  },
+  "Saint-Étienne": {
+   "zh": "圣埃蒂安",
+   "en": "Saint-Étienne",
+   "conf": "high",
+   "country": "france"
+  },
+  "San Diego": {
+   "zh": "圣迭戈",
+   "en": "San Diego",
+   "conf": "high",
+   "country": "usa"
+  },
+  "San Juan": {
+   "zh": "圣胡安",
+   "en": "San Juan",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "San Sebastián": {
+   "zh": "圣塞瓦斯蒂安",
+   "en": "San Sebastián",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Santa Cruz de Tenerife": {
+   "zh": "圣克鲁斯-德特内里费",
+   "en": "Santa Cruz de Tenerife",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Santa Fe": {
+   "zh": "圣菲",
+   "en": "Santa Fe",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "Santander": {
+   "zh": "桑坦德",
+   "en": "Santander",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Santiago": {
+   "zh": "圣地亚哥",
+   "en": "Santiago",
+   "conf": "high",
+   "country": "chile"
+  },
+  "Santiago del Estero": {
+   "zh": "圣地亚哥-德尔埃斯特罗",
+   "en": "Santiago del Estero",
+   "conf": "high",
+   "country": "argentina"
+  },
+  "Seville": {
+   "zh": "塞维利亚",
+   "en": "Seville",
+   "conf": "high",
+   "country": "spain",
+   "es": "Sevilla"
+  },
+  "Solna": {
+   "zh": "索尔纳",
+   "en": "Solna",
+   "conf": "high",
+   "country": "sweden"
+  },
+  "Strasbourg": {
+   "zh": "斯特拉斯堡",
+   "en": "Strasbourg",
+   "conf": "high",
+   "country": "france",
+   "es": "Estrasburgo"
+  },
+  "Stuttgart": {
+   "zh": "斯图加特",
+   "en": "Stuttgart",
+   "conf": "high",
+   "country": "germany"
+  },
+  "São Paulo": {
+   "zh": "圣保罗",
+   "en": "São Paulo",
+   "conf": "high",
+   "country": "brazil"
+  },
+  "Tanger": {
+   "zh": "丹吉尔",
+   "en": "Tangier",
+   "conf": "high",
+   "country": "morocco",
+   "es": "Tánger"
+  },
+  "Tarragona": {
+   "zh": "塔拉戈纳",
+   "en": "Tarragona",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Tbilisi": {
+   "zh": "第比利斯",
+   "en": "Tbilisi",
+   "conf": "high",
+   "country": "georgia",
+   "es": "Tiflis"
+  },
+  "Tel Aviv": {
+   "zh": "特拉维夫",
+   "en": "Tel Aviv",
+   "conf": "high",
+   "country": "israel"
+  },
+  "Toronto": {
+   "zh": "多伦多",
+   "en": "Toronto",
+   "conf": "high",
+   "country": "canada"
+  },
+  "Toulouse": {
+   "zh": "图卢兹",
+   "en": "Toulouse",
+   "conf": "high",
+   "country": "france"
+  },
+  "Turin": {
+   "zh": "都灵",
+   "en": "Turin",
+   "conf": "high",
+   "country": "italy",
+   "es": "Turín"
+  },
+  "Valencia": {
+   "zh": "瓦伦西亚",
+   "en": "Valencia",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Valladolid": {
+   "zh": "巴拉多利德",
+   "en": "Valladolid",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Vigo": {
+   "zh": "维戈",
+   "en": "Vigo",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Villarreal": {
+   "zh": "比利亚雷亚尔",
+   "en": "Villarreal",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Vitoria": {
+   "zh": "维多利亚",
+   "en": "Vitoria-Gasteiz",
+   "conf": "high",
+   "country": "spain",
+   "es": "Vitoria"
+  },
+  "Yokohama": {
+   "zh": "横滨",
+   "en": "Yokohama",
+   "conf": "high",
+   "country": "japan"
+  },
+  "Zaragoza": {
+   "zh": "萨拉戈萨",
+   "en": "Zaragoza",
+   "conf": "high",
+   "country": "spain"
+  },
+  "Albacete": {
+   "zh": "阿尔瓦塞特",
+   "en": "Albacete",
+   "country": "spain",
+   "conf": "high"
+  },
+  "Bruges": {
+   "zh": "布鲁日",
+   "en": "Bruges",
+   "country": "belgium",
+   "conf": "high",
+   "es": "Brujas"
+  },
+  "Bucharest": {
+   "zh": "布加勒斯特",
+   "en": "Bucharest",
+   "country": "romania",
+   "conf": "high",
+   "es": "Bucarest"
+  },
+  "Budapest": {
+   "zh": "布达佩斯",
+   "en": "Budapest",
+   "country": "hungary",
+   "conf": "high"
+  },
+  "Cape Town": {
+   "zh": "开普敦",
+   "en": "Cape Town",
+   "country": "south-africa",
+   "conf": "high",
+   "es": "Ciudad del Cabo"
+  },
+  "Caracas": {
+   "zh": "加拉加斯",
+   "en": "Caracas",
+   "country": "venezuela",
+   "conf": "high"
+  },
+  "Charlotte": {
+   "zh": "夏洛特",
+   "en": "Charlotte",
+   "country": "usa",
+   "conf": "high"
+  },
+  "Dortmund": {
+   "zh": "多特蒙德",
+   "en": "Dortmund",
+   "country": "germany",
+   "conf": "high"
+  },
+  "Dublin": {
+   "zh": "都柏林",
+   "en": "Dublin",
+   "country": "ireland",
+   "conf": "high",
+   "es": "Dublín"
+  },
+  "Guayaquil": {
+   "zh": "瓜亚基尔",
+   "en": "Guayaquil",
+   "country": "ecuador",
+   "conf": "high"
+  },
+  "La Paz": {
+   "zh": "拉巴斯",
+   "en": "La Paz",
+   "country": "bolivia",
+   "conf": "high"
+  },
+  "Leipzig": {
+   "zh": "莱比锡",
+   "en": "Leipzig",
+   "country": "germany",
+   "conf": "high"
+  },
+  "Lens": {
+   "zh": "朗斯",
+   "en": "Lens",
+   "country": "france",
+   "conf": "high"
+  },
+  "Liverpool": {
+   "zh": "利物浦",
+   "en": "Liverpool",
+   "country": "england",
+   "conf": "high"
+  },
+  "Lorient": {
+   "zh": "洛里昂",
+   "en": "Lorient",
+   "country": "france",
+   "conf": "high"
+  },
+  "Maturín": {
+   "zh": "马图林",
+   "en": "Maturín",
+   "country": "venezuela",
+   "conf": "high"
+  },
+  "Montevideo": {
+   "zh": "蒙得维的亚",
+   "en": "Montevideo",
+   "country": "uruguay",
+   "conf": "high"
+  },
+  "Munich": {
+   "zh": "慕尼黑",
+   "en": "Munich",
+   "country": "germany",
+   "conf": "high",
+   "es": "Múnich"
+  },
+  "Naples": {
+   "zh": "那不勒斯",
+   "en": "Naples",
+   "country": "italy",
+   "conf": "high",
+   "es": "Nápoles"
+  },
+  "Nizhny Novgorod": {
+   "zh": "下诺夫哥罗德",
+   "en": "Nizhny Novgorod",
+   "country": "russia",
+   "conf": "high",
+   "es": "Nizhni Nóvgorod"
+  },
+  "Oslo": {
+   "zh": "奥斯陆",
+   "en": "Oslo",
+   "country": "norway",
+   "conf": "high"
+  },
+  "Piraeus": {
+   "zh": "比雷埃夫斯",
+   "en": "Piraeus",
+   "country": "greece",
+   "conf": "high",
+   "es": "El Pireo"
+  },
+  "Puerto La Cruz": {
+   "zh": "拉克鲁斯港",
+   "en": "Puerto La Cruz",
+   "country": "venezuela",
+   "conf": "high"
+  },
+  "Reims": {
+   "zh": "兰斯",
+   "en": "Reims",
+   "country": "france",
+   "conf": "high"
+  },
+  "Rennes": {
+   "zh": "雷恩",
+   "en": "Rennes",
+   "country": "france",
+   "conf": "high"
+  },
+  "Rosario": {
+   "zh": "罗萨里奥",
+   "en": "Rosario",
+   "country": "argentina",
+   "conf": "high"
+  },
+  "Saitama": {
+   "zh": "埼玉",
+   "en": "Saitama",
+   "country": "japan",
+   "conf": "high"
+  },
+  "Salerno": {
+   "zh": "萨莱诺",
+   "en": "Salerno",
+   "country": "italy",
+   "conf": "high"
+  },
+  "Salvador": {
+   "zh": "萨尔瓦多",
+   "en": "Salvador",
+   "country": "brazil",
+   "conf": "high"
+  },
+  "San Jose": {
+   "zh": "圣何塞",
+   "en": "San Jose",
+   "country": "usa",
+   "conf": "high",
+   "es": "San José"
+  },
+  "Sandy": {
+   "zh": "桑迪",
+   "en": "Sandy",
+   "country": "usa",
+   "conf": "mid"
+  },
+  "Santa Coloma de Gramenet": {
+   "zh": "圣科洛马-德格拉马内特",
+   "en": "Santa Coloma de Gramenet",
+   "country": "spain",
+   "conf": "mid"
+  },
+  "Seattle": {
+   "zh": "西雅图",
+   "en": "Seattle",
+   "country": "usa",
+   "conf": "high"
+  },
+  "Soria": {
+   "zh": "索里亚",
+   "en": "Soria",
+   "country": "spain",
+   "conf": "high"
+  },
+  "Vancouver": {
+   "zh": "温哥华",
+   "en": "Vancouver",
+   "country": "canada",
+   "conf": "high"
+  },
+  "Viña del Mar": {
+   "zh": "比尼亚德尔马",
+   "en": "Viña del Mar",
+   "country": "chile",
+   "conf": "high"
+  }
+ },
+ "countries": {
+  "spain": {
+   "zh": "西班牙",
+   "en": "Spain",
+   "es": "España"
+  },
+  "france": {
+   "zh": "法国",
+   "en": "France",
+   "es": "Francia"
+  },
+  "usa": {
+   "zh": "美国",
+   "en": "USA",
+   "es": "Estados Unidos"
+  },
+  "argentina": {
+   "zh": "阿根廷",
+   "en": "Argentina"
+  },
+  "brazil": {
+   "zh": "巴西",
+   "en": "Brazil",
+   "es": "Brasil"
+  },
+  "germany": {
+   "zh": "德国",
+   "en": "Germany",
+   "es": "Alemania"
+  },
+  "qatar": {
+   "zh": "卡塔尔",
+   "en": "Qatar",
+   "es": "Catar"
+  },
+  "uae": {
+   "zh": "阿联酋",
+   "en": "UAE",
+   "es": "Emiratos Árabes Unidos"
+  },
+  "netherlands": {
+   "zh": "荷兰",
+   "en": "Netherlands",
+   "es": "Países Bajos"
+  },
+  "paraguay": {
+   "zh": "巴拉圭",
+   "en": "Paraguay"
+  },
+  "greece": {
+   "zh": "希腊",
+   "en": "Greece",
+   "es": "Grecia"
+  },
+  "venezuela": {
+   "zh": "委内瑞拉",
+   "en": "Venezuela"
+  },
+  "colombia": {
+   "zh": "哥伦比亚",
+   "en": "Colombia"
+  },
+  "switzerland": {
+   "zh": "瑞士",
+   "en": "Switzerland",
+   "es": "Suiza"
+  },
+  "china": {
+   "zh": "中国",
+   "en": "China"
+  },
+  "chile": {
+   "zh": "智利",
+   "en": "Chile"
+  },
+  "denmark": {
+   "zh": "丹麦",
+   "en": "Denmark",
+   "es": "Dinamarca"
+  },
+  "bangladesh": {
+   "zh": "孟加拉国",
+   "en": "Bangladesh",
+   "es": "Bangladés"
+  },
+  "ukraine": {
+   "zh": "乌克兰",
+   "en": "Ukraine",
+   "es": "Ucrania"
+  },
+  "scotland": {
+   "zh": "苏格兰",
+   "en": "Scotland",
+   "es": "Escocia"
+  },
+  "england": {
+   "zh": "英格兰",
+   "en": "England",
+   "es": "Inglaterra"
+  },
+  "mexico": {
+   "zh": "墨西哥",
+   "en": "Mexico",
+   "es": "México"
+  },
+  "guatemala": {
+   "zh": "危地马拉",
+   "en": "Guatemala"
+  },
+  "israel": {
+   "zh": "以色列",
+   "en": "Israel"
+  },
+  "saudi": {
+   "zh": "沙特阿拉伯",
+   "en": "Saudi Arabia",
+   "es": "Arabia Saudita"
+  },
+  "south-africa": {
+   "zh": "南非",
+   "en": "South Africa",
+   "es": "Sudáfrica"
+  },
+  "russia": {
+   "zh": "俄罗斯",
+   "en": "Russia",
+   "es": "Rusia"
+  },
+  "jamaica": {
+   "zh": "牙买加",
+   "en": "Jamaica"
+  },
+  "india": {
+   "zh": "印度",
+   "en": "India"
+  },
+  "peru": {
+   "zh": "秘鲁",
+   "en": "Peru",
+   "es": "Perú"
+  },
+  "portugal": {
+   "zh": "葡萄牙",
+   "en": "Portugal"
+  },
+  "angola": {
+   "zh": "安哥拉",
+   "en": "Angola"
+  },
+  "australia": {
+   "zh": "澳大利亚",
+   "en": "Australia"
+  },
+  "italy": {
+   "zh": "意大利",
+   "en": "Italy",
+   "es": "Italia"
+  },
+  "belarus": {
+   "zh": "白俄罗斯",
+   "en": "Belarus",
+   "es": "Bielorrusia"
+  },
+  "monaco": {
+   "zh": "摩纳哥",
+   "en": "Monaco",
+   "es": "Mónaco"
+  },
+  "canada": {
+   "zh": "加拿大",
+   "en": "Canada",
+   "es": "Canadá"
+  },
+  "cyprus": {
+   "zh": "塞浦路斯",
+   "en": "Cyprus",
+   "es": "Chipre"
+  },
+  "czechia": {
+   "zh": "捷克",
+   "en": "Czech Republic",
+   "es": "Chequia"
+  },
+  "ecuador": {
+   "zh": "厄瓜多尔",
+   "en": "Ecuador"
+  },
+  "sweden": {
+   "zh": "瑞典",
+   "en": "Sweden",
+   "es": "Suecia"
+  },
+  "morocco": {
+   "zh": "摩洛哥",
+   "en": "Morocco",
+   "es": "Marruecos"
+  },
+  "georgia": {
+   "zh": "格鲁吉亚",
+   "en": "Georgia"
+  },
+  "japan": {
+   "zh": "日本",
+   "en": "Japan",
+   "es": "Japón"
+  },
+  "belgium": {
+   "zh": "比利时",
+   "en": "Belgium",
+   "es": "Bélgica"
+  },
+  "romania": {
+   "zh": "罗马尼亚",
+   "en": "Romania",
+   "es": "Rumania"
+  },
+  "hungary": {
+   "zh": "匈牙利",
+   "en": "Hungary",
+   "es": "Hungría"
+  },
+  "ireland": {
+   "zh": "爱尔兰",
+   "en": "Ireland",
+   "es": "Irlanda"
+  },
+  "bolivia": {
+   "zh": "玻利维亚",
+   "en": "Bolivia"
+  },
+  "uruguay": {
+   "zh": "乌拉圭",
+   "en": "Uruguay"
+  },
+  "norway": {
+   "zh": "挪威",
+   "en": "Norway",
+   "es": "Noruega"
+  }
+ },
+ "_about_es": "es = Spanish name (added 2026-12-07 by an opus subtask), present only where it differs from en; the page falls back es -> en -> key. MLS clubs carry no FC/SC suffix (LAFC = Los Angeles FC); Catalan official city names (Girona, Lleida) stay. es_short = the usual short form in Spanish, used by the lists only when the full name does not fit (same rule as the Chinese short).",
+ "_about_zh_br": "zh_br = 中文队名里唯一允许断行的位置，用 | 标出（顿涅茨克|矿工）。没有这个字段的队名是一个整体，不能拆（帕纳辛奈科斯、比利亚雷亚尔），放不下时缩小字号。用户 2026-12-07：中文名的换行不能乱换。新增球队时照此补。"
+}

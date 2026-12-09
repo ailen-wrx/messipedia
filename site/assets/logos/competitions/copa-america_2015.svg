@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="46.452 -2.777 135.835 136.055" width="99.84" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="logo" x="0px" y="0px" enable-background="new 0 0 227.941 221.405" xml:space="preserve">
+<g>
+	<defs>
+		<path id="SVGID_1_" d="M49.093,65.284c0,36.062,29.219,65.287,65.286,65.287c36.059,0,65.286-29.225,65.286-65.287    C179.665,29.224,150.438,0,114.379,0C78.313,0,49.093,29.224,49.093,65.284"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_" overflow="visible"/>
+	</clipPath>
+	
+		<radialGradient id="SVGID_3_" cx="-115.2554" cy="428.2856" r="2.1644" gradientTransform="matrix(-22.4369 27.3699 -26.1961 -21.4747 8755.0254 12407.1582)" gradientUnits="userSpaceOnUse">
+		<stop offset="0" style="stop-color:#FFFFFF"/>
+		<stop offset="0.4483" style="stop-color:#FCFBFA"/>
+		<stop offset="0.6098" style="stop-color:#F3F1EF"/>
+		<stop offset="0.7249" style="stop-color:#E7E3E1"/>
+		<stop offset="0.8179" style="stop-color:#D7D0CE"/>
+		<stop offset="0.8976" style="stop-color:#C4BAB7"/>
+		<stop offset="0.967" style="stop-color:#AEA19E"/>
+		<stop offset="1" style="stop-color:#A29490"/>
+	</radialGradient>
+	<polygon clip-path="url(#SVGID_2_)" fill="url(#SVGID_3_)" points="101.571,-64.017 -14.926,78.093 127.184,194.589    243.681,52.479  "/>
+</g>
+<g>
+	<defs>
+		<path id="SVGID_4_" d="M49.093,65.284c0,36.062,29.219,65.287,65.286,65.287c36.059,0,65.286-29.225,65.286-65.287    C179.665,29.224,150.438,0,114.379,0C78.313,0,49.093,29.224,49.093,65.284"/>
+	</defs>
+	<clipPath id="SVGID_5_">
+		<use xlink:href="#SVGID_4_" overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_5_)">
+		<g>
+			<defs>
+				<rect id="SVGID_6_" x="-30.39" y="-79.235" width="289.554" height="289.564"/>
+			</defs>
+			<clipPath id="SVGID_7_">
+				<use xlink:href="#SVGID_6_" overflow="visible"/>
+			</clipPath>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_8_" points="114.981,105.517 114.981,110.372 117.79,110.372 117.79,106.632 120.077,104.434        122.759,107.105 114.383,115.484 106.019,107.105 108.688,104.425 110.974,106.632 110.974,110.372 113.698,110.372        113.698,105.517 108.688,100.453 102.03,107.105 112.391,117.472 110.157,119.708 112.145,121.69 114.383,119.458        116.621,121.69 118.608,119.708 116.372,117.472 126.737,107.105 120.077,100.453      "/>
+				</defs>
+				<clipPath id="SVGID_9_">
+					<use xlink:href="#SVGID_8_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_10_" cx="-127.1997" cy="427.937" r="2.1648" gradientTransform="matrix(0 11.2855 -17.934 0 7789.1572 1534.4143)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#F15B22"/>
+					<stop offset="0.5" style="stop-color:#ED1C24"/>
+					<stop offset="0.712" style="stop-color:#EA1C24"/>
+					<stop offset="0.7896" style="stop-color:#E31B23"/>
+					<stop offset="0.8451" style="stop-color:#D81A22"/>
+					<stop offset="0.89" style="stop-color:#CA191F"/>
+					<stop offset="0.9286" style="stop-color:#B8151B"/>
+					<stop offset="0.9628" style="stop-color:#A21014"/>
+					<stop offset="0.993" style="stop-color:#8A070A"/>
+					<stop offset="1" style="stop-color:#840506"/>
+				</radialGradient>
+				<rect x="102.03" y="100.453" clip-path="url(#SVGID_9_)" fill="url(#SVGID_10_)" width="24.707" height="21.237"/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<path id="SVGID_11_" d="M117.771,11.764l2.079,2.074l2.069-2.074l-2.069-2.079L117.771,11.764z M107.025,11.362l4.722,4.626       l0.064,6.398l-5.076,5.137l2.076,1.983h9.215v-2.936h-6.189l8.012-8.012l1.154,1.156l-1.673,1.669l2.084,2.07l3.745-3.738       l-5.311-5.3l-5.18,5.163l-0.057-4.776l-5.511-5.515L107.025,11.362z M111.642,8.985c0,1.183,0.962,2.15,2.145,2.15       c1.197,0,2.154-0.967,2.154-2.15c0-1.189-0.957-2.15-2.154-2.15C112.604,6.835,111.642,7.796,111.642,8.985"/>
+				</defs>
+				<clipPath id="SVGID_12_">
+					<use xlink:href="#SVGID_11_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_13_" cx="-97.9873" cy="419.8003" r="2.1648" gradientTransform="matrix(-0.0186 -13.5392 30.8157 -0.0424 -12823.6035 -1279.1414)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#0072BC"/>
+					<stop offset="0.3" style="stop-color:#0061A8"/>
+					<stop offset="0.6599" style="stop-color:#0060A7"/>
+					<stop offset="0.7911" style="stop-color:#005DA2"/>
+					<stop offset="0.8849" style="stop-color:#00579A"/>
+					<stop offset="0.9602" style="stop-color:#114F90"/>
+					<stop offset="1" style="stop-color:#1F4888"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_12_)" fill="url(#SVGID_13_)" points="125.19,29.507 125.161,6.81 106.703,6.835 106.735,29.533           "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_14_" points="33.678,10.697 50.278,43.283 86.398,37.568 92.123,1.444 59.531,-15.154      "/>
+				</defs>
+				<clipPath id="SVGID_15_">
+					<use xlink:href="#SVGID_14_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_16_" cx="-94.728" cy="425.9468" r="2.1655" gradientTransform="matrix(-8.3742 -8.3742 13.9294 -13.9294 -6639.9834 5177.375)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#00BAF2"/>
+					<stop offset="0.5" style="stop-color:#00AEEF"/>
+					<stop offset="0.7298" style="stop-color:#00ACED"/>
+					<stop offset="0.8135" style="stop-color:#00A8E8"/>
+					<stop offset="0.8733" style="stop-color:#00A3E1"/>
+					<stop offset="0.9217" style="stop-color:#009BD8"/>
+					<stop offset="0.9628" style="stop-color:#0091CD"/>
+					<stop offset="0.9991" style="stop-color:#0084BF"/>
+					<stop offset="1" style="stop-color:#0084BF"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_15_)" fill="url(#SVGID_16_)" points="121.341,14.064 62.9,-44.375 4.46,14.064 62.9,72.504           "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_17_" points="142.367,93.536 136.636,129.656 169.226,146.258 195.087,120.402 178.485,87.816      "/>
+				</defs>
+				<clipPath id="SVGID_18_">
+					<use xlink:href="#SVGID_17_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_19_" cx="-127.3394" cy="419.8071" r="2.1656" gradientTransform="matrix(8.2145 8.5387 -14.2031 13.6637 7150.8657 -4555.3828)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#F15B22"/>
+					<stop offset="0.5" style="stop-color:#ED1C24"/>
+					<stop offset="0.712" style="stop-color:#EA1C24"/>
+					<stop offset="0.7896" style="stop-color:#E31B23"/>
+					<stop offset="0.8451" style="stop-color:#D81A22"/>
+					<stop offset="0.89" style="stop-color:#CA191F"/>
+					<stop offset="0.9286" style="stop-color:#B8151B"/>
+					<stop offset="0.9628" style="stop-color:#A21014"/>
+					<stop offset="0.993" style="stop-color:#8A070A"/>
+					<stop offset="1" style="stop-color:#840506"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_18_)" fill="url(#SVGID_19_)" points="107.436,115.906 164.731,175.463 224.287,118.167       166.992,58.612     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_20_" points="33.678,120.402 59.531,146.258 92.123,129.656 86.398,93.536 50.278,87.816      "/>
+				</defs>
+				<clipPath id="SVGID_21_">
+					<use xlink:href="#SVGID_20_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_22_" cx="-116.2349" cy="432.3188" r="2.1651" gradientTransform="matrix(-8.3778 8.3778 -14.2849 -14.2849 5288.2427 7242.5776)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#FFDE00"/>
+					<stop offset="0.5" style="stop-color:#FDB913"/>
+					<stop offset="0.7704" style="stop-color:#FAB613"/>
+					<stop offset="0.8689" style="stop-color:#F2AC15"/>
+					<stop offset="0.9391" style="stop-color:#E89E17"/>
+					<stop offset="0.9958" style="stop-color:#D98B18"/>
+					<stop offset="1" style="stop-color:#D88917"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_21_)" fill="url(#SVGID_22_)" points="62.9,58.594 4.456,117.037 62.9,175.479 121.345,117.037           "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_23_" points="136.636,1.444 142.367,37.568 178.485,43.283 195.087,10.697 169.226,-15.154      "/>
+				</defs>
+				<clipPath id="SVGID_24_">
+					<use xlink:href="#SVGID_23_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_25_" cx="-105.7017" cy="413.2856" r="2.1655" gradientTransform="matrix(8.3783 -8.3783 14.2856 14.2856 -4875.582 -6751.9448)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#99CA3C"/>
+					<stop offset="0.5" style="stop-color:#77B643"/>
+					<stop offset="0.7341" style="stop-color:#75B342"/>
+					<stop offset="0.8206" style="stop-color:#6FAE41"/>
+					<stop offset="0.8825" style="stop-color:#66A73F"/>
+					<stop offset="0.9328" style="stop-color:#599C3C"/>
+					<stop offset="0.9754" style="stop-color:#498F38"/>
+					<stop offset="1" style="stop-color:#3D8534"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_24_)" fill="url(#SVGID_25_)" points="165.861,72.508 224.305,14.064 165.861,-44.38       107.419,14.064     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<rect id="SVGID_26_" x="-6.276" y="-55.11" width="241.306" height="241.318"/>
+				</defs>
+				<clipPath id="SVGID_27_">
+					<use xlink:href="#SVGID_26_" overflow="visible"/>
+				</clipPath>
+				<polygon clip-path="url(#SVGID_27_)" fill="#FFFFFF" points="49.643,-29.725 88.111,-10.125 81.354,32.516 38.72,39.278       19.116,0.806     "/>
+				<polygon clip-path="url(#SVGID_27_)" fill="#FFFFFF" points="179.125,160.823 140.65,141.216 147.408,98.585 190.05,91.834       209.648,130.294     "/>
+				<polygon clip-path="url(#SVGID_27_)" fill="#FFFFFF" points="49.643,160.823 88.111,141.216 81.354,98.585 38.72,91.834       19.116,130.294     "/>
+				<polygon clip-path="url(#SVGID_27_)" fill="#FFFFFF" points="179.125,-29.725 140.65,-10.125 147.408,32.516 190.05,39.278       209.648,0.806     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_28_" points="8.096,-6.695 29.96,36.226 77.536,28.687 85.067,-18.881 42.15,-40.747      "/>
+				</defs>
+				<clipPath id="SVGID_29_">
+					<use xlink:href="#SVGID_28_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_30_" cx="-76.5576" cy="427.3169" r="2.1656" gradientTransform="matrix(-4.3093 -4.3093 9.8079 -9.8079 -4443.4639 3889.856)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#0072BC"/>
+					<stop offset="0.3" style="stop-color:#0061A8"/>
+					<stop offset="0.6599" style="stop-color:#0060A7"/>
+					<stop offset="0.7911" style="stop-color:#005DA2"/>
+					<stop offset="0.8849" style="stop-color:#00579A"/>
+					<stop offset="0.9602" style="stop-color:#114F90"/>
+					<stop offset="1" style="stop-color:#1F4888"/>
+				</radialGradient>
+				
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_31_" points="151.234,102.404 143.694,149.973 186.623,171.842 220.672,137.789 198.805,94.873      "/>
+				</defs>
+				<clipPath id="SVGID_32_">
+					<use xlink:href="#SVGID_31_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_33_" cx="-140.0127" cy="418.564" r="2.1655" gradientTransform="matrix(4.2252 4.3919 -9.9962 9.6166 4926.7134 -3307.9463)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#B11117"/>
+					<stop offset="0.3" style="stop-color:#9E0B0F"/>
+					<stop offset="0.6327" style="stop-color:#9C0A0E"/>
+					<stop offset="0.7525" style="stop-color:#96080C"/>
+					<stop offset="0.8379" style="stop-color:#8C0507"/>
+					<stop offset="0.907" style="stop-color:#7F0001"/>
+					<stop offset="0.9654" style="stop-color:#6F0000"/>
+					<stop offset="1" style="stop-color:#620000"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_32_)" fill="url(#SVGID_33_)" points="105.238,131.869 180.695,210.302 259.129,134.846       183.671,56.412     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_34_" points="8.096,137.789 42.15,171.842 85.067,149.973 77.536,102.404 29.96,94.873      "/>
+				</defs>
+				<clipPath id="SVGID_35_">
+					<use xlink:href="#SVGID_34_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_36_" cx="-118.4434" cy="436.3101" r="2.1657" gradientTransform="matrix(-4.3515 4.3515 -10.0961 -10.0961 3967.0698 5022.5938)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#F68C1F"/>
+					<stop offset="0.3" style="stop-color:#F47920"/>
+					<stop offset="0.6306" style="stop-color:#F17720"/>
+					<stop offset="0.7511" style="stop-color:#EA721F"/>
+					<stop offset="0.8372" style="stop-color:#E0691E"/>
+					<stop offset="0.9069" style="stop-color:#D35D1C"/>
+					<stop offset="0.966" style="stop-color:#C14E19"/>
+					<stop offset="1" style="stop-color:#B44315"/>
+				</radialGradient>
+				<polygon clip-path="url(#SVGID_35_)" fill="url(#SVGID_36_)" points="46.582,56.387 -30.39,133.357 46.582,210.329       123.553,133.357     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_37_" points="143.694,-18.881 151.234,28.687 198.805,36.226 220.672,-6.695 186.623,-40.747      "/>
+				</defs>
+				<clipPath id="SVGID_38_">
+					<use xlink:href="#SVGID_37_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_39_" cx="-98.0903" cy="409.3315" r="2.1656" gradientTransform="matrix(4.3524 -4.3524 10.0983 10.0983 -3555.269 -4531.7437)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#388546"/>
+					<stop offset="0.3" style="stop-color:#007447"/>
+					<stop offset="0.6315" style="stop-color:#007346"/>
+					<stop offset="0.7516" style="stop-color:#006F43"/>
+					<stop offset="0.8373" style="stop-color:#006940"/>
+					<stop offset="0.9067" style="stop-color:#00623B"/>
+					<stop offset="0.9655" style="stop-color:#005835"/>
+					<stop offset="1" style="stop-color:#005030"/>
+				</radialGradient>
+				
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<rect id="SVGID_40_" x="-6.276" y="-55.11" width="241.306" height="241.318"/>
+				</defs>
+				<clipPath id="SVGID_41_">
+					<use xlink:href="#SVGID_40_" overflow="visible"/>
+				</clipPath>
+				
+				<polygon clip-path="url(#SVGID_41_)" fill="#FFFFFF" points="196.374,186.208 147.657,161.389 156.208,107.378 210.208,98.837       235.032,147.551     "/>
+				<polygon clip-path="url(#SVGID_41_)" fill="#FFFFFF" points="32.388,186.208 81.104,161.394 72.559,107.378 18.55,98.837       -6.276,147.551     "/>
+				
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<path id="SVGID_42_" d="M65.588,74.244c0,1.178,0.954,2.144,2.145,2.144c1.178,0,2.134-0.966,2.134-2.144       c0-1.188-0.956-2.143-2.134-2.143C66.542,72.102,65.588,73.057,65.588,74.244 M55.02,61.865l3.733,3.721l1.894-1.917       l-1.645-1.652l1.117-1.124l2.753,2.752l-8.288,8.338l2.07,2.061l6.446-6.492l-1.614,6.917h2.935l2.433-10.984l-6.736-6.726       L55.02,61.865z M68.597,63.485l2.437,10.984h2.939l-1.609-6.917l6.439,6.492l2.068-2.061l-8.288-8.338l2.758-2.752l1.114,1.124       l-1.647,1.652l1.896,1.917l3.727-3.721l-5.09-5.105L68.597,63.485z M60.995,55.882l2.066,2.068l2.062-2.068l-2.062-2.064       L60.995,55.882z M70.342,55.882l2.056,2.068l2.068-2.068l-2.068-2.064L70.342,55.882z"/>
+				</defs>
+				<clipPath id="SVGID_43_">
+					<use xlink:href="#SVGID_42_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_44_" cx="-105.3525" cy="430.728" r="2.1646" gradientTransform="matrix(-14.8457 0 0 -22.6915 -1482.7058 9839.3555)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#F68C1F"/>
+					<stop offset="0.3" style="stop-color:#F47920"/>
+					<stop offset="0.6306" style="stop-color:#F17720"/>
+					<stop offset="0.7511" style="stop-color:#EA721F"/>
+					<stop offset="0.8372" style="stop-color:#E0691E"/>
+					<stop offset="0.9069" style="stop-color:#D35D1C"/>
+					<stop offset="0.966" style="stop-color:#C14E19"/>
+					<stop offset="1" style="stop-color:#B44315"/>
+				</radialGradient>
+				<rect x="54.585" y="53.818" clip-path="url(#SVGID_43_)" fill="url(#SVGID_44_)" width="26.287" height="22.57"/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_45_" points="92.81,65.293 92.812,65.293 74.209,83.889 92.825,86.843 103.598,76.069 103.593,76.069        135.919,43.742 132.974,25.123      "/>
+				</defs>
+				<clipPath id="SVGID_46_">
+					<use xlink:href="#SVGID_45_" overflow="visible"/>
+				</clipPath>
+				
+					<linearGradient id="SVGID_47_" gradientUnits="userSpaceOnUse" x1="-111.7329" y1="417.5845" x2="-109.5664" y2="417.5845" gradientTransform="matrix(27.1382 -27.1382 27.1382 27.1382 -8224.5527 -14279.375)">
+					<stop offset="0" style="stop-color:#00BAF2"/>
+					<stop offset="0.1104" style="stop-color:#00AEEF"/>
+					<stop offset="0.4233" style="stop-color:#32327B"/>
+					<stop offset="0.6135" style="stop-color:#830406"/>
+					<stop offset="0.8834" style="stop-color:#ED1C24"/>
+					<stop offset="1" style="stop-color:#F15B22"/>
+				</linearGradient>
+				<polygon clip-path="url(#SVGID_46_)" fill="url(#SVGID_47_)" points="105.064,117.698 166.781,55.982 105.064,-5.732       43.352,55.982     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_48_" points="103.602,76.075 103.598,76.069 92.825,86.843 95.769,105.442 114.365,86.851 114.379,86.851        154.542,46.681 135.933,43.742      "/>
+				</defs>
+				<clipPath id="SVGID_49_">
+					<use xlink:href="#SVGID_48_" overflow="visible"/>
+				</clipPath>
+				
+					<linearGradient id="SVGID_50_" gradientUnits="userSpaceOnUse" x1="-111.7192" y1="417.9438" x2="-109.5539" y2="417.9438" gradientTransform="matrix(27.0322 -27.0322 27.0322 27.0322 -8183.5352 -14214.0625)">
+					<stop offset="0" style="stop-color:#00AEEF"/>
+					<stop offset="0.3865" style="stop-color:#32327B"/>
+					<stop offset="0.6933" style="stop-color:#830406"/>
+					<stop offset="1" style="stop-color:#D81921"/>
+				</linearGradient>
+				<polygon clip-path="url(#SVGID_49_)" fill="url(#SVGID_50_)" points="123.683,136.301 185.393,74.593 123.683,12.883       61.974,74.593     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_51_" points="74.209,46.674 92.812,65.276 92.81,65.284 132.974,105.442 135.919,86.843 103.593,54.509        103.598,54.509 92.825,43.726      "/>
+				</defs>
+				<clipPath id="SVGID_52_">
+					<use xlink:href="#SVGID_51_" overflow="visible"/>
+				</clipPath>
+				
+					<linearGradient id="SVGID_53_" gradientUnits="userSpaceOnUse" x1="-118.3921" y1="421.3413" x2="-116.227" y2="421.3413" gradientTransform="matrix(27.1513 27.1513 -27.1513 27.1513 14730.2207 -8180.1709)">
+					<stop offset="0" style="stop-color:#00BAF2"/>
+					<stop offset="0.1104" style="stop-color:#00AEEF"/>
+					<stop offset="0.4233" style="stop-color:#32327B"/>
+					<stop offset="0.6135" style="stop-color:#830406"/>
+					<stop offset="0.8528" style="stop-color:#ED1C24"/>
+					<stop offset="1" style="stop-color:#F15B22"/>
+				</linearGradient>
+				<polygon clip-path="url(#SVGID_52_)" fill="url(#SVGID_53_)" points="43.354,74.584 105.064,136.297 166.779,74.584       105.064,12.873     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<polygon id="SVGID_54_" points="92.825,43.726 103.598,54.509 103.602,54.504 135.933,86.83 154.542,83.882 114.379,43.718        114.365,43.723 95.769,25.123      "/>
+				</defs>
+				<clipPath id="SVGID_55_">
+					<use xlink:href="#SVGID_54_" overflow="visible"/>
+				</clipPath>
+				
+					<linearGradient id="SVGID_56_" gradientUnits="userSpaceOnUse" x1="-118.3921" y1="420.9761" x2="-116.2271" y2="420.9761" gradientTransform="matrix(27.1388 27.1388 -27.1388 27.1388 14732.0273 -8185.2109)">
+					<stop offset="0" style="stop-color:#00AEEF"/>
+					<stop offset="0.3865" style="stop-color:#32327B"/>
+					<stop offset="0.6864" style="stop-color:#830406"/>
+					<stop offset="1" style="stop-color:#D81921"/>
+				</linearGradient>
+				<polygon clip-path="url(#SVGID_55_)" fill="url(#SVGID_56_)" points="61.972,55.976 123.683,117.689 185.398,55.976       123.683,-5.736     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<rect id="SVGID_57_" x="-6.276" y="-55.11" width="241.306" height="241.318"/>
+				</defs>
+				<clipPath id="SVGID_58_">
+					<use xlink:href="#SVGID_57_" overflow="visible"/>
+				</clipPath>
+				<polygon clip-path="url(#SVGID_58_)" fill="#A72C31" points="114.365,86.83 125.15,76.048 114.365,65.272 103.591,76.048           "/>
+				<g opacity="0.15" clip-path="url(#SVGID_58_)">
+					<g>
+						<defs>
+							<rect id="SVGID_59_" x="92.812" y="54.502" width="21.553" height="21.547"/>
+						</defs>
+						<clipPath id="SVGID_60_">
+							<use xlink:href="#SVGID_59_" overflow="visible"/>
+						</clipPath>
+						<g clip-path="url(#SVGID_60_)">
+							<defs>
+								<rect id="SVGID_61_" x="92.812" y="54.506" width="21.553" height="21.543"/>
+							</defs>
+							<clipPath id="SVGID_62_">
+								<use xlink:href="#SVGID_61_" overflow="visible"/>
+							</clipPath>
+							<polygon clip-path="url(#SVGID_62_)" fill="#EE2424" points="103.593,76.049 114.368,65.271 103.593,54.504 92.812,65.271                 "/>
+						</g>
+					</g>
+				</g>
+				<polygon clip-path="url(#SVGID_58_)" fill="#20468A" points="114.365,65.272 125.15,54.502 114.365,43.72 103.591,54.502           "/>
+				<g opacity="0.3" clip-path="url(#SVGID_58_)">
+					<g>
+						<defs>
+							<rect id="SVGID_63_" x="114.365" y="54.502" width="21.554" height="21.547"/>
+						</defs>
+						<clipPath id="SVGID_64_">
+							<use xlink:href="#SVGID_63_" overflow="visible"/>
+						</clipPath>
+						<g clip-path="url(#SVGID_64_)">
+							<defs>
+								<rect id="SVGID_65_" x="114.365" y="54.506" width="21.554" height="21.543"/>
+							</defs>
+							<clipPath id="SVGID_66_">
+								<use xlink:href="#SVGID_65_" overflow="visible"/>
+							</clipPath>
+							<polygon clip-path="url(#SVGID_66_)" fill="#2E3192" points="125.15,76.049 135.922,65.271 125.15,54.504 114.365,65.271                 "/>
+						</g>
+					</g>
+				</g>
+				<polygon clip-path="url(#SVGID_58_)" fill="#FFFFFF" points="114.376,49.687 117.896,60.513 129.26,60.513 120.068,67.191       123.578,78.008 114.376,71.33 105.169,78.008 108.691,67.191 99.483,60.513 110.859,60.513     "/>
+			</g>
+			<g clip-path="url(#SVGID_7_)">
+				<defs>
+					<path id="SVGID_67_" d="M166.042,55.694v4.775h-11.09v-4.775h-2.778v7.546h6.933v2.778h-4.154l-1.867,8.816l3.175-0.009       l1.184-6.04h6.1l1.176,6.04h3.181l-1.857-8.808h-4.157V63.24h6.927v-7.546H166.042z M158.022,57.374l2.472,2.478l2.475-2.476       l-2.475-2.467L158.022,57.374z"/>
+				</defs>
+				<clipPath id="SVGID_68_">
+					<use xlink:href="#SVGID_67_" overflow="visible"/>
+				</clipPath>
+				
+					<radialGradient id="SVGID_69_" cx="-119.9443" cy="412.2651" r="2.1651" gradientTransform="matrix(10.0783 0 0 17.1843 1360.7634 -7020.4961)" gradientUnits="userSpaceOnUse">
+					<stop offset="0" style="stop-color:#99CA3C"/>
+					<stop offset="0.5" style="stop-color:#77B643"/>
+					<stop offset="0.7355" style="stop-color:#75B342"/>
+					<stop offset="0.8216" style="stop-color:#6FAE41"/>
+					<stop offset="0.8832" style="stop-color:#66A73F"/>
+					<stop offset="0.9331" style="stop-color:#5A9C3C"/>
+					<stop offset="0.9754" style="stop-color:#498F38"/>
+					<stop offset="1" style="stop-color:#3D8534"/>
+				</radialGradient>
+				<rect x="152.174" y="54.909" clip-path="url(#SVGID_68_)" fill="url(#SVGID_69_)" width="16.638" height="19.926"/>
+			</g>
+		</g>
+	</g>
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>

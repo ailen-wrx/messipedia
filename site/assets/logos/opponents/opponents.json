@@ -1,0 +1,1948 @@
+{
+ "AC Milan": {
+  "file": "ac-milan.svg",
+  "team": "Associazione Calcio Milan",
+  "era": "Since 1994",
+  "source_url": "https://football-logos.cc/italy/milan/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "AD Ceuta": {
+  "file": "ad-ceuta.svg",
+  "team": "Agrupación Deportiva Ceuta",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/ceuta/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "APOEL": {
+  "file": "apoel.svg",
+  "team": "APOEL FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/cyprus/apoel/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Ajaccio": {
+  "file": "ac-ajaccio.svg",
+  "team": "AC Ajaccio",
+  "era": "2015-present",
+  "source_url": "https://football-logos.cc/france/ajaccio/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Ajax": {
+  "file": "ajax.svg",
+  "team": "AFC Ajax",
+  "era": "1991-2025",
+  "source_url": "https://football-logos.cc/netherlands/ajax/",
+  "dark": false,
+  "quality": "good",
+  "note": "Pre-2025 crest; all matches 2013-2014"
+ },
+ "Al Ahly": {
+  "file": "al-ahly.svg",
+  "team": "Al Ahly SC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/egypt/al-ahly/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Al-Sadd SC": {
+  "file": "al-sadd.svg",
+  "team": "Al Sadd SC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/qatar/al-sadd/",
+  "dark": false,
+  "quality": "good",
+  "note": "Wikimedia Commons' old upload of Al Sadd crest matches this design; 2011 era not independently verified"
+ },
+ "Alaves": {
+  "file": "alaves.svg",
+  "team": "Deportivo Alavés",
+  "era": "2009-2020",
+  "source_url": "https://logos.fandom.com/wiki/File:Deportivo_Alaves_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "Logopedia period crest; 8 of 12 matches in 2009-2020 (3 later matches used the 2020 redesign)"
+ },
+ "Albacete Balompie": {
+  "file": "albacete.svg",
+  "team": "Albacete Balompié",
+  "era": "2009-present",
+  "source_url": "https://football-logos.cc/spain/albacete/",
+  "dark": false,
+  "quality": "good",
+  "note": "dark=true：黑色蝙蝠翅膀在深色页面上看不见（2026-12-06 页面核对）；2026-12-06 用户：不垫浅色圆底，改为白色外轮廓（outline=true，页面用 CSS 描边，文件未改）",
+  "outline": true
+ },
+ "Almeria": {
+  "file": "almeria.svg",
+  "team": "UD Almería",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/almeria/",
+  "dark": false,
+  "quality": "good",
+  "note": "Crest design essentially unchanged across 2005-2015 variants"
+ },
+ "Angers": {
+  "file": "angers.svg",
+  "team": "Angers SCO",
+  "era": "2021-present",
+  "source_url": "https://football-logos.cc/france/angers/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Arsenal": {
+  "file": "arsenal.svg",
+  "team": "Arsenal FC",
+  "era": "Since 2002",
+  "source_url": "https://football-logos.cc/england/arsenal/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Athletic Bilbao": {
+  "file": "athletic-bilbao.svg",
+  "team": "Athletic Club",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/athletic-club/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Atlanta United": {
+  "file": "atlanta-united.svg",
+  "team": "Atlanta United FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/atlanta-united/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Atlante F.C.": {
+  "file": "atlante.svg",
+  "team": "Atlante FC",
+  "era": "2007-2018 (three stars)",
+  "source_url": "https://logos.fandom.com/wiki/File:Atlante_FC_logo_(three_stars).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "Period crest for the 2009 Club World Cup"
+ },
+ "Atlas": {
+  "file": "atlas.svg",
+  "team": "Atlas FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/mexico/atlas/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Atletico Madrid": {
+  "file": "atletico-madrid.svg",
+  "team": "Club Atlético de Madrid",
+  "era": "1970-2016 (classic)",
+  "source_url": "https://logos.fandom.com/wiki/File:Atl%C3%A9tico_Madrid_1970.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "34 of 43 matches before the 2017 rebrand; classic crest"
+ },
+ "Austin": {
+  "file": "austin-fc.svg",
+  "team": "Austin FC",
+  "era": "1962-1987",
+  "source_url": "https://football-logos.cc/usa/austins-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Auxerre": {
+  "file": "auxerre.svg",
+  "team": "AJ Auxerre",
+  "era": "2006-present",
+  "source_url": "https://football-logos.cc/france/auxerre/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "BATE Borisov": {
+  "file": "bate-borisov.png",
+  "team": "FC BATE Borisov",
+  "era": "2009-2013",
+  "source_url": "https://logos.fandom.com/wiki/File:FC_BATE_Borisov_(2009-2013).png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Period crest (blue/yellow roundel) for the 2011 match; source only 200px, upscaled to 512px"
+ },
+ "Bayer Leverkusen": {
+  "file": "bayer-leverkusen.svg",
+  "team": "Bayer 04 Leverkusen",
+  "era": "Since 1996",
+  "source_url": "https://football-logos.cc/germany/bayer-leverkusen/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Bayern Munich": {
+  "file": "bayern-munich.svg",
+  "team": "FC Bayern München",
+  "era": "2002-2017",
+  "source_url": "https://football-logos.cc/germany/bayern-munchen/",
+  "dark": false,
+  "quality": "good",
+  "note": "5 of 8 matches before the 2017 crest refresh"
+ },
+ "Benfica": {
+  "file": "benfica.svg",
+  "team": "SL Benfica",
+  "era": "current",
+  "source_url": "https://football-logos.cc/portugal/benfica/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Benidorm": {
+  "file": "benidorm.png",
+  "team": "Benidorm CF",
+  "era": "current",
+  "source_url": "https://en.wikipedia.org/wiki/File:Benidorm_CD_escudo.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Only source found is a small PNG from Wikipedia; source only 299px, upscaled to 512px"
+ },
+ "Bordeaux": {
+  "file": "bordeaux.svg",
+  "team": "FC Girondins de Bordeaux",
+  "era": "current",
+  "source_url": "https://football-logos.cc/france/bordeaux/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Borussia Dortmund": {
+  "file": "borussia-dortmund.svg",
+  "team": "Borussia Dortmund",
+  "era": "Since 1993",
+  "source_url": "https://football-logos.cc/germany/borussia-dortmund/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Borussia Monchengladbach": {
+  "file": "borussia-monchengladbach.svg",
+  "team": "Borussia Mönchengladbach",
+  "era": "1999-present",
+  "source_url": "https://football-logos.cc/germany/borussia-monchengladbach/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Brest": {
+  "file": "brest.svg",
+  "team": "Stade Brestois 29",
+  "era": "2010-present",
+  "source_url": "https://football-logos.cc/france/brest/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Cadiz": {
+  "file": "cadiz.svg",
+  "team": "Cádiz CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/cadiz/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Cavalier": {
+  "file": "cavalier.png",
+  "team": "Cavalier FC",
+  "era": "current",
+  "source_url": "https://en.wikipedia.org/wiki/File:Cavalier_FC.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Only source found is a small PNG from Wikipedia; source only 353px, upscaled to 512px"
+ },
+ "Celta Vigo": {
+  "file": "celta-vigo.svg",
+  "team": "RC Celta de Vigo",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/celta/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Celtic": {
+  "file": "celtic.svg",
+  "team": "Celtic FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/scotland/celtic/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Charlotte FC": {
+  "file": "charlotte-fc.svg",
+  "team": "Charlotte FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/charlotte-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Chelsea": {
+  "file": "chelsea.svg",
+  "team": "Chelsea FC",
+  "era": "2005-2026",
+  "source_url": "https://football-logos.cc/england/chelsea/",
+  "dark": false,
+  "quality": "good",
+  "note": "2005-2026 crest"
+ },
+ "Chicago Fire": {
+  "file": "chicago-fire.svg",
+  "team": "Chicago Fire FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/chicago-fire-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Clermont Foot": {
+  "file": "clermont-foot.svg",
+  "team": "Clermont Foot 63",
+  "era": "2013-present",
+  "source_url": "https://football-logos.cc/france/clermont-foot/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Club Brugge": {
+  "file": "club-brugge.svg",
+  "team": "Club Brugge KV",
+  "era": "2017-2026 (one star)",
+  "source_url": "https://logos.fandom.com/wiki/File:Club_Brugge_KV_logo_(one_gold_star).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "one-star version worn 2017-2026; current crest has two stars"
+ },
+ "Colorado Rapids": {
+  "file": "colorado-rapids.svg",
+  "team": "Colorado Rapids",
+  "era": "2007-present",
+  "source_url": "https://football-logos.cc/usa/colorado-rapids/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Columbus": {
+  "file": "columbus-crew.svg",
+  "team": "Columbus Crew",
+  "era": "2021-present",
+  "source_url": "https://football-logos.cc/usa/columbus-crew/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Cordoba": {
+  "file": "cordoba.svg",
+  "team": "Córdoba CF",
+  "era": "2012-present",
+  "source_url": "https://football-logos.cc/spain/cordoba/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Cruz Azul": {
+  "file": "cruz-azul.svg",
+  "team": "Club Deportivo Cruz Azul",
+  "era": "current",
+  "source_url": "https://football-logos.cc/mexico/cruz-azul/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 1/1 (2023 vs 2026); current crest"
+ },
+ "Cultural Leonesa": {
+  "file": "cultural-leonesa.png",
+  "team": "Cultural y Deportiva Leonesa",
+  "era": "2001-2011",
+  "source_url": "https://logos.fandom.com/wiki/File:Cultural_Leonesa_2001-2011.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Period crest for the 2009 Copa del Rey match; source only 249px, upscaled to 512px"
+ },
+ "DC United": {
+  "file": "dc-united.svg",
+  "team": "D.C. United",
+  "era": "2015-present",
+  "source_url": "https://football-logos.cc/usa/dc-united/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Deportivo La Coruna": {
+  "file": "deportivo-la-coruna.svg",
+  "team": "RC Deportivo de La Coruña",
+  "era": "2000-2016",
+  "source_url": "https://logos.fandom.com/wiki/File:RC_Deportivo_La_Coru%C3%B1a_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "13 of 17 matches in 2000-2016 (4 later matches with near-identical 2016 redraw)"
+ },
+ "Dynamo Kyiv": {
+  "file": "dynamo-kyiv.png",
+  "team": "FC Dynamo Kyiv",
+  "era": "1996-2010",
+  "source_url": "https://logos.fandom.com/wiki/File:FC_Dynamo_Kyiv_(1996-2010).png",
+  "dark": false,
+  "quality": "good",
+  "note": "2 of 3 matches (2009) used the 1996-2010 roundel; the 2020 match used the post-2011 crest"
+ },
+ "Eibar": {
+  "file": "eibar.svg",
+  "team": "SD Eibar",
+  "era": "2015-present",
+  "source_url": "https://football-logos.cc/spain/eibar/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Elche": {
+  "file": "elche.svg",
+  "team": "Elche CF",
+  "era": "2012-present",
+  "source_url": "https://football-logos.cc/spain/elche/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Espanyol": {
+  "file": "espanyol.svg",
+  "team": "RCD Espanyol de Barcelona",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/espanyol/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Estudiantes": {
+  "file": "estudiantes.svg",
+  "team": "Club Estudiantes de La Plata",
+  "era": "current",
+  "source_url": "https://football-logos.cc/argentina/estudiantes-de-la-plata/",
+  "dark": false,
+  "quality": "good",
+  "note": "Current crest; 2009 version not verified"
+ },
+ "FC Basel": {
+  "file": "fc-basel.png",
+  "team": "FC Basel 1893",
+  "era": "2008-2012",
+  "source_url": "https://logos.fandom.com/wiki/File:FC_Basel_2008_logo.png",
+  "dark": false,
+  "quality": "good",
+  "note": "Period crest with star for the 2008 matches"
+ },
+ "FC Cincinnati": {
+  "file": "fc-cincinnati.svg",
+  "team": "FC Cincinnati",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/fc-cincinnati/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "FC Copenhagen": {
+  "file": "fc-copenhagen.svg",
+  "team": "FC København",
+  "era": "current",
+  "source_url": "https://football-logos.cc/denmark/copenhagen/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "FC Dallas": {
+  "file": "fc-dallas.svg",
+  "team": "FC Dallas",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/fc-dallas/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "FC Porto": {
+  "file": "fc-porto.svg",
+  "team": "FC Porto",
+  "era": "2017-present",
+  "source_url": "https://football-logos.cc/portugal/fc-porto/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Ferencvaros": {
+  "file": "ferencvaros.png",
+  "team": "Ferencvárosi TC",
+  "era": "2020 (three stars)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ferencv%C3%A1rosiTClog%C3%B3.png",
+  "dark": false,
+  "quality": "good",
+  "note": "Wikipedia infobox crest at time of the 2020 match"
+ },
+ "Getafe": {
+  "file": "getafe.png",
+  "team": "Getafe CF",
+  "era": "2011-present",
+  "source_url": "https://football-logos.cc/spain/getafe/",
+  "dark": false,
+  "quality": "good",
+  "note": "SVG >300KB, rasterized to PNG"
+ },
+ "Gimnastic": {
+  "file": "gimnastic.svg",
+  "team": "Club Gimnàstic de Tarragona",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/gimnastic-de-tarragona/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Girona": {
+  "file": "girona.svg",
+  "team": "Girona FC",
+  "era": "2017-2022",
+  "source_url": "https://logos.fandom.com/wiki/File:Girona_FC_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "Pre-2022 crest (crown on top); all 4 matches 2017-2019"
+ },
+ "Glasgow Rangers": {
+  "file": "rangers.svg",
+  "team": "Rangers FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/scotland/rangers/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Granada": {
+  "file": "granada.svg",
+  "team": "Granada CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/granada/",
+  "dark": false,
+  "quality": "good",
+  "note": "Crest design unchanged 2012-2023"
+ },
+ "Hercules": {
+  "file": "hercules.svg",
+  "team": "Hércules CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/hercules/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Huelva": {
+  "file": "recreativo-huelva.svg",
+  "team": "Real Club Recreativo de Huelva",
+  "era": "City branding, 2023-present",
+  "source_url": "https://football-logos.cc/spain/recreativo-huelva/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Huesca": {
+  "file": "huesca.svg",
+  "team": "SD Huesca",
+  "era": "2015-present",
+  "source_url": "https://football-logos.cc/spain/huesca/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Inter Milan": {
+  "file": "inter-milan.svg",
+  "team": "FC Internazionale Milano",
+  "era": "2007-2014",
+  "source_url": "https://football-logos.cc/italy/inter/",
+  "dark": false,
+  "quality": "good",
+  "note": "3 of 4 matches 2009-2011 (1 in 2019 used the 2014 update)"
+ },
+ "Juventus": {
+  "file": "juventus.svg",
+  "team": "Juventus FC",
+  "era": "Since 2020",
+  "source_url": "https://football-logos.cc/italy/juventus/",
+  "dark": false,
+  "quality": "good",
+  "note": "J logo (2017-) family; 6 of 9 matches after mid-2017 (2017-2020 and 2020- versions nearly identical); 3 earlier matches used the oval crest；2026-12-06 用户：黑色 J 标直接改成白色（#f2efe8）另存 juventus_white.svg，原文件 juventus.svg 保留；2026-12-06 亮色模式：统一存放方式——标准文件 juventus.svg = 官方黑色 J 标（亮色模式用），dark/juventus.svg = 白色版（深色模式用）；旧的 juventus_white.svg 不再引用，只是留着没删。"
+ },
+ "LA Galaxy": {
+  "file": "la-galaxy.svg",
+  "team": "LA Galaxy",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/la-galaxy/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "LAFC": {
+  "file": "lafc.svg",
+  "team": "Los Angeles FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/los-angeles-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Las Palmas": {
+  "file": "las-palmas.svg",
+  "team": "UD Las Palmas",
+  "era": "2011-present",
+  "source_url": "https://football-logos.cc/spain/las-palmas/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Leganes": {
+  "file": "leganes.svg",
+  "team": "CD Leganés",
+  "era": "2014-present",
+  "source_url": "https://football-logos.cc/spain/leganes/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Lens": {
+  "file": "lens.svg",
+  "team": "RC Lens",
+  "era": "current",
+  "source_url": "https://football-logos.cc/france/rc-lens/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Leon": {
+  "file": "club-leon.svg",
+  "team": "Club León",
+  "era": "current",
+  "source_url": "https://football-logos.cc/mexico/club-leon/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Levante": {
+  "file": "levante.svg",
+  "team": "Levante UD",
+  "era": "2010-present",
+  "source_url": "https://football-logos.cc/spain/levante/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Lille": {
+  "file": "lille.svg",
+  "team": "Lille OSC",
+  "era": "2018-present",
+  "source_url": "https://football-logos.cc/france/lille/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Liverpool": {
+  "file": "liverpool.svg",
+  "team": "Liverpool FC",
+  "era": "Since 2012",
+  "source_url": "https://football-logos.cc/england/liverpool/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 2/2 (2007 vs 2019); kit crest since 2012 (liver bird)"
+ },
+ "Lorient": {
+  "file": "lorient.svg",
+  "team": "FC Lorient",
+  "era": "2010-present",
+  "source_url": "https://football-logos.cc/france/lorient/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Lyon": {
+  "file": "lyon.svg",
+  "team": "Olympique Lyonnais",
+  "era": "2006-2022",
+  "source_url": "https://logos.fandom.com/wiki/File:Olympique_Lyonnais_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "7 of 9 matches before the 2022 rebrand (2 Ligue 1 matches in 2022-23 used the new crest)"
+ },
+ "Maccabi Haifa": {
+  "file": "maccabi-haifa.svg",
+  "team": "Maccabi Haifa FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/israel/maccabi-haifa/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Malaga": {
+  "file": "malaga.svg",
+  "team": "Málaga CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/malaga/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Mallorca": {
+  "file": "mallorca.svg",
+  "team": "RCD Mallorca",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/mallorca/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Manchester City": {
+  "file": "manchester-city.svg",
+  "team": "Manchester City FC",
+  "era": "Since 2016",
+  "source_url": "https://football-logos.cc/england/manchester-city/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 4/4 (2014-2015 vs 2016-2021); chose the 2016 roundel"
+ },
+ "Manchester United": {
+  "file": "manchester-united.svg",
+  "team": "Manchester United FC",
+  "era": "Since 1998",
+  "source_url": "https://football-logos.cc/england/manchester-united/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Marseille": {
+  "file": "marseille.svg",
+  "team": "Olympique de Marseille",
+  "era": "2004-2026",
+  "source_url": "https://football-logos.cc/france/marseille/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Metz": {
+  "file": "metz.svg",
+  "team": "FC Metz",
+  "era": "2021-present",
+  "source_url": "https://football-logos.cc/france/fc-metz/",
+  "dark": false,
+  "quality": "good",
+  "note": "2026-12-06 用户：不处理——不垫底、不描边，原件直接显示"
+ },
+ "Minnesota": {
+  "file": "minnesota-united.svg",
+  "team": "Minnesota United FC",
+  "era": "2013-present",
+  "source_url": "https://football-logos.cc/usa/minnesota-united-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Monaco": {
+  "file": "monaco.svg",
+  "team": "AS Monaco FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/france/as-monaco/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Monterrey": {
+  "file": "monterrey.svg",
+  "team": "CF Monterrey",
+  "era": "current",
+  "source_url": "https://football-logos.cc/mexico/monterrey/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Montpellier": {
+  "file": "montpellier.svg",
+  "team": "Montpellier HSC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/france/montpellier/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Montreal": {
+  "file": "cf-montreal.svg",
+  "team": "CF Montréal",
+  "era": "2022-present",
+  "source_url": "https://football-logos.cc/usa/cf-montreal/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Nantes": {
+  "file": "nantes.svg",
+  "team": "FC Nantes",
+  "era": "2019-present",
+  "source_url": "https://football-logos.cc/france/nantes/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Napoli": {
+  "file": "napoli.svg",
+  "team": "SSC Napoli",
+  "era": "2019-2024",
+  "source_url": "https://football-logos.cc/italy/napoli/",
+  "dark": false,
+  "quality": "good",
+  "note": "2019-2024 version for 2020 matches"
+ },
+ "Nashville SC": {
+  "file": "nashville-sc.svg",
+  "team": "Nashville SC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/nashville-sc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Necaxa": {
+  "file": "necaxa.svg",
+  "team": "Club Necaxa",
+  "era": "2004-present",
+  "source_url": "https://football-logos.cc/mexico/necaxa/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "New England": {
+  "file": "new-england-revolution.svg",
+  "team": "New England Revolution",
+  "era": "Alternate logo used since 2008",
+  "source_url": "https://football-logos.cc/usa/new-england-revolution/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "New York City": {
+  "file": "new-york-city-fc.svg",
+  "team": "New York City FC",
+  "era": "2025-",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Logo_New_York_City_FC_2025.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "Wikipedia infobox crest (2025 file) at 2025 median; fl current is identical"
+ },
+ "New York Red Bulls": {
+  "file": "new-york-red-bulls.svg",
+  "team": "New York Red Bulls",
+  "era": "2008-2026",
+  "source_url": "https://logos.fandom.com/wiki/File:New_York_Red_Bulls_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "5 of 6 matches before the 2026 rebrand"
+ },
+ "Nice": {
+  "file": "nice.svg",
+  "team": "OGC Nice",
+  "era": "2013-present",
+  "source_url": "https://football-logos.cc/france/nice/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Numancia": {
+  "file": "numancia.svg",
+  "team": "CD Numancia",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/numancia/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Olympiacos": {
+  "file": "olympiacos.svg",
+  "team": "Olympiacos FC",
+  "era": "2003-present",
+  "source_url": "https://football-logos.cc/greece/olympiacos/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Orlando City": {
+  "file": "orlando-city.svg",
+  "team": "Orlando City SC",
+  "era": "2014-present",
+  "source_url": "https://football-logos.cc/usa/orlando-city/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Osasuna": {
+  "file": "osasuna.svg",
+  "team": "CA Osasuna",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/osasuna/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "PSV Eindhoven": {
+  "file": "psv-eindhoven.png",
+  "team": "PSV Eindhoven",
+  "era": "2014-2020",
+  "source_url": "https://logos.fandom.com/wiki/File:PSV_2014-2020.png",
+  "dark": false,
+  "quality": "good",
+  "note": "Period crest without stars (2018 matches)"
+ },
+ "Palmeiras": {
+  "file": "palmeiras.svg",
+  "team": "SE Palmeiras",
+  "era": "Since 1983",
+  "source_url": "https://football-logos.cc/brazil/palmeiras/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Panathinaikos": {
+  "file": "panathinaikos.svg",
+  "team": "Panathinaikos FC",
+  "era": "1995-present",
+  "source_url": "https://football-logos.cc/greece/panathinaikos/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Paris Saint-Germain": {
+  "file": "paris-saint-germain.svg",
+  "team": "Paris Saint-Germain FC",
+  "era": "2013-2024",
+  "source_url": "https://football-logos.cc/france/paris-saint-germain/",
+  "dark": false,
+  "quality": "good",
+  "note": "2013 crest; 8 of 11 matches in 2013-2024"
+ },
+ "Philadelphia Union": {
+  "file": "philadelphia-union.svg",
+  "team": "Philadelphia Union",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/philadelphia-union/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Portland Timbers": {
+  "file": "portland-timbers.svg",
+  "team": "Portland Timbers",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/portland-timbers/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "RB Leipzig": {
+  "file": "rb-leipzig.svg",
+  "team": "RB Leipzig",
+  "era": "2020-present",
+  "source_url": "https://football-logos.cc/germany/rb-leipzig/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Racing Santander": {
+  "file": "racing-santander.svg",
+  "team": "Real Racing Club de Santander",
+  "era": "2003-present",
+  "source_url": "https://football-logos.cc/spain/racing/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Rayo Vallecano": {
+  "file": "rayo-vallecano.svg",
+  "team": "Rayo Vallecano",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/rayo-vallecano/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Real Betis": {
+  "file": "real-betis.svg",
+  "team": "Real Betis Balompié",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/real-betis/",
+  "dark": false,
+  "quality": "good",
+  "note": "Crest nearly identical across 2002-2022 variants"
+ },
+ "Real Madrid": {
+  "file": "real-madrid.svg",
+  "team": "Real Madrid CF",
+  "era": "Since 1997",
+  "source_url": "https://football-logos.cc/spain/real-madrid/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Real Murcia": {
+  "file": "real-murcia.svg",
+  "team": "Real Murcia CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/murcia/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Real Salt Lake": {
+  "file": "real-salt-lake.svg",
+  "team": "Real Salt Lake",
+  "era": "Alternate logo, used as main variant since 2009",
+  "source_url": "https://football-logos.cc/usa/real-salt-lake/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Real Sociedad": {
+  "file": "real-sociedad.svg",
+  "team": "Real Sociedad de Fútbol",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/real-sociedad/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Real Valladolid": {
+  "file": "real-valladolid.svg",
+  "team": "Real Valladolid CF",
+  "era": "1998-2022",
+  "source_url": "https://football-logos.cc/spain/valladolid/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Real Zaragoza": {
+  "file": "real-zaragoza.png",
+  "team": "Real Zaragoza",
+  "era": "2007-2012",
+  "source_url": "https://logos.fandom.com/wiki/File:Real_Zaragoza_(2007-2012).png",
+  "dark": false,
+  "quality": "ok",
+  "note": "8 of 16 matches in 2007-2012 (red-background redraw); other 7 used the classic version; source only 383px, upscaled to 512px"
+ },
+ "Reims": {
+  "file": "reims.svg",
+  "team": "Stade de Reims",
+  "era": "2020-present",
+  "source_url": "https://football-logos.cc/france/stade-de-reims/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Rennes": {
+  "file": "rennes.svg",
+  "team": "Stade Rennais FC",
+  "era": "2003-present",
+  "source_url": "https://football-logos.cc/france/rennes/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "River Plate": {
+  "file": "river-plate.svg",
+  "team": "Club Atlético River Plate",
+  "era": "current",
+  "source_url": "https://football-logos.cc/argentina/river-plate/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Roma": {
+  "file": "roma.svg",
+  "team": "AS Roma",
+  "era": "2016-2025",
+  "source_url": "https://football-logos.cc/italy/roma/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 2/2 between 2013-2016 and 2016- versions (minor differences)"
+ },
+ "Rubin Kazan": {
+  "file": "rubin-kazan.png",
+  "team": "FC Rubin Kazan",
+  "era": "1996-2016",
+  "source_url": "https://logos.fandom.com/wiki/File:FC-Rubin-Kazan-Logo.gif",
+  "dark": false,
+  "quality": "ok",
+  "note": "Period crest (2009-10 matches); source GIF had white background, removed by border flood-fill"
+ },
+ "San Diego": {
+  "file": "san-diego-fc.svg",
+  "team": "San Diego FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/san-diego-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "San Jose": {
+  "file": "san-jose-earthquakes.svg",
+  "team": "San Jose Earthquakes",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/san-jose-earthquakes/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "San Luis": {
+  "file": "atletico-san-luis.svg",
+  "team": "Atlético de San Luis",
+  "era": "7th anniversary logo (2024) (Institution)",
+  "source_url": "https://football-logos.cc/mexico/atletico-de-san-luis/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Santos": {
+  "file": "santos.png",
+  "team": "Santos FC",
+  "era": "2007-2012",
+  "source_url": "https://logos.fandom.com/wiki/File:Santos-2010.png",
+  "dark": false,
+  "quality": "good",
+  "note": "Period crest with two stars (2011 Club World Cup final)"
+ },
+ "Seattle Sounders": {
+  "file": "seattle-sounders.svg",
+  "team": "Seattle Sounders FC",
+  "era": "The Sounders won their second MLS Cup in 2019. This color-keyed logo is used on the 2021 road uniform.",
+  "source_url": "https://football-logos.cc/usa/seattle-sounders-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Sevilla": {
+  "file": "sevilla.png",
+  "team": "Sevilla FC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/sevilla/",
+  "dark": false,
+  "quality": "good",
+  "note": "SVG >300KB, rasterized to PNG"
+ },
+ "Shakhtar Donetsk": {
+  "file": "shakhtar-donetsk.svg",
+  "team": "FC Shakhtar Donetsk",
+  "era": "2007-present",
+  "source_url": "https://football-logos.cc/ukraine/shakhtar/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Slavia Prague": {
+  "file": "slavia-prague.svg",
+  "team": "SK Slavia Praha",
+  "era": "1996-2022",
+  "source_url": "https://logos.fandom.com/wiki/File:SK_Slavia_Praha_logo_(1996%E2%80%932022).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "Round crest used until 2022 (2019 matches); current red-star crest is newer"
+ },
+ "Spartak Moscow": {
+  "file": "spartak-moscow.png",
+  "team": "FC Spartak Moscow",
+  "era": "2003-2013",
+  "source_url": "https://logos.fandom.com/wiki/File:Spartak_Moskva_2002.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Period crest (one star) for the 2012 matches; source only 300px, upscaled to 512px"
+ },
+ "Sporting CP": {
+  "file": "sporting-cp.png",
+  "team": "Sporting Clube de Portugal",
+  "era": "2001-2026",
+  "source_url": "https://football-logos.cc/portugal/sporting-cp/",
+  "dark": false,
+  "quality": "good",
+  "note": "2001-2026 crest (current 2026 crest is newer)"
+ },
+ "Sporting Gijon": {
+  "file": "sporting-gijon.svg",
+  "team": "Real Sporting de Gijón",
+  "era": "1997-present",
+  "source_url": "https://football-logos.cc/spain/sporting-gijon/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Sporting Kansas City": {
+  "file": "sporting-kansas-city.svg",
+  "team": "Sporting Kansas City",
+  "era": "2010-present",
+  "source_url": "https://football-logos.cc/usa/sporting-kansas-city/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "St Etienne": {
+  "file": "saint-etienne.png",
+  "team": "AS Saint-Étienne",
+  "era": "2000-2022",
+  "source_url": "https://logos.fandom.com/wiki/File:(FRA)_AS_Saint-Etienne_(2000-2022).png",
+  "dark": false,
+  "quality": "good",
+  "note": "Round crest used until 2022 (2021-22 matches)"
+ },
+ "St. Louis": {
+  "file": "st-louis-city.svg",
+  "team": "St. Louis City SC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/usa/st-louis-city-sc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Strasbourg": {
+  "file": "strasbourg.svg",
+  "team": "RC Strasbourg Alsace",
+  "era": "current",
+  "source_url": "https://football-logos.cc/france/rc-strasbourg-alsace/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Tenerife": {
+  "file": "tenerife.svg",
+  "team": "CD Tenerife",
+  "era": "1992-present",
+  "source_url": "https://football-logos.cc/spain/tenerife/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Toronto": {
+  "file": "toronto-fc.svg",
+  "team": "Toronto FC",
+  "era": "Alternate logo, main variant since 2010",
+  "source_url": "https://football-logos.cc/usa/toronto-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Tottenham Hotspur": {
+  "file": "tottenham-hotspur.svg",
+  "team": "Tottenham Hotspur FC",
+  "era": "2013-2024",
+  "source_url": "https://football-logos.cc/england/tottenham/",
+  "dark": false,
+  "quality": "good",
+  "note": "2013-2024 cockerel crest；2026-12-06 用户：不垫浅色圆底，改为白色外轮廓（outline=true，页面用 CSS 描边，文件未改）",
+  "outline": true
+ },
+ "Toulouse": {
+  "file": "toulouse.svg",
+  "team": "Toulouse FC",
+  "era": "2018-present",
+  "source_url": "https://football-logos.cc/france/toulouse/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Troyes": {
+  "file": "troyes.png",
+  "team": "ES Troyes AC",
+  "era": "current",
+  "source_url": "https://football-logos.cc/france/troyes/",
+  "dark": false,
+  "quality": "good",
+  "note": "SVG >300KB, rasterized to PNG"
+ },
+ "UDA Gramenet": {
+  "file": "uda-gramenet.png",
+  "team": "UDA Gramenet",
+  "era": "current",
+  "source_url": "https://en.wikipedia.org/wiki/File:Gramenet_UEA_escudo.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Only source found is a small PNG from Wikipedia; source only 316px, upscaled to 512px"
+ },
+ "Udinese": {
+  "file": "udinese.svg",
+  "team": "Udinese Calcio",
+  "era": "1995-2010",
+  "source_url": "https://football-logos.cc/italy/udinese/",
+  "dark": false,
+  "quality": "good",
+  "note": "1995-2010 crest for the 2005 match"
+ },
+ "Valencia": {
+  "file": "valencia.svg",
+  "team": "Valencia CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/valencia/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Vancouver": {
+  "file": "vancouver-whitecaps.svg",
+  "team": "Vancouver Whitecaps FC",
+  "era": "The \"Unity\" away kit, worn during the 2018 season, features a colour-keyed badge; the colour being that which ordinarily edges the logo.https://www.whitecapsfc.com/unity",
+  "source_url": "https://football-logos.cc/usa/vancouver-whitecaps-fc/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "VfB Stuttgart": {
+  "file": "vfb-stuttgart.svg",
+  "team": "VfB Stuttgart",
+  "era": "1998-2014",
+  "source_url": "https://logos.fandom.com/wiki/File:VfB_Stuttgart_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "Period crest for 2007-2010 matches (current crest is the restored 1949-1994 design)"
+ },
+ "Viktoria Plzen": {
+  "file": "viktoria-plzen.svg",
+  "team": "FC Viktoria Plzeň",
+  "era": "1993-present",
+  "source_url": "https://football-logos.cc/czech-republic/viktoria-plzen/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Villarreal": {
+  "file": "villarreal.svg",
+  "team": "Villarreal CF",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/villarreal/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Werder Bremen": {
+  "file": "werder-bremen.svg",
+  "team": "SV Werder Bremen",
+  "era": "Since 1994",
+  "source_url": "https://football-logos.cc/germany/werder-bremen/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Xerez": {
+  "file": "xerez.svg",
+  "team": "Xerez CD",
+  "era": "current",
+  "source_url": "https://football-logos.cc/spain/xerez-cd/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Albania": {
+  "file": "albania.svg",
+  "team": "Albania national team",
+  "era": "1989-2014 (shirt)",
+  "source_url": "https://logos.fandom.com/wiki/File:Federata_Shqiptare_e_Futbollit_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FSHF shirt crest in use at the 2011 friendly"
+ },
+ "Algeria": {
+  "file": "algeria.svg",
+  "team": "Algeria national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/algeria/algeria-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Angola": {
+  "file": "angola.png",
+  "team": "Angola national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/angola/angola-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Australia": {
+  "file": "australia.svg",
+  "team": "Australia national team",
+  "era": "2018-present",
+  "source_url": "https://football-logos.cc/australia/australia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Austria": {
+  "file": "austria.svg",
+  "team": "Austria national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/austria/austria-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Belgium": {
+  "file": "belgium.svg",
+  "team": "Belgium national team",
+  "era": "1994-2019",
+  "source_url": "https://logos.fandom.com/wiki/File:RoyalBelgianFootballAssociation_1994.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "URBSFA/KBVB crest in use at the 2014 World Cup"
+ },
+ "Benin": {
+  "file": "benin.svg",
+  "team": "Benin national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/benin/benin-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Bolivia": {
+  "file": "bolivia.png",
+  "team": "Bolivia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/bolivia/bolivia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Bosnia and Herzegovina": {
+  "file": "bosnia-and-herzegovina.svg",
+  "team": "Bosnia and Herzegovina national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/bosnia-and-herzegovina/bosnia-and-herzegovina-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Brazil": {
+  "file": "brazil.svg",
+  "team": "Brazil national team",
+  "era": "2002-2010 (five stars)",
+  "source_url": "https://logos.fandom.com/wiki/File:Confedera%C3%A7%C3%A3o_Brasileira_de_Futebol_logo_(2002%E2%80%932006)_(vector).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "7 of 17 matches 2005-2009 (largest single period); 2019+ crest used in 5 matches"
+ },
+ "Canada": {
+  "file": "canada.svg",
+  "team": "Canada national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/canada/canada-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Cape Verde": {
+  "file": "cape-verde.svg",
+  "team": "Cape Verde national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/cabo-verde/cabo-verde-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Chile": {
+  "file": "chile.svg",
+  "team": "Chile national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/chile/chile-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Colombia": {
+  "file": "colombia.svg",
+  "team": "Colombia national team",
+  "era": "1975-2023",
+  "source_url": "https://logos.fandom.com/wiki/File:Federaci%C3%B3n_Colombiana_de_F%C3%BAtbol_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FCF crest with gold ring; 14 of 16 matches before 2023 change"
+ },
+ "Costa Rica": {
+  "file": "costa-rica.png",
+  "team": "Costa Rica national team",
+  "era": "2014-2021",
+  "source_url": "https://logos.fandom.com/wiki/File:Costa_Rica_football_association.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Closest transparent period crest; the 2001-2014 version (2011 match) exists only as JPG with background; source only 284px, upscaled to 512px"
+ },
+ "Croatia": {
+  "file": "croatia.svg",
+  "team": "Croatia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/croatia/croatia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Curacao": {
+  "file": "curacao.svg",
+  "team": "Curaçao national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/curacao/curacao-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Ecuador": {
+  "file": "ecuador.svg",
+  "team": "Ecuador national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/ecuador/ecuador-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "6 of 11 matches after the 2020 FEF rebrand"
+ },
+ "Egypt": {
+  "file": "egypt.svg",
+  "team": "Egypt national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/egypt/egypt-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 1/1 (2005 U20 vs 2026)"
+ },
+ "England": {
+  "file": "england.svg",
+  "team": "England national team",
+  "era": "Since 2016",
+  "source_url": "https://football-logos.cc/england/england-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "Current crest (2026 World Cup)"
+ },
+ "Estonia": {
+  "file": "estonia.png",
+  "team": "Estonia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/estonia/estonia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "France": {
+  "file": "france.svg",
+  "team": "France national team",
+  "era": "2018-2026",
+  "source_url": "https://football-logos.cc/france/france-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 1/1/1 (2009, 2018 WC, 2022 WC final); chose the post-2018 two-star crest (2022 final)；2026-12-06 用户：不处理——不垫底、不描边，原件直接显示"
+ },
+ "Germany": {
+  "file": "germany.svg",
+  "team": "Germany national team",
+  "era": "2008-2014",
+  "source_url": "https://football-logos.cc/germany/germany-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "3-star DFB crest; all senior matches up to the 2014 World Cup final"
+ },
+ "Greece": {
+  "file": "greece.svg",
+  "team": "Greece national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/greece/greece-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Guatemala": {
+  "file": "guatemala.svg",
+  "team": "Guatemala national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/guatemala/guatemala-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Haiti": {
+  "file": "haiti.svg",
+  "team": "Haiti national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/haiti/haiti-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Honduras": {
+  "file": "honduras.svg",
+  "team": "Honduras national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/honduras/honduras-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Hong Kong": {
+  "file": "hong-kong.svg",
+  "team": "Hong Kong national team",
+  "era": "until 2023",
+  "source_url": "https://en.wikipedia.org/wiki/File:HKFA_logo_2.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "HKFA crest in use at the 2014 friendly"
+ },
+ "Hungary": {
+  "file": "hungary.png",
+  "team": "Hungary national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/hungary/hungary-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "SVG >300KB, rasterized to PNG"
+ },
+ "Iceland": {
+  "file": "iceland.svg",
+  "team": "Iceland national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/iceland/iceland-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 1/1 (2018 vs 2026); current KSI crest"
+ },
+ "Iran": {
+  "file": "iran.svg",
+  "team": "Iran national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/iran/iran-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Italy": {
+  "file": "italy.svg",
+  "team": "Italy national team",
+  "era": "2017-2023",
+  "source_url": "https://logos.fandom.com/wiki/File:FIGC_2017.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FIGC shield in use at the 2022 Finalissima"
+ },
+ "Ivory Coast": {
+  "file": "ivory-coast.svg",
+  "team": "Ivory Coast national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/cote-d-ivoire/cote-d-ivoire-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Jamaica": {
+  "file": "jamaica.svg",
+  "team": "Jamaica national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/jamaica/jamaica-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Japan": {
+  "file": "japan.svg",
+  "team": "Japan national team",
+  "era": "1931-2016 (JFA emblem)",
+  "source_url": "https://logos.fandom.com/wiki/File:Japan_Football_Association_Logo.svg",
+  "dark": false,
+  "quality": "ok",
+  "note": "JFA emblem in use at the 2010 friendly; the national-team shield crest (2017-) is newer"
+ },
+ "Jordan": {
+  "file": "jordan.png",
+  "team": "Jordan national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/jordan/jordan-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Mauritania": {
+  "file": "mauritania.svg",
+  "team": "Mauritania national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/mauritania/mauritania-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Mexico": {
+  "file": "mexico.png",
+  "team": "Mexico national team",
+  "era": "2006-2008 (kit badge)",
+  "source_url": "https://logos.fandom.com/wiki/File:33._Mundial_2006_-_Copa_America_2007_(2006_-_2007).png",
+  "dark": false,
+  "quality": "good",
+  "note": "3 of 6 matches 2006-2008; FMF eagle-and-ball badge (2008-2016 variant near-identical)"
+ },
+ "Netherlands": {
+  "file": "netherlands.png",
+  "team": "Netherlands national team",
+  "era": "Commemorative logo for the 125 years in 2014",
+  "source_url": "https://football-logos.cc/netherlands/dutch-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Nicaragua": {
+  "file": "nicaragua.svg",
+  "team": "Nicaragua national team",
+  "era": "1931-2022",
+  "source_url": "https://logos.fandom.com/wiki/File:Fenifut_1931-2022.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FENIFUT crest in use at the 2019 friendly"
+ },
+ "Nigeria": {
+  "file": "nigeria.svg",
+  "team": "Nigeria national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/nigeria/nigeria-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Norway": {
+  "file": "norway.png",
+  "team": "Norway national team",
+  "era": "1998-2009",
+  "source_url": "https://logos.fandom.com/wiki/File:Norway_1938_football_logo.png",
+  "dark": false,
+  "quality": "good",
+  "note": "Period badge for the 2007 friendly"
+ },
+ "Panama": {
+  "file": "panama.svg",
+  "team": "Panama national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/panama/panama-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Paraguay": {
+  "file": "paraguay.svg",
+  "team": "Paraguay national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/paraguay/paraguay-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Peru": {
+  "file": "peru.svg",
+  "team": "Peru national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/peru/peru-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Poland": {
+  "file": "poland.svg",
+  "team": "Poland national team",
+  "era": "Secondary logo (2006-2008)",
+  "source_url": "https://football-logos.cc/poland/poland-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Portugal": {
+  "file": "portugal.png",
+  "team": "Portugal national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/portugal/portuguese-football-federation/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Puerto Rico": {
+  "file": "puerto-rico.png",
+  "team": "Puerto Rico national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/puerto-rico/puerto-rico-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Qatar": {
+  "file": "qatar.png",
+  "team": "Qatar national team",
+  "era": "2010-2020",
+  "source_url": "https://logos.fandom.com/wiki/File:Qatar_Football_Association.png",
+  "dark": false,
+  "quality": "ok",
+  "note": "Tie (2005 / 2019); used the 2019 Copa América crest; source only 315px, upscaled to 512px"
+ },
+ "Republic of Ireland": {
+  "file": "republic-of-ireland.svg",
+  "team": "Republic of Ireland national team",
+  "era": "2004-2012",
+  "source_url": "https://logos.fandom.com/wiki/File:Football_Association_of_Ireland.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FAI crest in use at the 2010 friendly"
+ },
+ "Romania": {
+  "file": "romania.svg",
+  "team": "Romania national team",
+  "era": "1993-2019",
+  "source_url": "https://logos.fandom.com/wiki/File:Federatia_Romana_de_Fotbal_logo.svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FRF crest in use at the 2014 friendly"
+ },
+ "Russia": {
+  "file": "russia.png",
+  "team": "Russia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/russia/russia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Saudi Arabia": {
+  "file": "saudi-arabia.png",
+  "team": "Saudi Arabia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/saudi-arabia/saudi-arabia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": "Tie 1/1 (2012 vs 2022); current SAFF crest (2022 World Cup)"
+ },
+ "Serbia": {
+  "file": "serbia.svg",
+  "team": "Serbia national team",
+  "era": "2003-2006",
+  "source_url": "https://logos.fandom.com/wiki/File:Football_Association_of_Serbia_and_Montenegro_logo_(2003-2006).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "2006 World Cup opponent was Serbia and Montenegro: FSSCG crest used"
+ },
+ "Slovenia": {
+  "file": "slovenia.png",
+  "team": "Slovenia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/slovenia/slovenia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "South Korea": {
+  "file": "south-korea.svg",
+  "team": "South Korea national team",
+  "era": "2002-2020",
+  "source_url": "https://logos.fandom.com/wiki/File:Emblem_of_Korea_Football_Association_(2002).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "KFA tiger emblem in use at the 2010 World Cup"
+ },
+ "Spain": {
+  "file": "spain.svg",
+  "team": "Spain national team",
+  "era": "2008-2010 (no star)",
+  "source_url": "https://logos.fandom.com/wiki/File:Spain_national_football_team_(2008).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "3 of 5 matches before the 2010 World Cup star (2005, 2006, 2009); 2010 & 2026 matches had one star"
+ },
+ "Sweden": {
+  "file": "sweden.png",
+  "team": "Sweden national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/sweden/sweden-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Switzerland": {
+  "file": "switzerland.svg",
+  "team": "Switzerland national team",
+  "era": "2014 (SFV/ASF association logo)",
+  "source_url": "https://en.wikipedia.org/wiki/File:Swiss_Football_Association_logo.svg",
+  "dark": false,
+  "quality": "ok",
+  "note": "Swiss kit badge is the plain white cross on red (flag-like); used the SFV/ASF association logo instead"
+ },
+ "Trinidad and Tobago": {
+  "file": "trinidad-and-tobago.png",
+  "team": "Trinidad and Tobago national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/trinidad-and-tobago/trinidad-and-tobago-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "USA": {
+  "file": "usa.svg",
+  "team": "United States national team",
+  "era": "2006-2016",
+  "source_url": "https://logos.fandom.com/wiki/File:US_Soccer_logo_(introduced_2006).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "3 of 4 matches (2007, 2008, 2011) before the 2016 crest; 2016 Copa América used the new crest"
+ },
+ "United Arab Emirates": {
+  "file": "united-arab-emirates.png",
+  "team": "United Arab Emirates national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/uae/uae-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "United States": {
+  "file": "united-states.svg",
+  "team": "United States national team (U20)",
+  "era": "2001-2006",
+  "source_url": "https://logos.fandom.com/wiki/File:United_States_Soccer_Federation_logo_(2001-2006).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "2005 U20 World Youth Championship; separate from USA because the USSF crest changed in 2006"
+ },
+ "Uruguay": {
+  "file": "uruguay.png",
+  "team": "Uruguay national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/uruguay/uruguay-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ },
+ "Venezuela": {
+  "file": "venezuela.svg",
+  "team": "Venezuela national team",
+  "era": "2010-2023",
+  "source_url": "https://logos.fandom.com/wiki/File:FVF_(2010).svg",
+  "dark": false,
+  "quality": "good",
+  "note": "FVF crest; 9 of 15 matches in 2010-2023"
+ },
+ "Zambia": {
+  "file": "zambia.png",
+  "team": "Zambia national team",
+  "era": "current",
+  "source_url": "https://football-logos.cc/zambia/zambia-national-team/",
+  "dark": false,
+  "quality": "good",
+  "note": ""
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "_about": "每一场踢了加时或点球大战的比赛（用户 2026-12-06：加时、点球的显示要统一）。aet = 是否踢了加时；ft = 90 分钟结束时的比分（梅西所在队在前，只在 aet 为真时有意义）；点球比分在 matches.json 的 pen_score。原数据的 ft_score 不能直接当「踢过加时」用：凡有点球大战的比赛都带 ft_score，其中 7 场是 90 分钟后直接点球（aet=false），5 场是加时没进球再点球（ft 与终场比分相同，以前页面因此漏显示「加时」）；另有 2 场踢了加时但原数据没有 ft_score（note 写明来源）。新比赛有加时/点球时在这里补一条；没登记的比赛，app.py 按「ft_score 存在且与终场比分不同 = 加时」推断。",
+ "matches": {
+  "2008-08-16-netherlands-u23": {
+   "aet": true,
+   "ft": "1-1",
+   "note": "原数据没有 90 分钟比分：1-1 进入加时，迪马利亚 105 分钟制胜（olympics2008.json 记 2-1 aet）"
+  },
+  "2009-08-28-shakhtar-donetsk": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2009-12-19-estudiantes": {
+   "aet": true,
+   "ft": "1-1"
+  },
+  "2011-04-20-real-madrid": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2011-07-16-uruguay": {
+   "aet": true,
+   "ft": "1-1"
+  },
+  "2014-07-01-switzerland": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2014-07-09-netherlands": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2014-07-13-germany": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2015-06-27-colombia": {
+   "aet": false,
+   "note": "美洲杯 2015：淘汰赛除决赛外不踢加时"
+  },
+  "2015-07-04-chile": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2015-08-11-sevilla": {
+   "aet": true,
+   "ft": "4-4"
+  },
+  "2016-05-22-sevilla": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2016-06-26-chile": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2021-01-17-athletic-bilbao": {
+   "aet": true,
+   "ft": "2-2"
+  },
+  "2021-02-03-granada": {
+   "aet": true,
+   "ft": "2-2"
+  },
+  "2021-03-03-sevilla": {
+   "aet": true,
+   "ft": "2-0"
+  },
+  "2021-07-07-colombia": {
+   "aet": false,
+   "note": "美洲杯 2021：淘汰赛除决赛外不踢加时"
+  },
+  "2022-01-31-nice": {
+   "aet": false,
+   "note": "法国杯：90 分钟打平直接点球"
+  },
+  "2022-12-09-netherlands": {
+   "aet": true,
+   "ft": "2-2"
+  },
+  "2022-12-18-france": {
+   "aet": true,
+   "ft": "2-2"
+  },
+  "2023-08-06-fc-dallas": {
+   "aet": false,
+   "note": "联赛杯：90 分钟打平直接点球"
+  },
+  "2023-08-19-nashville-sc": {
+   "aet": false,
+   "note": "联赛杯：90 分钟打平直接点球"
+  },
+  "2023-08-23-fc-cincinnati": {
+   "aet": true,
+   "ft": "2-2"
+  },
+  "2024-07-04-ecuador": {
+   "aet": false,
+   "note": "美洲杯 2024：淘汰赛除决赛外不踢加时"
+  },
+  "2024-07-15-colombia": {
+   "aet": true,
+   "ft": "0-0"
+  },
+  "2025-08-02-necaxa": {
+   "aet": false,
+   "note": "联赛杯小组赛：90 分钟打平直接点球（决出附加分）"
+  },
+  "2026-07-03-cape-verde": {
+   "aet": true,
+   "ft": "1-1"
+  },
+  "2026-07-11-switzerland": {
+   "aet": true,
+   "ft": "1-1"
+  },
+  "2026-07-19-spain": {
+   "aet": true,
+   "ft": "0-0",
+   "note": "原数据没有 90 分钟比分：0-0 进入加时，西班牙 106 分钟进球（2026-12-06 联网核实：FIFA / ESPN / CBS 报道）"
+  }
+ }
+}

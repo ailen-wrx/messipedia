@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>球衣审阅</title>
+<style>
+  :root { --bg: #0f1522; --panel: #182133; --line: #2a3650; --fg: #eef3fa; --mut: #8ea3bd; --acc: #75aadb; --ok: #4cc38a; --sel: #ffcc00; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--fg); font: 14px/1.5 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: grid; grid-template-columns: 230px 1fr; }
+  aside { border-right: 1px solid var(--line); overflow-y: auto; height: 100vh; position: sticky; top: 0; background: #0c111c; }
+  aside .head { padding: 10px; position: sticky; top: 0; background: #0c111c; border-bottom: 1px solid var(--line); }
+  aside input { width: 100%; padding: 7px 9px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }
+  aside h3 { margin: 12px 12px 4px; font-size: 12px; color: var(--mut); letter-spacing: .06em; }
+  aside a { display: flex; justify-content: space-between; gap: 6px; padding: 4px 12px; color: var(--fg); text-decoration: none; }
+  aside a:hover { background: var(--panel); }
+  aside a.on { background: #23314d; }
+  aside a .fb { color: var(--ok); font-size: 12px; }
+  main { padding: 0 16px 60px; min-width: 0; }
+  .bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; position: sticky; top: 0; background: var(--bg); padding: 10px 0; z-index: 5; border-bottom: 1px solid var(--line); }
+  .bar h1 { font-size: 19px; margin: 0 6px 0 0; }
+  button, select { background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
+  button.on { background: var(--acc); color: #0b1220; border-color: var(--acc); font-weight: 600; }
+  button:disabled { opacity: .45; cursor: default; }
+  .tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+  .hint { color: var(--mut); font-size: 12px; }
+  .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; align-items: start; }
+  .pane { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px; min-width: 0; }
+  .pane h2 { font-size: 13px; margin: 0 0 6px; color: var(--acc); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pane h2 .sp { flex: 1; }
+  .photo img { display: block; width: 100%; height: auto; background: #fff; border-radius: 4px; cursor: zoom-in; }
+  .thumbs { display: flex; gap: 6px; overflow-x: auto; margin-top: 6px; }
+  .photo .thumbs img { width: auto; height: 64px; flex: none; object-fit: contain; border-radius: 3px; border: 2px solid transparent; cursor: pointer; background: #fff; }
+  .photo .thumbs img.on { border-color: var(--sel); }
+  #stage { background: #c9ced6; border-radius: 4px; touch-action: none; user-select: none; }
+  #stage svg { display: block; width: 100%; height: auto; }
+  #stage.mode-move .ed-el { cursor: move; }
+  #stage.mode-point [data-guide-hit] { cursor: crosshair; }
+  .tools { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 6px; }
+  .side { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  .box { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; min-width: 0; }
+  .box h3 { margin: 0 0 6px; font-size: 13px; color: var(--acc); }
+  .els button { margin: 0 4px 4px 0; font-size: 12px; padding: 3px 8px; }
+  .els button.mod { border-color: var(--sel); }
+  .num { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; align-items: center; }
+  .num label { font-size: 12px; color: var(--mut); }
+  .num input { width: 70px; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; padding: 3px 5px; }
+  .pts div { display: flex; gap: 6px; align-items: center; margin-top: 4px; font-size: 12px; }
+  .pts input { flex: 1; min-width: 0; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; }
+  .pts b { color: var(--sel); }
+  textarea { width: 100%; min-height: 90px; padding: 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); font: inherit; resize: vertical; }
+  .save { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+  .save button { background: var(--acc); color: #0b1220; border: 0; padding: 8px 18px; font-weight: 600; }
+  .hist div { border-left: 3px solid var(--ok); background: var(--bg); padding: 6px 8px; margin-top: 6px; border-radius: 4px; font-size: 12px; white-space: pre-wrap; }
+  .hist time { color: var(--mut); }
+  .note { color: #f0b44c; font-size: 12px; }
+  .badge { display: inline-block; border-radius: 10px; padding: 0 8px; font-size: 12px; font-weight: 600; margin-left: 6px; }
+  .badge.fixing { background: #f0b44c; color: #1a1300; } .badge.fixed { background: #9b7bea; color: #fff; }
+  .frozen { background: #f0b44c22; border: 1px solid #f0b44c; color: #f0d29c; border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
+  .freeze #stage { pointer-events: none; }
+  .fixnote { color: #c9b6ff; }
+  @media (max-width: 900px) {
+    body { grid-template-columns: 1fr; } aside { height: auto; max-height: 35vh; position: static; }
+    .cmp, .side { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div class="head"><input id="q" placeholder="搜索：barcelona 2009 / argentina away" autocomplete="off"></div>
+  <nav id="list"></nav>
+</aside>
+<main id="main"><p class="hint" style="padding:16px 0">加载中…</p></main>
+<script>
+const TEAM = { argentina: "阿根廷", "argentina-olympics": "阿根廷国奥", barcelona: "巴塞罗那", "inter-miami": "国际迈阿密", psg: "巴黎圣日耳曼" };
+const KIND = { home: "主场", away: "客场", third: "第三", farewell: "告别款" };
+const NS = "http://www.w3.org/2000/svg";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const title = k => `${TEAM[k.team] || k.team} ${k.season} ${KIND[k.kind] || k.kind}`;
+let kits = [], cur = null, view = null, photo = null, showGuides = true, mode = "move";
+let svg = null, els = [], sel = null, points = [], lines = [], drawing = null, pen = null, drag = null;
+/* undo / redo: snapshots of the editable state (element offsets/scales + points incl. notes) */
+let undoStack = [], redoStack = [];
+const snap = () => JSON.stringify({ e: els.map(e => [e.dx, e.dy, e.s]), p: points, l: lines });
+function record(pre) {            // call BEFORE a change (or pass the snapshot taken before it)
+  const s0 = pre || snap();
+  if (undoStack.length && undoStack[undoStack.length - 1] === s0) return;
+  undoStack.push(s0); if (undoStack.length > 300) undoStack.shift(); redoStack = []; updUndo();
+}
+function applySnap(str) {
+  const st = JSON.parse(str);
+  els.forEach((e, i) => { [e.dx, e.dy, e.s] = st.e[i] || [0, 0, 1]; applyEl(e); });
+  points = st.p; lines = st.l || []; drawing = null; renderEls(); renderPts(); drawSel();
+}
+function undo() { if (!undoStack.length || isFrozen()) return; redoStack.push(snap()); applySnap(undoStack.pop()); updUndo(); }
+function redo() { if (!redoStack.length || isFrozen()) return; undoStack.push(snap()); applySnap(redoStack.pop()); updUndo(); }
+function updUndo() {
+  const u = document.getElementById("b-undo"), r = document.getElementById("b-redo");
+  if (u) u.disabled = !undoStack.length; if (r) r.disabled = !redoStack.length;
+}
+
+/* ---------- list ---------- */
+function renderList() {
+  const q = document.getElementById("q").value.trim().toLowerCase(), groups = new Map();
+  for (const k of kits) {
+    const hay = `${k.id} ${title(k)}`.toLowerCase();
+    if (q && !q.split(/\s+/).every(w => hay.includes(w))) continue;
+    if (!groups.has(k.team)) groups.set(k.team, []);
+    groups.get(k.team).push(k);
+  }
+  let h = "";
+  for (const [team, ks] of groups) {
+    h += `<h3>${esc(TEAM[team] || team)}</h3>`;
+    for (const k of ks) h += `<a href="#${k.id}" class="${cur && cur.id === k.id ? "on" : ""}"><span>${esc(k.season)} ${esc(KIND[k.kind] || k.kind)}</span>${k.reviews.some(r => r.status === "fixing") ? `<span class="fb" style="color:#f0b44c">修改中</span>` : k.reviews.length ? `<span class="fb">●${k.reviews.length}</span>` : ""}</a>`;
+  }
+  document.getElementById("list").innerHTML = h || `<p class="hint" style="padding:12px">没有匹配</p>`;
+}
+
+/* ---------- views ---------- */
+const viewOf = r => r.name.replace(/\.svg$/, "").replace(`${cur.season}_${cur.kind}_`, "");   // front / back / back_messi[_x]
+const guideView = v => v.startsWith("front") ? "front" : "back";
+const VLABEL = v => ({ front: "正面", back: "背面" }[v] || v.replace("back_messi", "背面+印字").replace(/_/g, " "));
+function photosFor(v) {
+  const want = guideView(v), m = cur.refs.filter(r => r.name.includes(`_${want}`));
+  return m.length ? m : cur.refs;
+}
+
+function show(id) {
+  cur = kits.find(k => k.id === id) || kits[0];
+  if (!cur) return;
+  document.title = `${title(cur)} · 球衣审阅`;
+  view = viewOf(cur.renders[0]);
+  renderPage(); renderList(); window.scrollTo(0, 0);
+}
+
+function renderPage() {
+  const i = kits.indexOf(cur), r = cur.renders.find(x => viewOf(x) === view);
+  const ph = photosFor(view); photo = ph[0];
+  const gv = guideView(view), hasOv = !!cur.overlays[gv], old = cur.old_guides[gv];
+  const frozen = isFrozen();
+  document.getElementById("main").innerHTML = `
+  <div class="bar"><h1>${esc(title(cur))}</h1>
+    <button onclick="go(-1)">← 上一款</button><button onclick="go(1)">下一款 →</button>
+    <div class="tabs">${cur.renders.map(x => `<button class="${viewOf(x) === view ? "on" : ""}" onclick="setView('${viewOf(x)}')">${esc(VLABEL(viewOf(x)))}</button>`).join("")}</div>
+    <span class="hint">${i + 1}/${kits.length} · ←→ 换款</span></div>
+  ${frozen ? `<div class="frozen">⏳ 这款球衣正在按保存的意见修改中，编辑功能暂时冻结（正面、背面都冻结）。改完后会标为“已修改”，刷新页面即可看到。</div>` : ""}
+  <div class="cmp ${frozen ? "freeze" : ""}">
+    <div class="pane photo"><h2>原图 <span class="hint" id="phname"></span><span class="sp"></span></h2>
+      <a id="phlink" target="_blank" rel="noopener"><img id="phimg" alt=""></a>
+      <div class="thumbs">${cur.refs.map((p, n) => `<img src="${p.url}" data-n="${n}" title="${esc(p.name)}" loading="lazy">`).join("")}</div></div>
+    <div class="pane"><h2>渲染 <span class="hint">${esc(r.name)}</span><span class="sp"></span>
+        <label class="hint"><input type="checkbox" id="gtog" ${showGuides && hasOv ? "checked" : ""} ${hasOv ? "" : "disabled"}> 辅助线</label>
+        ${!hasOv && old ? `<a class="hint" href="${old}" target="_blank">旧辅助线图</a>` : ""}</h2>
+      <div class="tools">
+        <button id="m-move" onclick="setMode('move')">移动/缩放元素</button>
+        <button id="m-point" onclick="setMode('point')" ${hasOv ? "" : "disabled"}>辅助线上打点</button>
+        <button id="m-free" onclick="setMode('free')">自由打点</button>
+        <button id="m-line" onclick="setMode('line')">划线</button>
+        <button onclick="resetAll()">全部还原</button>
+        <button id="b-undo" onclick="undo()" title="撤销 Ctrl/⌘+Z" disabled>↶ 撤销</button>
+        <button id="b-redo" onclick="redo()" title="重做 Ctrl/⌘+Shift+Z / Ctrl+Y" disabled>↷ 重做</button>
+        <span class="hint" id="mhint"></span></div>
+      <div id="stage"></div>
+      ${hasOv ? "" : `<p class="note">这款代码里没有辅助线数据，不能打点${old ? "（旧辅助线图见上方链接，可能和当前渲染不一致）" : ""}。</p>`}</div>
+  </div>
+  <div class="side ${frozen ? "freeze" : ""}">
+    <div class="box"><h3>元素</h3><div class="els" id="els"></div><div class="num" id="num"></div>
+      <h3 style="margin-top:10px">点和线</h3><div class="pts" id="pts"><span class="hint">（无）</span></div></div>
+    <div class="box"><h3>评论</h3><textarea id="cm" placeholder="对这张图的意见（和上面的调整、打点一起保存）"></textarea>
+      <div class="save"><button onclick="save()">保存</button><span class="hint" id="st"></span></div>
+      <h3 style="margin-top:12px">已保存</h3><div class="hist" id="hist"></div></div>
+  </div>`;
+  document.querySelectorAll(".thumbs img").forEach(im => im.onclick = () => setPhoto(cur.refs[+im.dataset.n]));
+  setPhoto(photo);
+  document.getElementById("gtog").onchange = e => { showGuides = e.target.checked; applyGuides(); };
+  loadRender(r);
+  renderHist();
+  if (frozen) document.querySelectorAll(".side button:not(.hist button), .side input, .side textarea, .tools button").forEach(x => x.disabled = true);
+}
+function isFrozen() { return cur.reviews.some(r => r.status === "fixing"); }
+
+function setPhoto(p) {
+  photo = p;
+  document.getElementById("phimg").src = p.url; document.getElementById("phlink").href = p.url;
+  document.getElementById("phname").textContent = p.name;
+  document.querySelectorAll(".thumbs img").forEach(im => im.classList.toggle("on", cur.refs[+im.dataset.n] === p));
+}
+function setView(v) { view = v; renderPage(); }
+
+/* ---------- render + editor ---------- */
+async function loadRender(r) {
+  els = []; sel = null; points = []; lines = []; drawing = null; undoStack = []; redoStack = []; updUndo();
+  const txt = await (await fetch(r.url)).text();
+  const doc = new DOMParser().parseFromString(txt, "image/svg+xml");
+  svg = document.importNode(doc.documentElement, true);
+  svg.removeAttribute("width"); svg.removeAttribute("height");
+  const stage = document.getElementById("stage"); stage.innerHTML = ""; stage.appendChild(svg);
+  const ov = cur.overlays[guideView(view)];
+  if (ov) {
+    const o = new DOMParser().parseFromString(await (await fetch(ov)).text(), "image/svg+xml");
+    const g = document.importNode(o.querySelector("[data-guides]"), true);
+    g.querySelectorAll("path[data-label]").forEach(p => {       // wide invisible twin = easy to hit
+      const h = p.cloneNode(); h.setAttribute("stroke", "transparent"); h.setAttribute("stroke-width", "9");
+      h.setAttribute("data-guide-hit", "1"); h.removeAttribute("opacity"); p.after(h);
+    });
+    svg.appendChild(g);
+  }
+  const ui = document.createElementNS(NS, "g"); ui.id = "ed-ui"; svg.appendChild(ui);
+  ui.style.pointerEvents = "none";                      // markers never steal clicks (double-click needs one target)
+  findElements(); applyGuides(); setMode(mode); renderEls(); renderPts();
+  svg.addEventListener("pointerdown", down); svg.addEventListener("pointermove", move);
+  svg.addEventListener("pointerup", up);
+  svg.addEventListener("dblclick", e => { if (mode === "line" && drawing) { e.preventDefault(); finishLine(); } }); svg.addEventListener("pointercancel", up);
+}
+
+function logoLabel(n) {
+  const b = n.split("/").pop();
+  if (/crest|afa|teams\//.test(n)) return "队徽";
+  if (/nike|adidas|jordan|trefoil|puma|swoosh/.test(n)) return "品牌";
+  return "广告";
+}
+// bounding box of `el` in the coordinate system of `ref`: includes el's own transform, and when el (or a descendant)
+// is clipped to a single rect (placement-adjusted prints: a full copy clipped to the name / number), uses that rect
+function boxIn(el, ref) {
+  const m = ref.getScreenCTM().inverse();
+  const map = (b, node) => {
+    const t = m.multiply(node.getScreenCTM()); let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [x, y] of [[b.x, b.y], [b.x + b.width, b.y], [b.x, b.y + b.height], [b.x + b.width, b.y + b.height]]) {
+      const p = new DOMPoint(x, y).matrixTransform(t); x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y);
+    }
+    return { x: x0, y: y0, width: x1 - x0, height: y1 - y0 };
+  };
+  const cn = el.matches("[clip-path]") ? el : el.querySelector("[clip-path]");
+  if (cn) {
+    const id = (cn.getAttribute("clip-path").match(/#([^)]+)/) || [])[1];
+    const cp = id && svg.querySelector(`clipPath[id="${CSS.escape(id)}"]`);
+    const shapes = cp ? [...cp.children] : [];
+    if (shapes.length === 1 && shapes[0].tagName === "rect") return map(shapes[0].getBBox(), cn);
+  }
+  return map(el.getBBox(), el);
+}
+function wrap(nodes) {
+  const g = document.createElementNS(NS, "g"); g.setAttribute("class", "ed-el");
+  nodes[0].before(g); nodes.forEach(n => g.appendChild(n)); return g;
+}
+function findElements() {
+  svg.querySelectorAll("svg[data-logo]").forEach(n => {
+    const name = n.getAttribute("data-logo");
+    els.push({ key: "logo:" + name, label: `${logoLabel(name)}（${name.split("/").pop()}）`, g: wrap([n]) });
+  });
+  svg.querySelectorAll('[data-print="front-number"]').forEach(n => els.push({ key: "print:front-number", label: "正面号码", g: wrap([n]) }));
+  svg.querySelectorAll('[data-print="1"]').forEach(pr => {
+    // graphic children only; while a level holds a single graphic child, go one level down (some prints are wrapped)
+    const gfx = el => [...el.children].filter(c => typeof c.getBBox === "function" && !["defs", "clipPath", "mask", "title"].includes(c.tagName))
+      .map(c => ({ c, b: boxIn(c, el) })).filter(o => o.b.height > 0);
+    let lvl = pr, kids = gfx(pr);
+    while (kids.length === 1 && gfx(kids[0].c).length > 1 && !kids[0].c.getAttribute("transform")) { lvl = kids[0].c; kids = gfx(lvl); }
+    // cluster the layers by vertical overlap (outline + fill layers of one text overlap) -> name / number
+    kids.sort((a, b) => a.b.y - b.b.y);
+    const cl = [];
+    for (const o of kids) {
+      const last = cl[cl.length - 1];
+      if (last && o.b.y < last.y1 - 1) { last.n.push(o.c); last.y1 = Math.max(last.y1, o.b.y + o.b.height); }
+      else cl.push({ n: [o.c], y1: o.b.y + o.b.height });
+    }
+    // the tallest block is the number, the block right above it the name; anything else is numbered
+    const hs = cl.map(c => c.y1 - Math.min(...c.n.map(n => boxIn(n, lvl).y)));
+    const iNum = hs.indexOf(Math.max(...hs)), names = cl.map((_, i) => `背后印字 ${i + 1}`);
+    if (cl.length) names[iNum] = "背后号码";
+    if (iNum > 0) names[iNum - 1] = "背后名字";
+    cl.forEach((c, i) => els.push({ key: "print:" + i, label: names[i], g: wrap(c.n) }));
+  });
+  for (const e of els) { const b = boxIn(e.g, e.g.parentNode); e.b = b; e.cx = b.x + b.width / 2; e.cy = b.y + b.height / 2; e.dx = 0; e.dy = 0; e.s = 1; }
+}
+function applyEl(e) {
+  e.g.setAttribute("transform", `translate(${e.dx} ${e.dy}) translate(${e.cx} ${e.cy}) scale(${e.s}) translate(${-e.cx} ${-e.cy})`);
+}
+function drawSel() {
+  const ui = svg.querySelector("#ed-ui"); ui.innerHTML = "";
+  const lab = (x, y, t) => `<text x="${x + 4}" y="${y - 4}" font-size="8" font-weight="bold" fill="#ffcc00" stroke="#000" stroke-width="2" paint-order="stroke">${t}</text>`;
+  const pl = pts => pts.map(q => `${q[0]},${q[1]}`).join(" ");
+  for (const [n, l] of lines.entries()) {
+    ui.insertAdjacentHTML("beforeend", `<polyline points="${pl(l.pts)}" fill="none" stroke="#ff5ce1" stroke-width="1.6" stroke-linejoin="round"/>`
+      + (l.kind === "curve" ? "" : l.pts.map(q => `<circle cx="${q[0]}" cy="${q[1]}" r="1.6" fill="#ff5ce1"/>`).join("")) + lab(l.pts[0][0], l.pts[0][1], "L" + (n + 1)).replace(/#ffcc00/, "#ff5ce1"));
+  }
+  if (pen && pen.len > 4) ui.insertAdjacentHTML("beforeend", `<polyline points="${pl(pen.pts)}" fill="none" stroke="#ff5ce1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`);
+  if (drawing) ui.insertAdjacentHTML("beforeend", `<polyline points="${pl(drawing.pts.concat(drawing.hover ? [drawing.hover] : []))}" fill="none" stroke="#ff5ce1" stroke-width="1.4" stroke-dasharray="3 2"/>`
+      + drawing.pts.map(q => `<circle cx="${q[0]}" cy="${q[1]}" r="1.8" fill="#ff5ce1"/>`).join(""));
+  for (const [n, p] of points.entries()) {
+    ui.insertAdjacentHTML("beforeend", `<circle cx="${p.x}" cy="${p.y}" r="3.2" fill="#ffcc00" stroke="#000" stroke-width="0.8"/>
+      ${lab(p.x, p.y, "P" + (n + 1))}`);
+  }
+  if (!sel || mode !== "move") return;
+  const w = sel.b.width * sel.s, h = sel.b.height * sel.s, x = sel.cx + sel.dx - w / 2, y = sel.cy + sel.dy - h / 2;
+  ui.insertAdjacentHTML("beforeend", `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#ffcc00" stroke-width="1" stroke-dasharray="3 2"/>
+    <rect data-handle="1" style="pointer-events:all;cursor:nwse-resize" x="${x + w - 4}" y="${y + h - 4}" width="8" height="8" fill="#ffcc00" stroke="#000" stroke-width="0.6" style="cursor:nwse-resize"/>`);
+}
+function pt(ev) { const p = svg.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); }
+
+function down(ev) {
+  if (isFrozen()) return;
+  const p = pt(ev);
+  const r2 = v => +v.toFixed(2);
+  if (mode === "free") { record(); points.push({ guide: null, x: r2(p.x), y: r2(p.y), at: null, note: "" }); renderPts(); drawSel(); return; }
+  if (mode === "line") {   // press-drag = freehand curve; plain clicks = polyline vertices
+    pen = { pts: [[r2(p.x), r2(p.y)]], len: 0 };
+    svg.setPointerCapture(ev.pointerId); ev.preventDefault(); return;
+  }
+  if (mode === "point") {
+    const hit = ev.target.closest("[data-guide-hit]");
+    if (!hit) return;
+    let best = null, L = hit.getTotalLength();
+    for (let s = 0; s <= L; s += Math.max(L / 400, 0.25)) {
+      const q = hit.getPointAtLength(s), d = (q.x - p.x) ** 2 + (q.y - p.y) ** 2;
+      if (!best || d < best.d) best = { d, q, s };
+    }
+    record();
+    points.push({ guide: hit.getAttribute("data-label"), x: +best.q.x.toFixed(2), y: +best.q.y.toFixed(2), at: +(best.s / L).toFixed(3), note: "" });
+    renderPts(); drawSel(); return;
+  }
+  if (ev.target.closest("[data-handle]") && sel) {
+    drag = { kind: "scale", p0: p, s0: sel.s, c: { x: sel.cx + sel.dx, y: sel.cy + sel.dy }, pre: snap() };
+  } else {
+    const g = ev.target.closest(".ed-el"); const e = g && els.find(x => x.g === g);
+    if (!e) { sel = null; drawSel(); renderEls(); return; }
+    sel = e; drag = { kind: "move", p0: p, dx0: e.dx, dy0: e.dy, pre: snap() };
+    renderEls();
+  }
+  svg.setPointerCapture(ev.pointerId); ev.preventDefault(); drawSel();
+}
+function move(ev) {
+  if (mode === "line" && pen) {
+    const p = pt(ev), q = pen.pts[pen.pts.length - 1], d = Math.hypot(p.x - q[0], p.y - q[1]);
+    if (d > 0.8) { pen.pts.push([+p.x.toFixed(2), +p.y.toFixed(2)]); pen.len += d; }
+    if (pen.len > 4) drawSel();
+    return;
+  }
+  if (mode === "line" && drawing) { const p = pt(ev); drawing.hover = [+p.x.toFixed(2), +p.y.toFixed(2)]; drawSel(); return; }
+  if (!drag || !sel) return;
+  const p = pt(ev);
+  if (drag.kind === "move") { sel.dx = +(drag.dx0 + p.x - drag.p0.x).toFixed(2); sel.dy = +(drag.dy0 + p.y - drag.p0.y).toFixed(2); }
+  else {
+    const d0 = Math.hypot(drag.p0.x - drag.c.x, drag.p0.y - drag.c.y), d1 = Math.hypot(p.x - drag.c.x, p.y - drag.c.y);
+    sel.s = +Math.max(0.1, drag.s0 * d1 / d0).toFixed(3);
+  }
+  applyEl(sel); drawSel(); renderNum();
+}
+function up() {
+  if (pen) {
+    const pp = pen; pen = null;
+    if (pp.len > 4) {                              // freehand stroke -> its own curve
+      if (drawing) finishLine();
+      record(); lines.push({ pts: pp.pts, note: "", kind: "curve" }); renderPts(); drawSel();
+    } else {                                       // a click -> polyline vertex
+      if (!drawing) drawing = { pts: [] };
+      drawing.pts.push(pp.pts[0]); drawSel();
+    }
+    return;
+  }
+  if (drag) { if (snap() !== drag.pre) record(drag.pre); drag = null; renderEls(); } }
+
+function finishLine() {
+  if (drawing) {   // a double-click also delivered its clicks as vertices: drop consecutive (near) duplicates
+    const pts = drawing.pts.filter((q, i, a) => !i || Math.hypot(q[0] - a[i - 1][0], q[1] - a[i - 1][1]) > 1.5);
+    if (pts.length >= 2) { record(); lines.push({ pts, note: "", kind: "polyline" }); }
+  }
+  drawing = null; renderPts(); drawSel();
+}
+function setMode(m) {
+  if (drawing && m !== "line") finishLine();
+  mode = m;
+  const st = document.getElementById("stage"); if (!st) return;
+  st.className = "mode-" + m;
+  document.getElementById("m-move").classList.toggle("on", m === "move");
+  document.getElementById("m-point").classList.toggle("on", m === "point");
+  document.getElementById("m-free").classList.toggle("on", m === "free");
+  document.getElementById("m-line").classList.toggle("on", m === "line");
+  st.style.cursor = m === "free" || m === "line" ? "crosshair" : "";
+  if (m === "point" && !showGuides) { showGuides = true; document.getElementById("gtog").checked = true; applyGuides(); }
+  document.getElementById("mhint").textContent = ({ move: "点元素选中，拖动移动，拖右下角黄块缩放", point: "点辅助线，在线上加点", free: "点图上任意位置加点",
+     line: "按住拖动画自由曲线；或逐个点击放顶点，双击/回车结束折线，Esc 取消" })[m];
+  if (svg) svg.querySelectorAll("[data-guide-hit]").forEach(h => h.style.pointerEvents = m === "point" ? "stroke" : "none");
+  if (svg) drawSel();
+}
+function applyGuides() { const g = svg && svg.querySelector("[data-guides]"); if (g) g.style.display = showGuides ? "" : "none"; }
+
+function renderEls() {
+  document.getElementById("els").innerHTML = els.length ? els.map((e, i) =>
+    `<button class="${e === sel ? "on" : ""} ${e.dx || e.dy || e.s !== 1 ? "mod" : ""}" onclick="pick(${i})">${esc(e.label)}</button>`).join("")
+    : `<span class="hint">这张图上没有可调整的元素</span>`;
+  renderNum();
+}
+function pick(i) { sel = els[i]; if (mode !== "move") setMode("move"); renderEls(); drawSel(); }
+function renderNum() {
+  const n = document.getElementById("num");
+  if (!sel) { n.innerHTML = `<span class="hint">选中元素后可输入数值（单位 = 模板坐标）</span>`; return; }
+  n.innerHTML = `<b>${esc(sel.label)}</b>
+    <label>右移 <input type="number" step="0.5" value="${sel.dx}" data-k="dx"></label>
+    <label>下移 <input type="number" step="0.5" value="${sel.dy}" data-k="dy"></label>
+    <label>缩放 % <input type="number" step="1" value="${Math.round(sel.s * 1000) / 10}" data-k="s"></label>
+    <button onclick="resetSel()">还原</button>`;
+  n.querySelectorAll("input").forEach(inp => { let pre = null;
+    inp.onfocus = () => { pre = snap(); };
+    inp.onchange = () => { if (pre && snap() !== pre) record(pre); pre = snap(); };
+    inp.oninput = () => {
+    const v = parseFloat(inp.value); if (isNaN(v)) return;
+    if (inp.dataset.k === "s") sel.s = Math.max(0.1, v / 100); else sel[inp.dataset.k] = v;
+    applyEl(sel); drawSel();
+    document.querySelectorAll("#els button").forEach((b, i) => b.classList.toggle("mod", !!(els[i].dx || els[i].dy || els[i].s !== 1)));
+  }; });
+}
+function resetSel() { if (!sel) return; record(); sel.dx = sel.dy = 0; sel.s = 1; applyEl(sel); drawSel(); renderEls(); }
+function resetAll() { record(); els.forEach(e => { e.dx = e.dy = 0; e.s = 1; applyEl(e); }); points = []; lines = []; drawing = null; renderEls(); renderPts(); drawSel(); }
+
+function renderPts() {
+  const box = document.getElementById("pts");
+  const pr = points.map((p, i) => `<div><b>P${i + 1}</b><span>${p.guide ? esc(p.guide) : "自由点"} (${p.x}, ${p.y})</span>
+    <input value="${esc(p.note)}" placeholder="这个点的说明" data-k="p" data-i="${i}"><button onclick="delPt(${i})">删</button></div>`);
+  const lr = lines.map((l, i) => `<div><b style="color:#ff5ce1">L${i + 1}</b><span>${l.kind === "curve" ? "自由曲线" : l.pts.length + " 个顶点"}</span>
+    <input value="${esc(l.note)}" placeholder="这条线的说明" data-k="l" data-i="${i}"><button onclick="delLine(${i})">删</button></div>`);
+  box.innerHTML = pr.concat(lr).join("") || `<span class="hint">（无）用“辅助线上打点 / 自由打点 / 划线”添加</span>`;
+  box.querySelectorAll("input").forEach(inp => { let pre = null;
+    inp.onfocus = () => { pre = snap(); };
+    inp.oninput = () => (inp.dataset.k === "p" ? points : lines)[+inp.dataset.i].note = inp.value;
+    inp.onchange = () => { if (pre && snap() !== pre) record(pre); pre = snap(); }; });
+}
+function delPt(i) { record(); points.splice(i, 1); renderPts(); drawSel(); }
+function delLine(i) { record(); lines.splice(i, 1); renderPts(); drawSel(); }
+
+/* ---------- save / history ---------- */
+async function save() {
+  const st = document.getElementById("st");
+  const edits = els.filter(e => e.dx || e.dy || e.s !== 1).map(e => ({ element: e.key, label: e.label, dx: e.dx, dy: e.dy, scale: e.s,
+    bbox: [e.b.x, e.b.y, e.b.width, e.b.height].map(v => +v.toFixed(2)) }));
+  const body = { view, render: cur.renders.find(x => viewOf(x) === view).name, photo: photo && photo.name,
+    edits, points: points.map((p, i) => ({ n: i + 1, ...p })), lines: lines.map((l, i) => ({ n: i + 1, ...l })),
+    comment: document.getElementById("cm").value.trim() };
+  if (drawing) finishLine(), body.lines = lines.map((l, i) => ({ n: i + 1, ...l }));
+  if (!edits.length && !body.points.length && !body.lines.length && !body.comment) { st.textContent = "没有可保存的内容"; return; }
+  st.textContent = "保存中…";
+  try {
+    const r = await fetch(`/api/kits/${cur.id}/review`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    if (!r.ok) throw new Error(r.status);
+    cur.reviews = (await r.json()).reviews; document.getElementById("cm").value = "";
+    st.textContent = "已保存 ✓"; renderHist(); renderList();
+  } catch (e) { st.textContent = "保存失败：" + e.message; }
+}
+function renderHist() {
+  const rs = cur.reviews.map((r, i) => [r, i]).filter(([r]) => r.view === view).reverse();
+  const badge = r => r.status === "fixing" ? `<span class="badge fixing">修改中</span>` : r.status === "fixed" ? `<span class="badge fixed">已修改</span>` : "";
+  document.getElementById("hist").innerHTML = rs.map(([r, i]) => `<div><time>${esc(r.at)}</time>${badge(r)}
+${r.edits.map(e => `· ${e.label}：右 ${e.dx} 下 ${e.dy} 缩放 ${Math.round(e.scale * 1000) / 10}%`).join("\n")}${r.edits.length ? "\n" : ""}${r.points.map(p => `· P${p.n} ${p.guide || "自由点"} (${p.x}, ${p.y})${p.note ? "：" + p.note : ""}`).join("\n")}${r.points.length ? "\n" : ""}${(r.lines || []).map(l => `· L${l.n} ${l.kind === "curve" ? "自由曲线" : l.pts.length + " 个顶点"}${l.note ? "：" + esc(l.note) : ""}`).join("\n")}${(r.lines || []).length ? "\n" : ""}${esc(r.comment)}${r.fix_note ? `\n<span class="fixnote">已修改（${esc(r.status_at || "")}）：${esc(r.fix_note)}</span>` : ""}
+${isFrozen() ? "" : `<button onclick="restore(${i})" style="margin-top:4px">载入到编辑器</button>`}</div>`).join("") || `<span class="hint">这个视角还没有保存记录</span>`;
+}
+function restore(i) {
+  const r = cur.reviews[i]; record();
+  els.forEach(e => { const m = r.edits.find(x => x.element === e.key); e.dx = m ? m.dx : 0; e.dy = m ? m.dy : 0; e.s = m ? m.scale : 1; applyEl(e); });
+  points = r.points.map(p => ({ guide: p.guide, x: p.x, y: p.y, at: p.at, note: p.note || "" }));
+  lines = (r.lines || []).map(l => ({ pts: l.pts, note: l.note || "", kind: l.kind || "polyline" })); drawing = null;
+  document.getElementById("cm").value = r.comment || "";
+  renderEls(); renderPts(); drawSel();
+}
+
+function go(d) { const i = kits.indexOf(cur); location.hash = kits[(i + d + kits.length) % kits.length].id; }
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+document.addEventListener("keydown", e => {
+  const k = e.key.toLowerCase(), mod = e.ctrlKey || e.metaKey;
+  if (mod && (k === "z" || k === "y")) {
+    const t = e.target, textual = t.tagName === "TEXTAREA" || (t.tagName === "INPUT" && t.type !== "number" && t.type !== "checkbox");
+    if (textual) return;                       // let the browser undo text typing
+    if (t.tagName === "INPUT") t.blur();       // number field: commit, then undo the editor state
+    e.preventDefault();
+    if (k === "y" || e.shiftKey) redo(); else undo();
+    return;
+  }
+  if (["TEXTAREA", "INPUT"].includes(e.target.tagName)) return;
+  if (mode === "line" && drawing && e.key === "Enter") { finishLine(); return; }
+  if (mode === "line" && drawing && e.key === "Escape") { drawing = null; drawSel(); return; }
+  if (e.key === "ArrowLeft") go(-1); else if (e.key === "ArrowRight") go(1);
+});
+document.getElementById("q").addEventListener("input", renderList);
+fetch("/api/kits").then(r => r.json()).then(d => { kits = d; show(location.hash.slice(1)); });
+</script>
+</body>
+</html>

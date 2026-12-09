@@ -1,0 +1,965 @@
+{
+ "competitions": [
+  {
+   "competition": "La Liga",
+   "variant": "LFP (Liga de Fútbol Profesional) logo",
+   "file": "assets/logos/competitions/la-liga/lfp-2004.png",
+   "seasons": [
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008"
+   ],
+   "date_from": "2004-10-16",
+   "date_to": "2008-05-17",
+   "source_url": "https://it.wikipedia.org/wiki/File:LFP_La_Liga.png",
+   "license": "Trademark logo hosted on it.wikipedia (\"Marchio\"); private use only",
+   "notes": "File uploaded 2006-07-14, i.e. contemporary with the 2004-08 seasons. Pre-sponsorship era (the league had no title sponsor until Liga BBVA in 2008-09). Vector redraw of the same mark saved as lfp-2004-alt.svg (worldvectorlogo.com, colours slightly muted).",
+   "match_count": 78
+  },
+  {
+   "competition": "La Liga",
+   "variant": "Liga BBVA",
+   "file": "assets/logos/competitions/la-liga/liga-bbva-2008.svg",
+   "seasons": [
+    "2008-2009",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012",
+    "2012-2013",
+    "2013-2014",
+    "2014-2015",
+    "2015-2016"
+   ],
+   "date_from": "2008-08-31",
+   "date_to": "2016-05-14",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Liga_BBVA.svg",
+   "license": "Public domain (PD-textlogo / simple logo) on Wikimedia Commons; trademark of owner",
+   "notes": "BBVA title sponsorship 2008-09 to 2015-16. Commons SVG (2013 revision, wordmark only + \"Primera División\"). A raster with the LFP ball mark (\"Liga BBVA\" + LFP petals) saved as liga-bbva-2008-full.png (id.wikipedia, uploaded 2011).",
+   "match_count": 270
+  },
+  {
+   "competition": "La Liga",
+   "variant": "LaLiga Santander",
+   "file": "assets/logos/competitions/la-liga/laliga-santander-2016.png",
+   "seasons": [
+    "2016-2017",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021"
+   ],
+   "date_from": "2016-08-20",
+   "date_to": "2021-05-16",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:LaLiga_Santander_Vertical_Logo.png",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "LaLiga rebrand + Santander sponsorship from 2016-17 (used until 2022-23). Vertical lockup, 2000x1710 PNG. Horizontal \"LaLiga\" mark without sponsor saved as laliga-2016-mark.svg (fa.wikipedia, non-free).",
+   "match_count": 172
+  },
+  {
+   "competition": "Copa del Rey",
+   "variant": "RFEF Copa del Rey logo (crown + cup), 2012-2021",
+   "file": "assets/logos/competitions/copa-del-rey/copa-del-rey-2012.svg",
+   "seasons": [
+    "2012-2013",
+    "2013-2014",
+    "2014-2015",
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021"
+   ],
+   "date_from": "2012-12-12",
+   "date_to": "2021-04-17",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Copa_del_Rey_(logo).svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "Commons names this design \"Copa del Rey wordmark (2012-2021)\". Text-only wordmark variant saved as copa-del-rey-2012-wordmark.svg (Commons, PD-textlogo).",
+   "match_count": 47
+  },
+  {
+   "competition": "Copa del Rey",
+   "variant": "FALLBACK: 2012 logo reused for 2004-2012",
+   "file": "assets/logos/competitions/copa-del-rey/copa-del-rey-2012.svg",
+   "seasons": [
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008",
+    "2008-2009",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012"
+   ],
+   "date_from": "2004-10-27",
+   "date_to": "2012-05-25",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Copa_del_Rey_(logo).svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "SEASON ACCURACY UNCERTAIN: no pre-2012 Copa del Rey logo found on any Wikimedia project; same file as the 2012-2021 entry.",
+   "match_count": 33
+  },
+  {
+   "competition": "Champions League",
+   "variant": "Starball + classic wordmark (1997-2012)",
+   "file": "assets/logos/competitions/champions-league/ucl-1997.svg",
+   "seasons": [
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008",
+    "2008-2009",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012"
+   ],
+   "date_from": "2004-12-07",
+   "date_to": "2012-04-24",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:UEFA_Ligue_des_Champions.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia logo gallery: used 1997 to 2011-12. Black starball.",
+   "match_count": 68
+  },
+  {
+   "competition": "Champions League",
+   "variant": "Starball 2012 refresh",
+   "file": "assets/logos/competitions/champions-league/ucl-2012.svg",
+   "seasons": [
+    "2012-2013",
+    "2013-2014",
+    "2014-2015",
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021"
+   ],
+   "date_from": "2012-09-19",
+   "date_to": "2021-03-10",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:UEFA_Champions_League_logo_2.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia logo gallery: used 2012-13 to 2020-21.",
+   "match_count": 81
+  },
+  {
+   "competition": "Champions League",
+   "variant": "Starball 2021 refresh (navy)",
+   "file": "assets/logos/competitions/champions-league/ucl-2021.svg",
+   "seasons": [
+    "2021-2022",
+    "2022-2023"
+   ],
+   "date_from": "2021-09-15",
+   "date_to": "2023-03-08",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Champions_League_2021.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia logo gallery: current since 2021-22.",
+   "match_count": 14
+  },
+  {
+   "competition": "UEFA Super Cup",
+   "variant": "UEFA Super Cup logo (c. 2006-2012 era)",
+   "file": "assets/logos/competitions/uefa-super-cup/usc-2006.png",
+   "seasons": [
+    "2006-2007",
+    "2009-2010",
+    "2011-2012"
+   ],
+   "date_from": "2006-08-25",
+   "date_to": "2011-08-26",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:UEFA_Super_Cup.png",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "Uploaded 2011-04-19 from the UEFA archive site, so it is the logo in use around 2011; assumed to also cover 2006 and 2009 (fr gallery lists a different logo only for 2000-2004). Small raster (191x300).",
+   "match_count": 3
+  },
+  {
+   "competition": "UEFA Super Cup",
+   "variant": "2015 UEFA Super Cup (Tbilisi) edition logo",
+   "file": "assets/logos/competitions/uefa-super-cup/usc-2015-tbilisi.png",
+   "seasons": [
+    "2015-2016"
+   ],
+   "date_from": "2015-08-11",
+   "date_to": "2015-08-11",
+   "source_url": "https://en.wikipedia.org/wiki/File:2015_UEFA_Super_Cup.png",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Edition-specific logo; generic logo of the same design family saved as usc-generic-2015.svg.",
+   "match_count": 1
+  },
+  {
+   "competition": "Club World Cup",
+   "variant": "FIFA Club World Cup UAE 2009",
+   "file": "assets/logos/competitions/club-world-cup/cwc-2009-uae.svg",
+   "seasons": [
+    "2009-2010"
+   ],
+   "date_from": "2009-12-16",
+   "date_to": "2009-12-19",
+   "source_url": "https://en.wikipedia.org/wiki/File:2009_FIFA_Club_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 2
+  },
+  {
+   "competition": "Club World Cup",
+   "variant": "FIFA Club World Cup Japan 2011",
+   "file": "assets/logos/competitions/club-world-cup/cwc-2011-japan.svg",
+   "seasons": [
+    "2011-2012"
+   ],
+   "date_from": "2011-12-15",
+   "date_to": "2011-12-18",
+   "source_url": "https://en.wikipedia.org/wiki/File:2011_FIFA_Club_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 2
+  },
+  {
+   "competition": "Club World Cup",
+   "variant": "FIFA Club World Cup Japan 2015",
+   "file": "assets/logos/competitions/club-world-cup/cwc-2015-japan.svg",
+   "seasons": [
+    "2015-2016"
+   ],
+   "date_from": "2015-12-20",
+   "date_to": "2015-12-20",
+   "source_url": "https://en.wikipedia.org/wiki/File:2015_FIFA_Club_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 1
+  },
+  {
+   "competition": "Club World Cup",
+   "variant": "FIFA Club World Cup 2025 (new 32-team format)",
+   "file": "assets/logos/competitions/club-world-cup/cwc-2025.svg",
+   "seasons": [
+    "2025"
+   ],
+   "date_from": "2025-06-15",
+   "date_to": "2025-06-29",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2025_FIFA_Club_World_Cup.svg",
+   "license": "Public domain (PD-textlogo / simple logo) on Wikimedia Commons; trademark of owner",
+   "notes": "",
+   "match_count": 4
+  },
+  {
+   "competition": "Ligue 1",
+   "variant": "Ligue 1 Uber Eats (2020 version)",
+   "file": "assets/logos/competitions/ligue-1/ligue1-ubereats-2020.svg",
+   "seasons": [
+    "2021-2022"
+   ],
+   "date_from": "2021-08-29",
+   "date_to": "2022-05-21",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Ligue_1_Uber_Eats_2020.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia: used 2020-21 and 2021-22.",
+   "match_count": 26
+  },
+  {
+   "competition": "Ligue 1",
+   "variant": "Ligue 1 Uber Eats (2022 version)",
+   "file": "assets/logos/competitions/ligue-1/ligue1-ubereats-2022.svg",
+   "seasons": [
+    "2022-2023"
+   ],
+   "date_from": "2022-08-06",
+   "date_to": "2023-06-03",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Ligue_1_Uber_Eats_2022.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia: used 2022-23 and 2023-24 (\"Uber Eats\" in white).",
+   "match_count": 32
+  },
+  {
+   "competition": "Coupe de France",
+   "variant": "Coupe de France FFF (2018)",
+   "file": "assets/logos/competitions/coupe-de-france/cdf-2018.svg",
+   "seasons": [
+    "2021-2022"
+   ],
+   "date_from": "2022-01-31",
+   "date_to": "2022-01-31",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Coupe_de_France_Football_FFF_-_2018.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia logo gallery: 2018-2022.",
+   "match_count": 1
+  },
+  {
+   "competition": "Coupe de France",
+   "variant": "Coupe de France FFF (2022)",
+   "file": "assets/logos/competitions/coupe-de-france/cdf-2022.svg",
+   "seasons": [
+    "2022-2023"
+   ],
+   "date_from": "2023-02-08",
+   "date_to": "2023-02-08",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Coupe_de_France_Football_FFF_-_2022.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "fr.wikipedia logo gallery: 2022-2025. Exact switch date within 2022 not verified.",
+   "match_count": 1
+  },
+  {
+   "competition": "Trophée des Champions",
+   "variant": "Trophée des Champions Tel Aviv 2022",
+   "file": "assets/logos/competitions/trophee-des-champions/tdc-2022-tel-aviv.svg",
+   "seasons": [
+    "2022-2023"
+   ],
+   "date_from": "2022-07-31",
+   "date_to": "2022-07-31",
+   "source_url": "https://fr.wikipedia.org/wiki/Fichier:Logo_Trophée_des_Champions_2022.svg",
+   "license": "Trademark logo hosted locally on fr.wikipedia (\"marque déposée\"); private use only",
+   "notes": "Edition-specific logo.",
+   "match_count": 1
+  },
+  {
+   "competition": "World Cup",
+   "variant": "Germany 2006 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2006.svg",
+   "seasons": [
+    "2005-2006"
+   ],
+   "date_from": "2006-06-16",
+   "date_to": "2006-06-24",
+   "source_url": "https://en.wikipedia.org/wiki/File:2006_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 3
+  },
+  {
+   "competition": "World Cup",
+   "variant": "South Africa 2010 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2010.svg",
+   "seasons": [
+    "2009-2010"
+   ],
+   "date_from": "2010-06-12",
+   "date_to": "2010-07-03",
+   "source_url": "https://en.wikipedia.org/wiki/File:2010_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 5
+  },
+  {
+   "competition": "World Cup",
+   "variant": "Brazil 2014 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2014.svg",
+   "seasons": [
+    "2013-2014"
+   ],
+   "date_from": "2014-06-16",
+   "date_to": "2014-07-13",
+   "source_url": "https://en.wikipedia.org/wiki/File:2014_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 7
+  },
+  {
+   "competition": "World Cup",
+   "variant": "Russia 2018 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2018.svg",
+   "seasons": [
+    "2017-2018"
+   ],
+   "date_from": "2018-06-16",
+   "date_to": "2018-06-30",
+   "source_url": "https://en.wikipedia.org/wiki/File:2018_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 4
+  },
+  {
+   "competition": "World Cup",
+   "variant": "Qatar 2022 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2022.svg",
+   "seasons": [
+    "2022-2023"
+   ],
+   "date_from": "2022-11-22",
+   "date_to": "2022-12-18",
+   "source_url": "https://en.wikipedia.org/wiki/File:2022_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 7
+  },
+  {
+   "competition": "World Cup",
+   "variant": "USA/Canada/Mexico 2026 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2026.svg",
+   "seasons": [
+    "2026"
+   ],
+   "date_from": "2026-06-16",
+   "date_to": "2026-07-19",
+   "source_url": "https://en.wikipedia.org/wiki/File:2026_FIFA_World_Cup_emblem.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "SVG embeds a large raster of the trophy (1.5 MB).",
+   "match_count": 8
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "variant": "2006 cycle -> Germany 2006 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2006.svg",
+   "seasons": [
+    "2005-2006"
+   ],
+   "date_from": "2005-09-03",
+   "date_to": "2005-10-12",
+   "source_url": "https://en.wikipedia.org/wiki/File:2006_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "No CONMEBOL-specific qualifier branding found for this cycle; uses the edition emblem.",
+   "match_count": 3
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "variant": "2010 cycle -> South Africa 2010 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2010.svg",
+   "seasons": [
+    "2007-2008",
+    "2008-2009",
+    "2009-2010"
+   ],
+   "date_from": "2007-10-13",
+   "date_to": "2009-10-15",
+   "source_url": "https://en.wikipedia.org/wiki/File:2010_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Edition emblem (no qualifier-specific branding found).",
+   "match_count": 18
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "variant": "2014 cycle -> Brazil 2014 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2014.svg",
+   "seasons": [
+    "2011-2012",
+    "2012-2013",
+    "2013-2014"
+   ],
+   "date_from": "2011-10-07",
+   "date_to": "2013-09-10",
+   "source_url": "https://en.wikipedia.org/wiki/File:2014_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Edition emblem (no qualifier-specific branding found).",
+   "match_count": 14
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "variant": "2018 cycle -> Russia 2018 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2018.svg",
+   "seasons": [
+    "2015-2016",
+    "2016-2017",
+    "2017-2018"
+   ],
+   "date_from": "2016-03-25",
+   "date_to": "2017-10-11",
+   "source_url": "https://en.wikipedia.org/wiki/File:2018_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Edition emblem (no qualifier-specific branding found).",
+   "match_count": 10
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "variant": "2022 cycle -> Qatar 2022 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2022.svg",
+   "seasons": [
+    "2020-2021",
+    "2021-2022"
+   ],
+   "date_from": "2020-10-08",
+   "date_to": "2022-03-29",
+   "source_url": "https://en.wikipedia.org/wiki/File:2022_FIFA_World_Cup.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Edition emblem (no qualifier-specific branding found; Commons \"2021 World Cup Eliminatorias.png\" is only a map).",
+   "match_count": 15
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "variant": "2026 cycle -> 2026 emblem",
+   "file": "assets/logos/competitions/world-cup/wc-2026.svg",
+   "seasons": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "date_from": "2023-09-07",
+   "date_to": "2025-09-04",
+   "source_url": "https://en.wikipedia.org/wiki/File:2026_FIFA_World_Cup_emblem.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Edition emblem (no qualifier-specific branding found).",
+   "match_count": 12
+  },
+  {
+   "competition": "Copa America",
+   "variant": "Venezuela 2007",
+   "file": "assets/logos/competitions/copa-america/ca-2007.svg",
+   "seasons": [
+    "2006-2007"
+   ],
+   "date_from": "2007-06-29",
+   "date_to": "2007-07-15",
+   "source_url": "https://en.wikipedia.org/wiki/File:2007_Copa_América_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 6
+  },
+  {
+   "competition": "Copa America",
+   "variant": "Argentina 2011",
+   "file": "assets/logos/competitions/copa-america/ca-2011.svg",
+   "seasons": [
+    "2010-2011"
+   ],
+   "date_from": "2011-07-02",
+   "date_to": "2011-07-16",
+   "source_url": "https://en.wikipedia.org/wiki/File:2011_Copa_América_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 4
+  },
+  {
+   "competition": "Copa America",
+   "variant": "Chile 2015",
+   "file": "assets/logos/competitions/copa-america/ca-2015.svg",
+   "seasons": [
+    "2014-2015"
+   ],
+   "date_from": "2015-06-13",
+   "date_to": "2015-07-04",
+   "source_url": "https://en.wikipedia.org/wiki/File:2015_Copa_América.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 6
+  },
+  {
+   "competition": "Copa America",
+   "variant": "Centenario USA 2016",
+   "file": "assets/logos/competitions/copa-america/ca-2016-centenario.svg",
+   "seasons": [
+    "2015-2016"
+   ],
+   "date_from": "2016-06-10",
+   "date_to": "2016-06-26",
+   "source_url": "https://en.wikipedia.org/wiki/File:Copa_América_Centenario.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 5
+  },
+  {
+   "competition": "Copa America",
+   "variant": "Brasil 2019",
+   "file": "assets/logos/competitions/copa-america/ca-2019.svg",
+   "seasons": [
+    "2018-2019"
+   ],
+   "date_from": "2019-06-15",
+   "date_to": "2019-07-06",
+   "source_url": "https://en.wikipedia.org/wiki/File:2019_Copa_América_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 6
+  },
+  {
+   "competition": "Copa America",
+   "variant": "2021 (Brazil)",
+   "file": "assets/logos/competitions/copa-america/ca-2021.svg",
+   "seasons": [
+    "2020-2021"
+   ],
+   "date_from": "2021-06-14",
+   "date_to": "2021-07-10",
+   "source_url": "https://en.wikipedia.org/wiki/File:2021_Copa_América_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 7
+  },
+  {
+   "competition": "Copa America",
+   "variant": "USA 2024",
+   "file": "assets/logos/competitions/copa-america/ca-2024.svg",
+   "seasons": [
+    "2024"
+   ],
+   "date_from": "2024-06-20",
+   "date_to": "2024-07-15",
+   "source_url": "https://en.wikipedia.org/wiki/File:2024_Copa_América_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "",
+   "match_count": 5
+  },
+  {
+   "competition": "Finalissima",
+   "variant": "Finalissima 2022",
+   "file": "assets/logos/competitions/finalissima/finalissima-2022.png",
+   "seasons": [
+    "2021-2022"
+   ],
+   "date_from": "2022-06-01",
+   "date_to": "2022-06-01",
+   "source_url": "https://en.wikipedia.org/wiki/File:2022_Finalissima_logo.png",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Raster only (316x316).",
+   "match_count": 1
+  },
+  {
+   "competition": "Olympic Games",
+   "variant": "Beijing 2008 emblem",
+   "file": "assets/logos/competitions/olympic-games/beijing-2008.svg",
+   "seasons": [
+    "2008-2009"
+   ],
+   "date_from": "2008-08-07",
+   "date_to": "2008-08-23",
+   "source_url": "https://en.wikipedia.org/wiki/File:2008_Summer_Olympics_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Games emblem (\"Dancing Beijing\"); no football-tournament-specific logo exists.",
+   "match_count": 11
+  },
+  {
+   "competition": "FIFA World Youth Championship",
+   "variant": "Netherlands 2005",
+   "file": "assets/logos/competitions/fifa-world-youth-championship/wyc-2005.gif",
+   "seasons": [
+    "2004-2005"
+   ],
+   "date_from": "2005-06-11",
+   "date_to": "2005-07-02",
+   "source_url": "https://en.wikipedia.org/wiki/File:2005_FIFA_World_Youth_Championship.gif",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Only a tiny 130x96 GIF exists on Wikipedia.",
+   "match_count": 14
+  },
+  {
+   "competition": "MLS",
+   "variant": "MLS crest (2014 identity)",
+   "file": "assets/logos/competitions/mls/mls-2014.svg",
+   "seasons": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "date_from": "2023-08-26",
+   "date_to": "2026-11-07",
+   "source_url": "https://en.wikipedia.org/wiki/File:Major_League_Soccer_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Same crest used since the 2014 rebrand (no 2024 rebrand). Larger raster of the same crest saved as mls-2014.png (fr.wikipedia, \"MLS logo (2014).png\").",
+   "match_count": 84
+  },
+  {
+   "competition": "MLS Cup",
+   "variant": "MLS Cup (playoffs) logo",
+   "file": "assets/logos/competitions/mls-cup/mls-cup.svg",
+   "seasons": [
+    "2024",
+    "2025"
+   ],
+   "date_from": "2024-10-25",
+   "date_to": "2025-12-06",
+   "source_url": "https://en.wikipedia.org/wiki/File:MLS_Cup_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Generic MLS Cup / Audi MLS Cup Playoffs mark (file uploaded 2023); no 2024/2025-specific playoff logos found.",
+   "match_count": 9
+  },
+  {
+   "competition": "US Open Cup",
+   "variant": "Lamar Hunt U.S. Open Cup",
+   "file": "assets/logos/competitions/us-open-cup/usoc.svg",
+   "seasons": [
+    "2023"
+   ],
+   "date_from": "2023-08-23",
+   "date_to": "2023-08-23",
+   "source_url": "https://en.wikipedia.org/wiki/File:U.S._Open_Cup_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Logo in use since 2018.",
+   "match_count": 1
+  },
+  {
+   "competition": "Leagues Cup",
+   "variant": "Leagues Cup 2026",
+   "file": "assets/logos/competitions/leagues-cup/lc-2026.png",
+   "seasons": [
+    "2026"
+   ],
+   "date_from": "2026-08-05",
+   "date_to": "2026-08-12",
+   "source_url": "https://en.wikipedia.org/wiki/File:LeaguesCup-2026.png",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Raster 421x237 on dark background.",
+   "match_count": 2
+  },
+  {
+   "competition": "Supercopa de Espana",
+   "variant": "RFEF Supercopa de España (gradient cup logo)",
+   "file": "assets/logos/competitions/supercopa-de-espana/supercopa-2019.svg",
+   "seasons": [
+    "2019-2020",
+    "2020-2021"
+   ],
+   "date_from": "2020-01-09",
+   "date_to": "2021-01-17",
+   "source_url": "https://fa.wikipedia.org/wiki/پرونده:Supercopa_de_España_logo.svg",
+   "license": "Non-free logo (fa.wikipedia fair use, copied from en.wikipedia in Sept 2019); trademark of RFEF; private use only",
+   "notes": "Copied from en.wikipedia on 2019-09-11, i.e. the logo current when the 4-team Saudi-format Supercopa started (Jan 2020). Replaced by the black/orange RFEF Supercopa identity (saved as supercopa-2023-alt.png) only later.",
+   "match_count": 2
+  },
+  {
+   "competition": "Supercopa de Espana",
+   "variant": "FALLBACK: 2019 logo reused for the 2-leg era",
+   "file": "assets/logos/competitions/supercopa-de-espana/supercopa-pre2019-fallback.svg",
+   "seasons": [
+    "2006-2007",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012",
+    "2012-2013",
+    "2013-2014",
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019"
+   ],
+   "date_from": "2006-08-17",
+   "date_to": "2018-08-12",
+   "source_url": "https://fa.wikipedia.org/wiki/پرونده:Supercopa_de_España_logo.svg",
+   "license": "Non-free logo; trademark of RFEF; private use only",
+   "notes": "SEASON ACCURACY UNCERTAIN: no logo for the two-legged Supercopa (2006-2018) was found on any Wikimedia project (en/es/fr/it/ru/fa/ar/he/uk/id/ko/vi/hu searched). This is a stand-in copy of the 2019 logo; the competition had little standalone branding then.",
+   "match_count": 18
+  },
+  {
+   "competition": "CONCACAF Champions Cup",
+   "variant": "Concacaf Champions Cup (2024 rebrand)",
+   "file": "assets/logos/competitions/concacaf-champions-cup/ccc-2024.svg",
+   "seasons": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "date_from": "2024-03-07",
+   "date_to": "2026-03-18",
+   "source_url": "https://commons.wikimedia.org/wiki/File:CONCACAF_Champions_Cup_logo.svg",
+   "license": "Public domain (PD-textlogo) on Wikimedia Commons; trademark of Concacaf",
+   "notes": "Competition renamed from CONCACAF Champions League in 2024; logo unchanged 2024-2026.",
+   "match_count": 12
+  },
+  {
+   "competition": "Campeones Cup",
+   "variant": "Campeones Cup",
+   "file": "assets/logos/competitions/campeones-cup/campeones-cup.svg",
+   "seasons": [
+    "2026"
+   ],
+   "date_from": "2026-09-16",
+   "date_to": "2026-09-16",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Campeones_Cup_logo.svg",
+   "license": "Public domain (PD-textlogo) on Wikimedia Commons; trademark of MLS/Liga MX",
+   "notes": "Logo from the 2018 launch; not verified whether a refreshed mark was used in 2026.",
+   "match_count": 1
+  },
+  {
+   "competition": "Leagues Cup",
+   "variant": "Leagues Cup 2023",
+   "file": "assets/logos/competitions/leagues-cup/lc-2023.png",
+   "seasons": [
+    "2023"
+   ],
+   "date_from": "2023-07-21",
+   "date_to": "2023-08-19",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leagues_Cup_2023_logo_black.png",
+   "license": "Public domain (PD-textlogo) on Wikimedia Commons; trademark of Leagues Cup",
+   "notes": "Black on transparent (945x235).",
+   "match_count": 7
+  },
+  {
+   "competition": "Leagues Cup",
+   "variant": "Leagues Cup 2025",
+   "file": "assets/logos/competitions/leagues-cup/lc-2025.png",
+   "seasons": [
+    "2025"
+   ],
+   "date_from": "2025-07-30",
+   "date_to": "2025-08-31",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leagues_cup_2025_logo_-_Alt_Horizontal_-_RGB-01.png",
+   "license": "Public domain (PD-textlogo) on Wikimedia Commons; trademark of Leagues Cup",
+   "notes": "Black on transparent (898x190).",
+   "match_count": 4
+  }
+ ],
+ "teams": [
+  {
+   "team": "Barcelona",
+   "variant": "FC Barcelona crest (2002 redesign)",
+   "file": "assets/logos/teams/barcelona/fcb-2002.svg",
+   "date_from": "2004-10-16",
+   "date_to": "2021-08-05",
+   "source_url": "https://en.wikipedia.org/wiki/File:FC_Barcelona_(crest).svg",
+   "license": "Public domain on en.wikipedia (PD-textlogo/old design); trademark of FC Barcelona"
+  },
+  {
+   "team": "Paris Saint-Germain",
+   "variant": "PSG crest (2013 redesign)",
+   "file": "assets/logos/teams/paris-saint-germain/psg-2013.svg",
+   "date_from": "2021-08-10",
+   "date_to": "2023-06-30",
+   "source_url": "https://en.wikipedia.org/wiki/File:Paris_Saint-Germain_F.C..svg",
+   "license": "Public domain on en.wikipedia; trademark of PSG"
+  },
+  {
+   "team": "Inter Miami",
+   "variant": "Inter Miami CF crest",
+   "file": "assets/logos/teams/inter-miami/inter-miami.svg",
+   "date_from": "2023-07-15",
+   "date_to": null,
+   "source_url": "https://en.wikipedia.org/wiki/File:Inter_Miami_CF_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only"
+  },
+  {
+   "team": "Argentina",
+   "variant": "AFA national-team crest, 2 stars (1978, 1986)",
+   "file": "assets/logos/teams/argentina/afa-2-stars.svg",
+   "date_from": "2004-06-29",
+   "date_to": "2022-12-18",
+   "source_url": "https://ar.wikipedia.org/wiki/ملف:AFA_logo.svg (revision of 2021-05-26)",
+   "license": "Non-free logo (ar.wikipedia fair use, old revision); trademark of AFA"
+  },
+  {
+   "team": "Argentina",
+   "variant": "AFA national-team crest, 3 stars (post-2022 World Cup)",
+   "file": "assets/logos/teams/argentina/afa-3-stars-2022.svg",
+   "date_from": "2022-12-18",
+   "date_to": "2024-03-13",
+   "source_url": "https://ar.wikipedia.org/wiki/ملف:AFA_logo.svg (revision of 2022-12-19)",
+   "license": "Non-free logo (ar.wikipedia fair use, old revision); trademark of AFA"
+  },
+  {
+   "team": "Argentina",
+   "variant": "AFA national-team crest, 2024 redesign (monochrome gold, 3 stars)",
+   "file": "assets/logos/teams/argentina/afa-2024.svg",
+   "date_from": "2024-03-13",
+   "date_to": null,
+   "source_url": "https://en.wikipedia.org/wiki/File:Argentina_national_football_team_logo.svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of owner; private use only",
+   "notes": "Not used by the site (user 2026-12-06 chose the blue / green-laurel crest for 2024 on)."
+  },
+  {
+   "team": "Argentina",
+   "variant": "AFA institutional crest, 3 stars (blue/green laurel version)",
+   "file": "assets/logos/teams/argentina/afa-institutional-3-stars.svg",
+   "date_from": "2022-12-18",
+   "date_to": null,
+   "source_url": "https://en.wikipedia.org/wiki/File:Asociación_del_Fútbol_Argentino_(crest).svg",
+   "license": "Non-free logo (en.wikipedia fair use); trademark of AFA",
+   "notes": "Federation crest, not the shirt badge; optional. Site (user 2026-12-06): this is the crest shown for Argentina matches from 2024-03-13 on."
+  }
+ ],
+ "gaps": [
+  {
+   "competition": "South American U-20 Championship",
+   "seasons": [
+    "2004-2005"
+   ],
+   "status": "missing",
+   "tried": "en/es article '2005 South American U-20 Championship' / 'Campeonato Sudamericano Sub-20 de 2005' (no logo in infobox), Commons/en title searches for 'Sudamericano', 'Sub-20 2005', 'Juventud de America'. No logo file exists on any Wikimedia project."
+  },
+  {
+   "competition": "Copa del Rey",
+   "seasons": [
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008",
+    "2008-2009",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012"
+   ],
+   "status": "fallback",
+   "tried": "Commons file name says the crown/cup design is '(2012-2021)'. No pre-2012 Copa del Rey logo found on en/es/fr/it/fa/ru/ar/he/uk/id wikis. The 2012 logo is used as a fallback."
+  },
+  {
+   "competition": "Supercopa de Espana",
+   "seasons": [
+    "2006-2007",
+    "2009-2010",
+    "2010-2011",
+    "2011-2012",
+    "2012-2013",
+    "2013-2014",
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019"
+   ],
+   "status": "fallback",
+   "tried": "No two-legged-era Supercopa logo found anywhere on Wikimedia; the 2019 logo is used as a stand-in. The 2019-20/2020-21 assignment is also inferred from upload dates, not confirmed against match footage."
+  },
+  {
+   "competition": "La Liga",
+   "seasons": [
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008"
+   ],
+   "status": "low-res",
+   "tried": "LFP logo exists only as a 369x521 PNG (it.wikipedia, 2006). Commons 'Lfp-logo-vector.png' / 'La Liga LFP.png' not downloaded (upload.wikimedia 429). The vector alt (worldvectorlogo.com, not Wikimedia) is the same mark with muted colours."
+  },
+  {
+   "competition": "Champions League",
+   "seasons": [
+    "2012-2013 .. 2020-2021 vs 2021-2022"
+   ],
+   "status": "note",
+   "tried": "Variant boundaries (1997-2012 / 2012-2021 / 2021-) follow the fr.wikipedia logo gallery; the visual differences are subtle (colour/letterforms)."
+  },
+  {
+   "competition": "UEFA Super Cup",
+   "seasons": [
+    "2006-2007",
+    "2009-2010"
+   ],
+   "status": "uncertain",
+   "tried": "Logo file was uploaded in April 2011 from uefa.com archive; assumed also valid for 2006 and 2009 (fr gallery shows a different logo only for 2000-2004). Small raster 191x300."
+  },
+  {
+   "competition": "FIFA World Youth Championship",
+   "seasons": [
+    "2004-2005"
+   ],
+   "status": "low-res",
+   "tried": "Only a 130x96 GIF exists (en.wikipedia)."
+  },
+  {
+   "competition": "World Cup Qualifier",
+   "seasons": [
+    "all cycles"
+   ],
+   "status": "substituted",
+   "tried": "No CONMEBOL qualifier branding files on Wikimedia (Commons '2021 World Cup Eliminatorias.png' is a map). Each cycle uses its World Cup edition emblem."
+  },
+  {
+   "competition": "MLS Cup",
+   "seasons": [
+    "2024",
+    "2025"
+   ],
+   "status": "generic",
+   "tried": "No edition-specific 2024/2025 playoffs logos on Wikimedia; generic MLS Cup mark used."
+  },
+  {
+   "competition": "Campeones Cup",
+   "seasons": [
+    "2026"
+   ],
+   "status": "unverified",
+   "tried": "Only the 2018 launch logo is on Commons."
+  },
+  {
+   "team": "Argentina",
+   "status": "note",
+   "tried": "2-star and Dec-2022 3-star shirt crests come from old revisions of ar.wikipedia 'AFA_logo.svg' (en.wikipedia deleted its old non-free revisions). en history shows editors disputed the Dec 2022 star arrangement; the version kept as 'logo used in jersey kits' (128x222) is used."
+  }
+ ]
+}

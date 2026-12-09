@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PES 球衣 3D 预览</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #e6e6e6; font: 14px system-ui, "PingFang SC", sans-serif; }
+  #bar { position: fixed; top: 8px; left: 8px; display: flex; gap: 6px; flex-wrap: wrap; z-index: 2; align-items: center; }
+  #bar button, #bar select, #bar label { padding: 5px 10px; border-radius: 6px; border: 1px solid #9aa4b2; background: #fff; cursor: pointer; }
+  canvas { display: block; }
+</style>
+<script type="importmap">{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head><body>
+<div id="bar">
+  <button id="vf">正面</button><button id="vb">背面</button>
+  <select id="model"><option value="player">整套（球员体型）</option><option value="hanger">只看上衣（衣架）</option></select>
+  <select id="collar"></select><select id="tex"></select>
+  <label><input type="checkbox" id="ls"> 长袖</label><label><input type="checkbox" id="tuck"> 束进短裤</label>
+</div>
+<script type="module">
+/* Our own viewer for PES 2021-layout kit textures. One texture (shirt + shorts + socks, PES UV layout) on:
+   - "player": the full-kit body-shaped model (shirt / sleeves / shorts / socks / 13 collars as named objects in one OBJ)
+   - "hanger": shirt only + separate collar OBJs
+   Lighting: HDR environment (studio interior) + a soft key light; camera fov 20 like the reference look.
+   URL params: model, view=front|back, collar, tex, ls=1, tuck=1, n (normal strength), ui=0, bg */
+import * as THREE from "three";
+import { OBJLoader } from "three/addons/loaders/OBJLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { RGBELoader } from "three/addons/loaders/RGBELoader.js";
+
+const Q = new URLSearchParams(location.search);
+const M = "/assets/kits/pes/models/", T = "/assets/kits/pes/textures/";
+const TEXTURES = ["argentina_2026_away_messi10.png", "argentina_2026_away_jkits.webp", "blank_2021_kyle.webp"];
+// kits.json: kit id -> {tex, collar}; choosing a kit sets both
+fetch(T + "kits.json").then(r => r.json()).then(k => {
+  Object.entries(k).filter(([id]) => !id.startsWith("_")).forEach(([id, v]) => {
+    const o = new Option(id, v.tex); o.dataset.collar = v.collar; document.getElementById("tex").add(o); });
+});
+const st = { model: Q.get("model") || "player", collar: +(Q.get("collar") || 2), ls: Q.get("ls") === "1", tuck: Q.get("tuck") === "1" };
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.NeutralToneMapping ?? THREE.LinearToneMapping;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(Q.get("bg") || "#e6e6e6");
+new RGBELoader().load(M + "hdr/Industrial_Building_Interior.hdr", hdr => {
+  hdr.mapping = THREE.EquirectangularReflectionMapping; scene.environment = hdr; window.ENV = true; });
+const key = new THREE.DirectionalLight(0xffffff, 0.6); scene.add(key);
+const camera = new THREE.PerspectiveCamera(20, innerWidth / innerHeight, 1, 20000);
+const controls = new OrbitControls(camera, renderer.domElement); controls.enableDamping = true;
+
+const tl = new THREE.TextureLoader(), ol = new OBJLoader();
+const mat = new THREE.MeshStandardMaterial({ roughness: 0.9, metalness: 0, side: THREE.DoubleSide });
+const nScale = +(Q.get("n") ?? 0.6);
+const normals = {};
+function setNormal(file) {
+  if (!normals[file]) normals[file] = tl.load(M + file, n => { n.colorSpace = THREE.NoColorSpace; });
+  mat.normalMap = normals[file]; mat.normalScale.set(nScale, nScale); mat.needsUpdate = true;
+}
+function setTex(name) {
+  window.READY = false;
+  tl.load(name.startsWith("/") ? name : T + name, t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; mat.map = t; mat.needsUpdate = true; window.READY = true; });
+}
+
+let kit = null, sign = Q.get("view") === "back" ? -1 : 1;
+const cache = {};
+const load = url => cache[url] ?? (cache[url] = new Promise(res => ol.load(url, o => { o.traverse(c => { if (c.isMesh) c.material = mat; }); res(o); })));
+
+function frame() {
+  const box = new THREE.Box3().setFromObject(kit, true), c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3());
+  const half = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const dist = Math.max(s.y / (2 * half), s.x / (2 * half * camera.aspect)) * 1.12;
+  controls.target.copy(c); camera.position.set(c.x, c.y, c.z + sign * dist); key.position.set(sign * 300, 600, sign * 900); controls.update();
+}
+function applyParts() {      // player model: one OBJ, parts switched by object name
+  const cname = "Collar_" + String(st.collar).padStart(2, "0");
+  kit.children.forEach(o => {
+    const n = o.name;
+    if (n.startsWith("Collar_")) o.visible = n.startsWith(cname);
+    else if (n.startsWith("Shirt_Out")) o.visible = !st.tuck;
+    else if (n.startsWith("Shirt_In")) o.visible = st.tuck;
+    else if (n.startsWith("Shorts_With_Shirt_Out")) o.visible = !st.tuck;
+    else if (n.startsWith("Shorts_With_Shirt_In")) o.visible = st.tuck;
+    else if (n.startsWith("Sleeves_Short_MESH")) o.visible = !st.ls;
+    else if (n.startsWith("Sleeves_Long_mesh")) o.visible = st.ls;
+    else if (n.includes("Captain")) o.visible = false;
+    else o.visible = true;                                      // Shorts_Base, Socks
+  });
+}
+async function build() {
+  window.MODEL = false;
+  if (kit) scene.remove(kit);
+  if (st.model === "player") {
+    setNormal("player/normal.png");
+    kit = await load(M + "player/pes2021.obj"); applyParts();
+  } else {
+    setNormal("normal.png");
+    kit = new THREE.Group();
+    kit.add(await load(M + "shirt.obj")); kit.add(await load(M + `collar_${st.collar}.obj`));
+  }
+  scene.add(kit); frame(); window.MODEL = true;
+}
+const $ = id => document.getElementById(id);
+$("vf").onclick = () => { sign = 1; frame(); }; $("vb").onclick = () => { sign = -1; frame(); };
+for (let i = 1; i <= 13; i++) $("collar").add(new Option("领型 " + i, i));
+$("collar").value = st.collar; $("collar").onchange = e => { st.collar = +e.target.value; build(); };
+$("model").value = st.model; $("model").onchange = e => { st.model = e.target.value; build(); };
+$("ls").checked = st.ls; $("ls").onchange = e => { st.ls = e.target.checked; build(); };
+$("tuck").checked = st.tuck; $("tuck").onchange = e => { st.tuck = e.target.checked; build(); };
+TEXTURES.forEach(t => $("tex").add(new Option(t, t)));
+if (Q.get("tex")) { $("tex").add(new Option(Q.get("tex"), Q.get("tex"))); $("tex").value = Q.get("tex"); }
+$("tex").onchange = e => { setTex(e.target.value); const c = e.target.selectedOptions[0].dataset.collar;
+  if (c) { st.collar = +c; $("collar").value = c; build(); } }; setTex($("tex").value);
+if (Q.get("ui") === "0") $("bar").style.display = "none";
+addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+build();
+(function loop() { controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); })();
+</script></body></html>

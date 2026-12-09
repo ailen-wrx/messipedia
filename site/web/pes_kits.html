@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PES 球衣画廊</title>
+<style>
+:root { --bg:#f4f4f2; --card:#fff; --ink:#1d1d1f; --mute:#6b6b70; --line:#e2e2e0; --acc:#1f6fd1; --ok:#1a8a4a; --warn:#b5651d; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+header { position:sticky; top:0; z-index:5; background:rgba(244,244,242,.95); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);
+  padding:10px 16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+header h1 { font-size:17px; margin:0 12px 0 0; }
+header .f button { border:1px solid var(--line); background:#fff; border-radius:16px; padding:3px 12px; cursor:pointer; font:inherit; }
+header .f button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+header .stat { color:var(--mute); margin-left:auto; }
+main { padding:12px 16px 60px; max-width:1500px; margin:0 auto; }
+h2 { font-size:16px; margin:26px 0 8px; }
+.kit { background:var(--card); border:1px solid var(--line); border-radius:10px; margin:10px 0; padding:12px;
+  display:grid; grid-template-columns: 330px 160px minmax(220px,1fr) minmax(200px,1fr) minmax(200px,1fr); gap:14px; }
+.imgs { display:flex; gap:6px; }
+.imgs figure { margin:0; flex:1; text-align:center; }
+.imgs img { width:100%; aspect-ratio:1/2; object-fit:cover; background:#eee; border-radius:6px; cursor:zoom-in; display:block; }
+.imgs figcaption { font-size:12px; color:var(--mute); }
+.photos { display:flex; flex-direction:column; gap:6px; }
+.photos figure { margin:0; text-align:center; }
+.photos img, .photos .none { width:100%; aspect-ratio:4/3; object-fit:cover; object-position:50% 0; background:#fff; border:1px solid var(--line); border-radius:6px; cursor:zoom-in; display:block; }
+.photos .none { display:flex; align-items:center; justify-content:center; color:var(--mute); font-size:12px; cursor:default; }
+.photos figcaption { font-size:12px; color:var(--mute); }
+.photos .ctpl img { aspect-ratio:auto; object-fit:contain; }
+#collars { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-top:12px; }
+#collars summary { cursor:pointer; font-weight:600; }
+#collars .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; margin-top:10px; }
+#collars .c { border:1px solid var(--line); border-radius:8px; padding:6px; }
+#collars .c h4 { margin:0 0 4px; font-size:13px; }
+#collars .c .z { display:flex; gap:4px; }
+#collars .c .z img { width:50%; border-radius:4px; cursor:zoom-in; }
+#collars p { color:var(--mute); font-size:13px; margin:6px 0 0; }
+.info .title { font-size:16px; font-weight:600; }
+.info .id { font-family:ui-monospace, monospace; font-size:12px; color:var(--mute); }
+.info dl { display:grid; grid-template-columns:auto 1fr; gap:2px 10px; margin:8px 0 0; }
+.info dt { color:var(--mute); }
+.info dd { margin:0; }
+.info .src { font-size:12px; color:var(--mute); word-break:break-word; }
+.info a { color:var(--acc); }
+.col h3 { font-size:13px; margin:0 0 6px; color:var(--mute); font-weight:600; }
+.col textarea { width:100%; min-height:72px; font:inherit; border:1px solid var(--line); border-radius:6px; padding:6px; resize:vertical; }
+.csel { font:inherit; padding:1px 4px; border:1px solid var(--line); border-radius:5px; background:#fff; }
+.cstat { font-size:12px; margin-left:6px; color:var(--warn); }
+.cstat.ok { color:var(--ok); }
+.kit.busy .imgs img { opacity:.45; }
+.col button { margin-top:4px; border:0; background:var(--acc); color:#fff; border-radius:6px; padding:4px 14px; cursor:pointer; font:inherit; }
+.col .msg { font-size:12px; margin-left:8px; color:var(--ok); }
+.col ul { list-style:none; padding:0; margin:8px 0 0; }
+.col li { font-size:13px; border-left:3px solid var(--line); padding:2px 8px; margin:4px 0; white-space:pre-wrap; }
+.col li .at { color:var(--mute); font-size:11px; display:block; }
+.col li.done { border-color:var(--ok); }
+.col li .reply { color:var(--ok); display:block; }
+#zoom { position:fixed; inset:0; background:rgba(0,0,0,.8); display:none; align-items:center; justify-content:center; z-index:20; cursor:zoom-out; }
+#zoom img { max-width:95vw; max-height:95vh; background:#eee; }
+@media (max-width: 1100px) { .kit { grid-template-columns: 330px 160px 1fr; } }
+@media (max-width: 640px) { .kit { grid-template-columns: 1fr; } main { padding:8px 16px 40px; } }
+</style></head>
+<body>
+<header>
+  <h1>PES 球衣画廊</h1>
+  <div class="f" id="filters"></div>
+  <span class="stat" id="stat"></span>
+</header>
+<main><details id="collars"><summary>领型模版 1–13（测试贴图渲染）</summary>
+<p>贴图：色相随横坐标变化、明暗按 64px 分带，128px 网格标 &lt;列&gt;&lt;行&gt;（十六进制）；领口条区域（v ≥ 1840）另有白色细网格。可以看出每种领型用了贴图的哪一块、哪一面朝外。</p>
+<div class="grid" id="cgrid"></div></details>
+<div id="list">加载中…</div></main>
+<div id="zoom"><img alt=""></div>
+<script>
+const TEAM = { "argentina": "阿根廷国家队", "argentina-olympics": "阿根廷国奥队", "barcelona": "巴塞罗那", "psg": "巴黎圣日耳曼", "inter-miami": "国际迈阿密" };
+const TEAM_ORDER = ["barcelona", "psg", "inter-miami", "argentina", "argentina-olympics", "_unsorted"];
+TEAM._unsorted = "未分类 / 备选";
+const KIND = { home: "主场", away: "客场", third: "第三球衣", fourth: "第四球衣", farewell: "告别款", clasico: "国家德比特别款", anniversary: "50 周年纪念款" };
+const COLLAR = { 1: "圆领", 2: "V 领", 3: "翻领", 4: "Polo 领 + V", 5: "宽圆领", 6: "浅 V 领", 7: "低圆领", 8: "方领", 9: "缺口领", 10: "宽翻领", 11: "圆领 + 开衩", 12: "Polo 领（扣）", 13: "Polo 领（扣）" };
+// 阿根廷：按年份推断穿着时期 / 大赛（Claude 的推断，用户纠正）
+const ARG = {
+  2004: "2004–2005（2004 美洲杯、2006 世预赛前期）", 2006: "2006–2007（2006 德国世界杯）", 2008: "2008（北京奥运会）",
+  2010: "2010（南非世界杯）", 2011: "2011–2012（2011 阿根廷美洲杯）", 2014: "2014（巴西世界杯）", 2015: "2015（智利美洲杯）",
+  2016: "2016（百年美洲杯）", 2018: "2018（俄罗斯世界杯）", 2019: "2019（巴西美洲杯）", 2020: "2020–2021（2021 美洲杯）",
+  2022: "2022（卡塔尔世界杯）", 2023: "2023（世界杯夺冠后）", 2024: "2024（美国美洲杯）", 2026: "2026（美加墨世界杯）" };
+function infer(id, k) {
+  if (k && k.unsorted) return { team: "_unsorted", teamName: "未分类 / 备选贴图", season: id, seasonText: "未分类", kind: "", kindText: "" };
+  const [team, season, kind] = id.split("_");
+  let s;
+  if (/^\d{4}-\d{4}$/.test(season)) s = `${season.slice(0, 4)}-${season.slice(7)} 赛季`;
+  else if (team.startsWith("argentina")) s = ARG[+season] || season;
+  else s = `${season} 赛季`;
+  if (k && k.season_text) s = k.season_text;
+  return { team, teamName: TEAM[team] || team, season, seasonText: s, kind, kindText: KIND[kind] || kind };
+}
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let KITS = [], filt = "all", COLLARS = {};
+
+function notesHtml(notes, type) {
+  return notes.filter(n => (n.type || "season") === type).map(n =>
+    `<li class="${n.done ? "done" : ""}"><span class="at">${esc(n.at)}${n.done ? " · 已处理" : ""}</span>${esc(n.text)}` +
+    (n.reply ? `<span class="reply">↳ ${esc(n.reply)}</span>` : "") + "</li>").join("");
+}
+function card(k) {
+  const i = infer(k.id, k), q = `tex=${encodeURIComponent(k.tex)}&collar=${k.collar}`;
+  const img = v => k.renders[v] ? `<figure><img loading="lazy" src="${k.renders[v]}" alt="${v}"><figcaption>${v === "front" ? "正面" : "背面"}</figcaption></figure>`
+                                : `<figure><div style="aspect-ratio:1/2;background:#eee;border-radius:6px"></div><figcaption>未渲染</figcaption></figure>`;
+  const ph = (v, cap) => k.photos && k.photos[v] ? `<figure><img loading="lazy" src="${k.photos[v]}" alt="${v}"><figcaption>${cap}</figcaption></figure>`
+                                               : `<figure><div class="none">无实物照片</div></figure>`;
+  const col = (type, title, ph) => `<div class="col" data-type="${type}"><h3>${title}</h3>
+      <textarea placeholder="${ph}"></textarea><button>保存</button><span class="msg"></span>
+      <ul>${notesHtml(k.notes, type)}</ul></div>`;
+  return `<section class="kit" id="${k.id}" data-id="${k.id}">
+    <div class="imgs">${img("front")}${img("back")}</div>
+    <div class="photos">${ph("front", "实物正面（领口）")}${ph("back", "实物背面（领口）")}
+      ${COLLARS[k.collar] ? `<figure class="ctpl"><img loading="lazy" src="${COLLARS[k.collar]}" alt="collar"><figcaption>领型 ${k.collar} 模版</figcaption></figure>` : ""}</div>
+    <div class="info">
+      <div class="title">${k.unsorted ? "未分类：" + esc(k.guess) : `${esc(i.teamName)} · ${esc(i.seasonText)} · ${esc(i.kindText)}`}</div>
+      <div class="id">${esc(k.id)}</div>
+      <dl>
+        ${k.unsorted ? `<dt>推断</dt><dd>${esc(k.guess)}</dd>` : `<dt>球队</dt><dd>${esc(i.teamName)}</dd>
+        <dt>赛季</dt><dd>${esc(i.seasonText)}${k.season_text ? "（按你的纠正）" : ""}</dd>
+        <dt>款式</dt><dd>${esc(i.kindText)}</dd>`}
+        <dt>领型</dt><dd><select class="csel" title="改了立即保存，并在后台重新渲染这一款">${Array.from({length: 13}, (_, i) => i + 1).map(n =>
+            `<option value="${n}"${n === k.collar ? " selected" : ""}>${n} · ${esc(COLLAR[n])}</option>`).join("")}</select><span class="cstat"></span></dd>
+        <dt>贴图</dt><dd><a href="${k.tex_url}" target="_blank">${esc(k.tex)}</a>${(k.alt || []).length ? "（备选：" + k.alt.map(a => `<a href="/assets/kits/pes/textures/${encodeURIComponent(a)}" target="_blank">${esc(a)}</a>`).join("、") + "）" : ""}</dd>
+        <dt>3D</dt><dd><a href="/web/pes.html?${q}" target="_blank">在 3D 预览里打开</a></dd>
+      </dl>
+      <p class="src">依据 / 来源：${esc(k.source)}</p>
+    </div>
+    ${col("season", "赛季 / 款式纠正", "推断不对的地方，比如：这是 2016 主场，不是 2015")}
+    ${col("tweak", "微调建议", "贴图或渲染要改的地方，比如：队徽再小一点 / 领型换成 2")}
+  </section>`;
+}
+const card_html = k => card(k);   // top-level alias: the collar handler has a local variable named card
+function render() {
+  const list = KITS.filter(k => filt === "all" || infer(k.id, k).team === filt);
+  const groups = new Map();
+  for (const k of list) { const t = infer(k.id, k).team; if (!groups.has(t)) groups.set(t, []); groups.get(t).push(k); }
+  const html = [];
+  for (const t of [...groups.keys()].sort((a, b) => TEAM_ORDER.indexOf(a) - TEAM_ORDER.indexOf(b))) {
+    html.push(`<h2>${esc(TEAM[t] || t)}（${groups.get(t).length}）</h2>`);
+    const ko = { home: 0, away: 1, third: 2, fourth: 3, clasico: 4, anniversary: 5, farewell: 6 };
+    groups.get(t).sort((a, b) => { const x = infer(a.id, a), y = infer(b.id, b);
+      return x.season.localeCompare(y.season) || (ko[x.kind] ?? 9) - (ko[y.kind] ?? 9); }).forEach(k => html.push(card(k)));
+  }
+  document.getElementById("list").innerHTML = html.join("") || "没有球衣";
+  const open = KITS.reduce((n, k) => n + k.notes.filter(x => !x.done).length, 0);
+  document.getElementById("stat").textContent = `${KITS.length} 款 · 待处理意见 ${open} 条`;
+}
+function filters() {
+  const teams = TEAM_ORDER.filter(t => KITS.some(k => infer(k.id, k).team === t));
+  const el = document.getElementById("filters");
+  el.innerHTML = [["all", "全部"], ...teams.map(t => [t, TEAM[t]])].map(([v, n]) =>
+    `<button data-v="${v}" class="${v === filt ? "on" : ""}">${n}</button>`).join(" ");
+  el.onclick = e => { const v = e.target.dataset.v; if (!v) return; filt = v; filters(); render(); };
+}
+document.getElementById("list").addEventListener("click", async e => {
+  if (e.target.tagName === "IMG") { const z = document.getElementById("zoom"); z.querySelector("img").src = e.target.src; z.style.display = "flex"; return; }
+  if (e.target.tagName !== "BUTTON") return;
+  const col = e.target.closest(".col"), kid = e.target.closest(".kit").dataset.id, ta = col.querySelector("textarea"), msg = col.querySelector(".msg");
+  const text = ta.value.trim(); if (!text) return;
+  e.target.disabled = true; msg.textContent = "";
+  try {
+    const r = await fetch(`/api/pes-kits/${encodeURIComponent(kid)}/note`, { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ type: col.dataset.type, text }) });
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json(); KITS.find(k => k.id === kid).notes = j.notes;
+    col.querySelector("ul").innerHTML = notesHtml(j.notes, col.dataset.type); ta.value = ""; msg.textContent = "已保存";
+  } catch (err) { msg.style.color = "#c00"; msg.textContent = "保存失败 " + err.message; }
+  e.target.disabled = false;
+});
+document.getElementById("list").addEventListener("change", async e => {
+  if (!e.target.classList.contains("csel")) return;
+  const card = e.target.closest(".kit"), kid = card.dataset.id, n = +e.target.value, st = card.querySelector(".cstat");
+  st.className = "cstat"; st.textContent = "保存中…"; e.target.disabled = true;
+  try {
+    const r = await fetch(`/api/pes-kits/${encodeURIComponent(kid)}/collar`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ collar: n }) });
+    if (!r.ok) throw new Error(r.status);
+    KITS.find(k => k.id === kid).collar = n;
+    st.textContent = "已保存，渲染中…"; card.classList.add("busy");
+    const t0 = Date.now();
+    const poll = async () => {
+      const all = await fetch("/api/pes-kits").then(r => r.json()); const k = all.find(x => x.id === kid);
+      if (k && k.rendered_sig && k.rendered_sig.collar === n) {
+        Object.assign(KITS.find(x => x.id === kid), k);
+        const fresh = document.createElement("div"); fresh.innerHTML = card_html(k); const nc = fresh.firstElementChild;
+        card.replaceWith(nc); const s2 = nc.querySelector(".cstat"); s2.className = "cstat ok"; s2.textContent = `已换成领型 ${n}`;
+      } else if (Date.now() - t0 < 120000) setTimeout(poll, 2500);
+      else { st.textContent = "渲染超时，刷新页面看看"; card.classList.remove("busy"); e.target.disabled = false; }
+    };
+    setTimeout(poll, 4000);
+  } catch (err) { st.textContent = "保存失败 " + err.message; e.target.disabled = false; }
+});
+document.getElementById("zoom").onclick = e => e.currentTarget.style.display = "none";
+Promise.all([fetch("/api/pes-kits").then(r => r.json()), fetch("/api/pes-collars").then(r => r.json())]).then(([j, c]) => {
+  c.forEach(x => { if (x.renders.front_zoom) COLLARS[x.n] = x.renders.front_zoom; });
+  document.getElementById("cgrid").innerHTML = c.map(x => `<div class="c"><h4>领型 ${x.n} · ${esc(COLLAR[x.n] || "")}</h4>
+    <div class="z">${["front_zoom", "back_zoom"].map(v => x.renders[v] ? `<img loading="lazy" src="${x.renders[v]}" alt="">` : "").join("")}</div>
+    <div class="z" style="margin-top:4px">${["front", "back"].map(v => x.renders[v] ? `<img loading="lazy" src="${x.renders[v]}" alt="">` : "").join("")}</div></div>`).join("");
+  KITS = j; filters(); render(); if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); });
+document.getElementById("cgrid").addEventListener("click", e => { if (e.target.tagName === "IMG") { const z = document.getElementById("zoom"); z.querySelector("img").src = e.target.src; z.style.display = "flex"; } });
+</script>
+</body></html>

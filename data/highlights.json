@@ -1,0 +1,649 @@
+[
+ {
+  "id": "2005-07-02-nigeria-u20_fulltime",
+  "match_id": "2005-07-02-nigeria-u20",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "世青赛决赛终场 · 夺冠"
+ },
+ {
+  "id": "2008-08-23-nigeria-u23_assist_58",
+  "match_id": "2008-08-23-nigeria-u23",
+  "kind": "assist",
+  "minute": "58",
+  "desc_zh": "奥运会决赛 直塞迪马利亚挑射"
+ },
+ {
+  "id": "2008-08-23-nigeria-u23_fulltime",
+  "match_id": "2008-08-23-nigeria-u23",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "奥运会决赛终场 · 夺金"
+ },
+ {
+  "id": "2008-08-23-nigeria-u23_trophy",
+  "match_id": "2008-08-23-nigeria-u23",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "奥运会颁奖"
+ },
+ {
+  "id": "2009-05-06-chelsea_assist_90p3",
+  "match_id": "2009-05-06-chelsea",
+  "kind": "assist",
+  "minute": "90+3",
+  "desc_zh": "伊涅斯塔之吻"
+ },
+ {
+  "id": "2009-05-27-manchester-united_fulltime",
+  "match_id": "2009-05-27-manchester-united",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "欧冠决赛终场 · 夺冠"
+ },
+ {
+  "id": "2009-05-27-manchester-united_trophy",
+  "match_id": "2009-05-27-manchester-united",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "欧冠举杯"
+ },
+ {
+  "id": "2010-11-29-real-madrid_assist_55",
+  "match_id": "2010-11-29-real-madrid",
+  "kind": "assist",
+  "minute": "55",
+  "desc_zh": "直塞比利亚"
+ },
+ {
+  "id": "2010-11-29-real-madrid_assist_58",
+  "match_id": "2010-11-29-real-madrid",
+  "kind": "assist",
+  "minute": "58",
+  "desc_zh": "再次直塞比利亚"
+ },
+ {
+  "id": "2011-05-28-manchester-united_fulltime",
+  "match_id": "2011-05-28-manchester-united",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "欧冠决赛终场 · 夺冠"
+ },
+ {
+  "id": "2011-05-28-manchester-united_trophy",
+  "match_id": "2011-05-28-manchester-united",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "欧冠举杯"
+ },
+ {
+  "id": "2014-07-01-switzerland_assist_118",
+  "match_id": "2014-07-01-switzerland",
+  "kind": "assist",
+  "minute": "118",
+  "desc_zh": "118' 突破助攻迪马利亚"
+ },
+ {
+  "id": "2014-07-09-netherlands_shootout",
+  "match_id": "2014-07-09-netherlands",
+  "kind": "shootout",
+  "minute": null,
+  "desc_zh": "点球大战罚进 · 晋级决赛"
+ },
+ {
+  "id": "2015-06-06-juventus_assist_extra_68",
+  "match_id": "2015-06-06-juventus",
+  "kind": "assist_extra",
+  "minute": "68",
+  "desc_zh": "梅西远射被布冯扑出，苏亚雷斯补射破门"
+ },
+ {
+  "id": "2015-06-06-juventus_fulltime",
+  "match_id": "2015-06-06-juventus",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "欧冠决赛终场 · 夺冠"
+ },
+ {
+  "id": "2015-06-06-juventus_trophy",
+  "match_id": "2015-06-06-juventus",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "欧冠举杯"
+ },
+ {
+  "id": "2015-07-01-paraguay_assist_15",
+  "match_id": "2015-07-01-paraguay",
+  "kind": "assist",
+  "minute": "15",
+  "desc_zh": "助攻帽子戏法之一"
+ },
+ {
+  "id": "2015-07-01-paraguay_assist_27",
+  "match_id": "2015-07-01-paraguay",
+  "kind": "assist",
+  "minute": "27",
+  "desc_zh": "助攻帽子戏法之二"
+ },
+ {
+  "id": "2015-07-01-paraguay_assist_83",
+  "match_id": "2015-07-01-paraguay",
+  "kind": "assist",
+  "minute": "83",
+  "desc_zh": "助攻帽子戏法之三"
+ },
+ {
+  "id": "2016-02-14-celta-vigo_assist_81",
+  "match_id": "2016-02-14-celta-vigo",
+  "kind": "assist",
+  "minute": "81",
+  "desc_zh": "点球传给苏亚雷斯"
+ },
+ {
+  "id": "2016-06-21-usa_assist_03",
+  "match_id": "2016-06-21-usa",
+  "kind": "assist",
+  "minute": "03",
+  "desc_zh": "助攻拉维奇头球"
+ },
+ {
+  "id": "2021-07-03-ecuador_assist_40",
+  "match_id": "2021-07-03-ecuador",
+  "kind": "assist",
+  "minute": "40",
+  "desc_zh": "助攻德保罗"
+ },
+ {
+  "id": "2021-07-03-ecuador_assist_84",
+  "match_id": "2021-07-03-ecuador",
+  "kind": "assist",
+  "minute": "84",
+  "desc_zh": "助攻劳塔罗"
+ },
+ {
+  "id": "2021-07-07-colombia_assist_07",
+  "match_id": "2021-07-07-colombia",
+  "kind": "assist",
+  "minute": "07",
+  "desc_zh": "助攻劳塔罗"
+ },
+ {
+  "id": "2021-07-07-colombia_shootout",
+  "match_id": "2021-07-07-colombia",
+  "kind": "shootout",
+  "minute": null,
+  "desc_zh": "点球大战罚进 · 晋级决赛"
+ },
+ {
+  "id": "2021-07-10-brazil_fulltime",
+  "match_id": "2021-07-10-brazil",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "美洲杯决赛终场 · 夺冠"
+ },
+ {
+  "id": "2021-07-10-brazil_trophy",
+  "match_id": "2021-07-10-brazil",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "美洲杯举杯"
+ },
+ {
+  "id": "2022-06-01-italy_assist_28",
+  "match_id": "2022-06-01-italy",
+  "kind": "assist",
+  "minute": "28",
+  "desc_zh": "南美-欧洲冠军杯 突破助攻劳塔罗"
+ },
+ {
+  "id": "2022-06-01-italy_assist_90p4",
+  "match_id": "2022-06-01-italy",
+  "kind": "assist",
+  "minute": "90+4",
+  "desc_zh": "南美-欧洲冠军杯 助攻迪巴拉"
+ },
+ {
+  "id": "2022-06-01-italy_fulltime",
+  "match_id": "2022-06-01-italy",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "南美-欧洲冠军杯终场 · 夺冠"
+ },
+ {
+  "id": "2022-06-01-italy_trophy",
+  "match_id": "2022-06-01-italy",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "南美-欧洲冠军杯举杯"
+ },
+ {
+  "id": "2022-11-26-mexico_assist_87",
+  "match_id": "2022-11-26-mexico",
+  "kind": "assist",
+  "minute": "87",
+  "desc_zh": "助攻恩佐"
+ },
+ {
+  "id": "2022-12-09-netherlands_assist_35",
+  "match_id": "2022-12-09-netherlands",
+  "kind": "assist",
+  "minute": "35",
+  "desc_zh": "不看人直塞莫利纳"
+ },
+ {
+  "id": "2022-12-09-netherlands_shootout",
+  "match_id": "2022-12-09-netherlands",
+  "kind": "shootout",
+  "minute": null,
+  "desc_zh": "点球大战罚进 · 晋级半决赛"
+ },
+ {
+  "id": "2022-12-13-croatia_assist_69",
+  "match_id": "2022-12-13-croatia",
+  "kind": "assist",
+  "minute": "69",
+  "desc_zh": "晃过格瓦迪奥尔 助攻阿尔瓦雷斯"
+ },
+ {
+  "id": "2022-12-18-france_shootout",
+  "match_id": "2022-12-18-france",
+  "kind": "shootout",
+  "minute": null,
+  "desc_zh": "点球大战罚进 · 夺冠"
+ },
+ {
+  "id": "2022-12-18-france_award",
+  "match_id": "2022-12-18-france",
+  "kind": "award",
+  "minute": null,
+  "desc_zh": "世界杯金球奖领奖"
+ },
+ {
+  "id": "2022-12-18-france_trophy",
+  "match_id": "2022-12-18-france",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "世界杯举杯"
+ },
+ {
+  "id": "2023-08-19-nashville-sc_shootout",
+  "match_id": "2023-08-19-nashville-sc",
+  "kind": "shootout",
+  "minute": null,
+  "desc_zh": "点球大战罚进 · 夺冠"
+ },
+ {
+  "id": "2023-08-19-nashville-sc_trophy",
+  "match_id": "2023-08-19-nashville-sc",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "联赛杯举杯"
+ },
+ {
+  "id": "2024-05-04-new-york-red-bulls_assist_48",
+  "match_id": "2024-05-04-new-york-red-bulls",
+  "kind": "assist",
+  "minute": "48",
+  "desc_zh": "五助攻之一"
+ },
+ {
+  "id": "2024-05-04-new-york-red-bulls_assist_62",
+  "match_id": "2024-05-04-new-york-red-bulls",
+  "kind": "assist",
+  "minute": "62",
+  "desc_zh": "五助攻之二"
+ },
+ {
+  "id": "2024-05-04-new-york-red-bulls_assist_69",
+  "match_id": "2024-05-04-new-york-red-bulls",
+  "kind": "assist",
+  "minute": "69",
+  "desc_zh": "五助攻之三"
+ },
+ {
+  "id": "2024-05-04-new-york-red-bulls_assist_75",
+  "match_id": "2024-05-04-new-york-red-bulls",
+  "kind": "assist",
+  "minute": "75",
+  "desc_zh": "五助攻之四"
+ },
+ {
+  "id": "2024-05-04-new-york-red-bulls_assist_81",
+  "match_id": "2024-05-04-new-york-red-bulls",
+  "kind": "assist",
+  "minute": "81",
+  "desc_zh": "五助攻之五"
+ },
+ {
+  "id": "2024-06-20-canada_assist_88",
+  "match_id": "2024-06-20-canada",
+  "kind": "assist",
+  "minute": "88",
+  "desc_zh": "美洲杯揭幕战 助攻劳塔罗"
+ },
+ {
+  "id": "2024-07-15-colombia_fulltime",
+  "match_id": "2024-07-15-colombia",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "美洲杯决赛终场 · 夺冠"
+ },
+ {
+  "id": "2024-07-15-colombia_trophy",
+  "match_id": "2024-07-15-colombia",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "美洲杯举杯"
+ },
+ {
+  "id": "2024-10-19-new-england_trophy",
+  "match_id": "2024-10-19-new-england",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "MLS 常规赛冠军（支持者盾）举杯",
+  "honor": "inter-miami_supporters-shield_2024"
+ },
+ {
+  "id": "2025-11-23-fc-cincinnati_assist_57",
+  "match_id": "2025-11-23-fc-cincinnati",
+  "kind": "assist",
+  "minute": "57",
+  "desc_zh": "助攻西尔韦蒂"
+ },
+ {
+  "id": "2025-11-23-fc-cincinnati_assist_62",
+  "match_id": "2025-11-23-fc-cincinnati",
+  "kind": "assist",
+  "minute": "62",
+  "desc_zh": "助攻阿连德"
+ },
+ {
+  "id": "2025-11-23-fc-cincinnati_assist_74",
+  "match_id": "2025-11-23-fc-cincinnati",
+  "kind": "assist",
+  "minute": "74",
+  "desc_zh": "再次助攻阿连德"
+ },
+ {
+  "id": "2025-12-06-vancouver_assist_71",
+  "match_id": "2025-12-06-vancouver",
+  "kind": "assist",
+  "minute": "71",
+  "desc_zh": "MLS 杯决赛 助攻德保罗"
+ },
+ {
+  "id": "2025-12-06-vancouver_assist_90p6",
+  "match_id": "2025-12-06-vancouver",
+  "kind": "assist",
+  "minute": "90+6",
+  "desc_zh": "MLS 杯决赛 助攻阿连德"
+ },
+ {
+  "id": "2025-12-06-vancouver_fulltime",
+  "match_id": "2025-12-06-vancouver",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "MLS 杯决赛终场 · 夺冠"
+ },
+ {
+  "id": "2025-12-06-vancouver_trophy",
+  "match_id": "2025-12-06-vancouver",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "MLS 杯举杯"
+ },
+ {
+  "id": "2026-07-03-cape-verde_forced_og",
+  "match_id": "2026-07-03-cape-verde",
+  "kind": "forced_og",
+  "minute": "111",
+  "desc_zh": "制造绝杀乌龙",
+  "score_before": "2-2"
+ },
+ {
+  "id": "2026-07-07-egypt_assist_79",
+  "match_id": "2026-07-07-egypt",
+  "kind": "assist",
+  "minute": "79",
+  "desc_zh": "助攻罗梅罗"
+ },
+ {
+  "id": "2026-07-15-england_assist_85",
+  "match_id": "2026-07-15-england",
+  "kind": "assist",
+  "minute": "85",
+  "desc_zh": "助攻恩佐 扳平"
+ },
+ {
+  "id": "2026-07-15-england_assist_90p2",
+  "match_id": "2026-07-15-england",
+  "kind": "assist",
+  "minute": "90+2",
+  "desc_zh": "助攻劳塔罗 逆转"
+ },
+ {
+  "id": "2026-09-16-cruz-azul_fulltime",
+  "match_id": "2026-09-16-cruz-azul",
+  "kind": "fulltime",
+  "minute": null,
+  "desc_zh": "冠军杯决赛终场 · 夺冠"
+ },
+ {
+  "id": "2026-09-16-cruz-azul_trophy",
+  "match_id": "2026-09-16-cruz-azul",
+  "kind": "trophy",
+  "minute": null,
+  "desc_zh": "冠军杯举杯"
+ },
+ {
+  "id": "2014-07-13-germany_award",
+  "match_id": "2014-07-13-germany",
+  "kind": "award",
+  "minute": null,
+  "desc_zh": "世界杯金球奖领奖",
+  "honor": "individual_world-cup-golden-ball_2014"
+ },
+ {
+  "id": "2023-08-23-fc-cincinnati_assist_68",
+  "match_id": "2023-08-23-fc-cincinnati",
+  "kind": "assist",
+  "minute": "68",
+  "desc_zh": "任意球助攻坎帕纳头球扳回一球"
+ },
+ {
+  "id": "2023-08-23-fc-cincinnati_assist_90p7",
+  "match_id": "2023-08-23-fc-cincinnati",
+  "kind": "assist",
+  "minute": "90+7",
+  "desc_zh": "补时第 7 分钟传中助攻坎帕纳头球绝平"
+ },
+ {
+  "id": "2022-08-21-lille_assist_01",
+  "match_id": "2022-08-21-lille",
+  "kind": "assist",
+  "minute": "1",
+  "desc_zh": "开场 8 秒长传助攻姆巴佩破门"
+ },
+ {
+  "id": "2018-06-30-france_assist_48",
+  "match_id": "2018-06-30-france",
+  "kind": "assist",
+  "minute": "48",
+  "desc_zh": "射门被梅尔卡多挡进"
+ },
+ {
+  "id": "2018-06-30-france_assist_90p3",
+  "match_id": "2018-06-30-france",
+  "kind": "assist",
+  "minute": "90+3",
+  "desc_zh": "传中助攻阿圭罗头球"
+ },
+ {
+  "id": "2010-06-27-mexico_assist_26",
+  "match_id": "2010-06-27-mexico",
+  "kind": "assist",
+  "minute": "26",
+  "desc_zh": "挑传助攻特维斯头球破门"
+ },
+ {
+  "id": "2005-11-02-panathinaikos_assist_65",
+  "match_id": "2005-11-02-panathinaikos",
+  "kind": "assist",
+  "minute": "65",
+  "desc_zh": "职业生涯第一次助攻"
+ },
+ {
+  "id": "2005-11-19-real-madrid_assist_15",
+  "match_id": "2005-11-19-real-madrid",
+  "kind": "assist",
+  "minute": "15",
+  "desc_zh": "伯纳乌助攻埃托奥首开纪录"
+ },
+ {
+  "id": "2006-06-16-serbia_assist_78",
+  "match_id": "2006-06-16-serbia",
+  "kind": "assist",
+  "minute": "78",
+  "desc_zh": "世界杯第一次助攻"
+ },
+ {
+  "id": "2008-08-16-netherlands-u23_assist_105",
+  "match_id": "2008-08-16-netherlands-u23",
+  "kind": "assist",
+  "minute": "105",
+  "desc_zh": "加时助攻迪马利亚绝杀"
+ },
+ {
+  "id": "2009-04-08-bayern-munich_assist_12",
+  "match_id": "2009-04-08-bayern-munich",
+  "kind": "assist",
+  "minute": "12",
+  "desc_zh": "助攻埃托奥"
+ },
+ {
+  "id": "2009-05-02-real-madrid_assist_18",
+  "match_id": "2009-05-02-real-madrid",
+  "kind": "assist",
+  "minute": "18",
+  "desc_zh": "伯纳乌 6-2 助攻亨利"
+ },
+ {
+  "id": "2009-05-13-athletic-bilbao_assist_58",
+  "match_id": "2009-05-13-athletic-bilbao",
+  "kind": "assist",
+  "minute": "58",
+  "desc_zh": "第一次决赛助攻"
+ },
+ {
+  "id": "2009-08-28-shakhtar-donetsk_assist_115",
+  "match_id": "2009-08-28-shakhtar-donetsk",
+  "kind": "assist",
+  "minute": "115",
+  "desc_zh": "加时助攻佩德罗绝杀"
+ },
+ {
+  "id": "2011-07-16-uruguay_assist_18",
+  "match_id": "2011-07-16-uruguay",
+  "kind": "assist",
+  "minute": "18",
+  "desc_zh": "助攻Gonzalo Higuain"
+ },
+ {
+  "id": "2011-08-17-real-madrid_assist_15",
+  "match_id": "2011-08-17-real-madrid",
+  "kind": "assist",
+  "minute": "15",
+  "desc_zh": "助攻Andrés Iniesta"
+ },
+ {
+  "id": "2011-12-10-real-madrid_assist_30",
+  "match_id": "2011-12-10-real-madrid",
+  "kind": "assist",
+  "minute": "30",
+  "desc_zh": "助攻Alexis Sánchez"
+ },
+ {
+  "id": "2012-01-18-real-madrid_assist_77",
+  "match_id": "2012-01-18-real-madrid",
+  "kind": "assist",
+  "minute": "77",
+  "desc_zh": "助攻Éric Abidal"
+ },
+ {
+  "id": "2014-03-23-real-madrid_assist_07",
+  "match_id": "2014-03-23-real-madrid",
+  "kind": "assist",
+  "minute": "7",
+  "desc_zh": "助攻Andrés Iniesta"
+ },
+ {
+  "id": "2015-03-22-real-madrid_assist_19",
+  "match_id": "2015-03-22-real-madrid",
+  "kind": "assist",
+  "minute": "19",
+  "desc_zh": "助攻Jérémy Mathieu"
+ },
+ {
+  "id": "2016-05-22-sevilla_assist_97",
+  "match_id": "2016-05-22-sevilla",
+  "kind": "assist",
+  "minute": "97",
+  "desc_zh": "助攻Jordi Alba"
+ },
+ {
+  "id": "2016-05-22-sevilla_assist_120p2",
+  "match_id": "2016-05-22-sevilla",
+  "kind": "assist",
+  "minute": "120+2",
+  "desc_zh": "助攻Neymar"
+ },
+ {
+  "id": "2016-06-21-usa_assist_86",
+  "match_id": "2016-06-21-usa",
+  "kind": "assist",
+  "minute": "86",
+  "desc_zh": "助攻Gonzalo Higuain"
+ },
+ {
+  "id": "2017-12-23-real-madrid_assist_90p3",
+  "match_id": "2017-12-23-real-madrid",
+  "kind": "assist",
+  "minute": "90+3",
+  "desc_zh": "补时助攻阿莱克斯·比达尔（掉了一只鞋）"
+ },
+ {
+  "id": "2018-04-21-sevilla_assist_40",
+  "match_id": "2018-04-21-sevilla",
+  "kind": "assist",
+  "minute": "40",
+  "desc_zh": "助攻Luis Suárez"
+ },
+ {
+  "id": "2018-04-21-sevilla_assist_52",
+  "match_id": "2018-04-21-sevilla",
+  "kind": "assist",
+  "minute": "52",
+  "desc_zh": "助攻Andrés Iniesta"
+ },
+ {
+  "id": "2019-07-06-chile_assist_12",
+  "match_id": "2019-07-06-chile",
+  "kind": "assist",
+  "minute": "12",
+  "desc_zh": "助攻Sergio Agüero"
+ },
+ {
+  "id": "2020-07-19-alaves_assist_24",
+  "match_id": "2020-07-19-alaves",
+  "kind": "assist",
+  "minute": "24",
+  "desc_zh": "赛季第 21 次助攻，创西甲单季助攻纪录"
+ },
+ {
+  "id": "2020-10-28-juventus_assist_14",
+  "match_id": "2020-10-28-juventus",
+  "kind": "assist",
+  "minute": "14",
+  "desc_zh": "生涯第 300 次助攻"
+ }
+]

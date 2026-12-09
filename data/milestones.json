@@ -1,0 +1,645 @@
+{
+ "_about": "手选里程碑（2026-12-06 第一版，Claude 按数据备注核对后写的；用户可改）。goal=事件 id，match=比赛 id；cat: goal 经典进球 / show 个人表演 / final 冠军争夺战 / mark 里程碑。帽子戏法、决赛、整百进球、各队首球由 site/app.py 自动生成，这里同一键同一类的条目会覆盖自动条目。title_en / desc_en 是英文模式下显示的文字。",
+ "items": [
+  {
+   "goal": "2007-04-18-getafe_goal_29",
+   "cat": "goal",
+   "title": "连过五人",
+   "desc": "国王杯半决赛首回合，他从中场右路启动，一路连过五人破门。",
+   "title_en": "The run past five",
+   "desc_en": "Copa del Rey semi-final, first leg. Picking the ball up on the right of midfield, he slips past five players and scores.",
+   "title_es": "Cinco rivales en el camino",
+   "desc_es": "Ida de las semifinales de la Copa del Rey: arranca por derecha desde mitad de cancha, se saca de encima a cinco rivales y define."
+  },
+  {
+   "goal": "2007-06-09-espanyol_goal_43",
+   "cat": "goal",
+   "title": "“上帝之手”",
+   "desc": "对西班牙人，他用手把球打进，进球有效。",
+   "title_en": "The 'Hand of God'",
+   "desc_en": "Against Espanyol he bundles the ball in with his hand – and the goal stands.",
+   "title_es": "La «mano de Dios»",
+   "desc_es": "Ante el Espanyol la empuja con la mano y el gol vale."
+  },
+  {
+   "goal": "2009-05-27-manchester-united_goal_70",
+   "cat": "goal",
+   "title": "罗马的头球",
+   "desc": "欧冠决赛，接哈维传中头球吊进，2–0 锁定胜局。",
+   "title_en": "The header in Rome",
+   "desc_en": "Champions League final: he loops a header in from Xavi's cross to seal a 2–0 win.",
+   "title_es": "El cabezazo de Roma",
+   "desc_es": "Final de la Liga de Campeones: cabezazo bombeado a centro de Xavi para el 2–0 que liquida el partido."
+  },
+  {
+   "goal": "2009-12-19-estudiantes_goal_110",
+   "cat": "goal",
+   "title": "胸口撞进的冠军",
+   "desc": "世俱杯决赛加时，阿尔维斯传中，他用胸口把球撞进，巴萨六冠王就此达成。",
+   "title_en": "The winner off his chest",
+   "desc_en": "Club World Cup final, extra time: Dani Alves crosses, he bundles it in with his chest, and Barcelona have the sextuple.",
+   "title_es": "Un gol de pecho",
+   "desc_es": "Final del Mundial de Clubes, en la prórroga: centro de Dani Alves, la empuja con el pecho y el Barcelona completa el sextete."
+  },
+  {
+   "goal": "2011-04-27-real-madrid_goal_87",
+   "cat": "goal",
+   "title": "伯纳乌单骑闯关",
+   "desc": "欧冠半决赛首回合，接布斯克茨回做，连过数人后右脚推射得手。",
+   "title_en": "Solo at the Bernabéu",
+   "desc_en": "Champions League semi-final, first leg: Busquets lays it off, he weaves past several defenders and slides it home with his right foot.",
+   "title_es": "La corrida del Bernabéu",
+   "desc_es": "Ida de las semifinales de la Liga de Campeones: tras la descarga de Busquets, deja atrás a varios defensores y define de derecha."
+  },
+  {
+   "goal": "2011-05-28-manchester-united_goal_54",
+   "cat": "goal",
+   "title": "温布利的远射",
+   "desc": "欧冠决赛，他在禁区外左脚低射破门，巴萨 2–1 领先。",
+   "title_en": "The Wembley strike",
+   "desc_en": "Champions League final: a low left-footed drive from outside the box puts Barcelona 2–1 ahead.",
+   "title_es": "El zurdazo de Wembley",
+   "desc_es": "Final de la Liga de Campeones: zurdazo rasante desde afuera del área para el 2–1 del Barcelona."
+  },
+  {
+   "goal": "2015-05-06-bayern-munich_goal_80",
+   "cat": "goal",
+   "title": "晃倒博阿滕，挑过诺伊尔",
+   "desc": "欧冠半决赛首回合，三分钟内他再入一球：晃倒博阿滕后右脚挑射越过诺伊尔。",
+   "title_en": "Boateng floored, Neuer chipped",
+   "desc_en": "Champions League semi-final, first leg: his second goal in three minutes. He sends Boateng to the turf and lifts a right-footed chip over Neuer.",
+   "title_es": "Boateng al piso, vaselina a Neuer",
+   "desc_es": "Ida de las semifinales de la Liga de Campeones: su segundo gol en tres minutos. Tira al piso a Boateng y la pica por encima de Neuer con la derecha."
+  },
+  {
+   "goal": "2015-05-30-athletic-bilbao_goal_20",
+   "cat": "goal",
+   "title": "国王杯决赛的边路奔袭",
+   "desc": "从右路边线启动，连过数人，近角破门。",
+   "title_en": "The Copa final slalom",
+   "desc_en": "Copa del Rey final: starting from the right touchline, he goes past several defenders and beats the keeper at his near post.",
+   "title_es": "La corrida de la final de Copa",
+   "desc_es": "Final de la Copa del Rey: arranca pegado a la raya por derecha, deja en el camino a varios defensores y la clava en el primer palo."
+  },
+  {
+   "goal": "2017-04-23-real-madrid_goal_90p2",
+   "cat": "goal",
+   "title": "伯纳乌读秒绝杀",
+   "desc": "补时第 92 分钟绝杀皇马，恰好是他的巴萨第 500 球。",
+   "title_en": "Last gasp at the Bernabéu",
+   "desc_en": "A 92nd-minute winner against Real Madrid – and his 500th goal for Barcelona.",
+   "title_es": "Agónico en el Bernabéu",
+   "desc_es": "Gol del triunfo ante el Real Madrid en el minuto 92, el 500 con la camiseta del Barcelona."
+  },
+  {
+   "goal": "2018-06-26-nigeria_goal_14",
+   "cat": "goal",
+   "title": "圣彼得堡的停球抽射",
+   "desc": "世界杯小组赛生死战，他用大腿卸下巴内加的长传，右脚抽射破门。",
+   "title_en": "Touch and finish in St Petersburg",
+   "desc_en": "A World Cup group game Argentina had to win: he kills Banega's long ball on his thigh and finishes with his right foot.",
+   "title_es": "Control y gol en San Petersburgo",
+   "desc_es": "Partido de grupo del Mundial, a todo o nada: baja con el muslo el pelotazo de Banega y define de derecha."
+  },
+  {
+   "goal": "2019-03-17-real-betis_goal_85",
+   "cat": "goal",
+   "title": "让贝蒂斯球迷起立的吊射",
+   "desc": "帽子戏法的第三球，禁区边缘左脚吊射，贝蒂斯主场球迷起立为他鼓掌。",
+   "title_en": "The chip the Betis fans stood for",
+   "desc_en": "The third of his hat-trick: a left-footed chip from the edge of the box that brought the Betis crowd to its feet to applaud.",
+   "title_es": "La vaselina que aplaudió el Betis",
+   "desc_es": "El tercero de su hat-trick: vaselina de zurda desde la puerta del área, y la hinchada del Betis lo aplaudió de pie."
+  },
+  {
+   "goal": "2019-05-01-liverpool_goal_82",
+   "cat": "goal",
+   "title": "任意球破利物浦",
+   "desc": "欧冠半决赛首回合，远距离任意球直挂死角，这是他的巴萨第 600 球。",
+   "title_en": "The free kick against Liverpool",
+   "desc_en": "Champions League semi-final, first leg: a long-range free kick into the top corner, his 600th goal for Barcelona.",
+   "title_es": "El tiro libre al Liverpool",
+   "desc_es": "Ida de las semifinales de la Liga de Campeones: tiro libre de larga distancia al ángulo, su gol 600 con el Barcelona."
+  },
+  {
+   "goal": "2014-06-21-iran_goal_90p1",
+   "cat": "goal",
+   "title": "补时绝杀伊朗",
+   "desc": "世界杯小组赛，第 91 分钟禁区外左脚弧线球破门，1–0 取胜。",
+   "title_en": "Late, late against Iran",
+   "desc_en": "World Cup group stage: a curling left-footer from outside the box in the 91st minute wins it 1–0.",
+   "title_es": "Sobre la hora ante Irán",
+   "desc_es": "Fase de grupos del Mundial: en el minuto 91, zurdazo con rosca desde afuera del área para el 1–0."
+  },
+  {
+   "goal": "2022-11-26-mexico_goal_64",
+   "cat": "goal",
+   "title": "远射破墨西哥",
+   "desc": "世界杯小组赛第二轮，首战失利后的生死战，他禁区外左脚低射打破僵局。",
+   "title_en": "The strike against Mexico",
+   "desc_en": "Second World Cup group game, a must-win after the opening defeat: a low left-footer from outside the box breaks the deadlock.",
+   "title_es": "El zurdazo a México",
+   "desc_es": "Segunda fecha del grupo en el Mundial, con la obligación de ganar tras la derrota del debut: zurdazo rasante desde afuera del área para romper el cero."
+  },
+  {
+   "goal": "2023-07-21-cruz-azul_goal_90p4",
+   "cat": "goal",
+   "title": "迈阿密首秀任意球绝杀",
+   "desc": "北美联杯小组赛替补登场，补时阶段任意球绝杀，这是他在迈阿密国际的第一个进球。",
+   "title_en": "A debut free-kick winner",
+   "desc_en": "Leagues Cup group stage: on as a substitute, he wins it with a stoppage-time free kick – his first goal for Inter Miami.",
+   "title_es": "Debut con tiro libre ganador",
+   "desc_es": "Fase de grupos de la Leagues Cup: entra desde el banco y lo gana con un tiro libre en el descuento. Su primer gol con el Inter Miami."
+  },
+  {
+   "goal": "2006-06-16-serbia_goal_88",
+   "cat": "mark",
+   "title": "世界杯首球",
+   "desc": "18 岁 357 天，成为阿根廷队史世界杯最年轻的进球者。",
+   "title_en": "First World Cup goal",
+   "desc_en": "At 18 years and 357 days, he becomes Argentina's youngest-ever World Cup scorer.",
+   "title_es": "Primer gol mundialista",
+   "desc_es": "Con 18 años y 357 días, se convierte en el goleador más joven de Argentina en un Mundial."
+  },
+  {
+   "match": "2012-03-20-granada",
+   "cat": "mark",
+   "title": "巴萨队史射手王",
+   "desc": "对格拉纳达上演帽子戏法，总进球超过塞萨尔的 232 球。",
+   "title_en": "Barcelona's record scorer",
+   "desc_en": "A hat-trick against Granada takes him past César's 232 goals.",
+   "title_es": "Máximo goleador histórico del Barcelona",
+   "desc_es": "Con un hat-trick al Granada deja atrás los 232 goles de César."
+  },
+  {
+   "goal": "2012-12-09-real-betis_goal_25",
+   "cat": "mark",
+   "title": "年度第 86 球，超越盖德·穆勒",
+   "desc": "打破盖德·穆勒保持的自然年 85 球纪录。",
+   "title_en": "Goal 86: past Gerd Müller",
+   "desc_en": "Number 86 for the year breaks Gerd Müller's calendar-year record of 85.",
+   "title_es": "Gol 86 del año: supera a Gerd Müller",
+   "desc_es": "Rompe el récord de Gerd Müller, que había marcado 85 en un año calendario."
+  },
+  {
+   "goal": "2012-12-22-real-valladolid_goal_59",
+   "cat": "mark",
+   "title": "2012 年第 91 球",
+   "desc": "2012 年的最后一球，自然年 91 球的纪录定格于此。",
+   "title_en": "Ninety-one in 2012",
+   "desc_en": "His last goal of 2012 sets the calendar-year record at 91.",
+   "title_es": "91 goles en 2012",
+   "desc_es": "Su último gol de 2012 deja el récord de un año calendario en 91."
+  },
+  {
+   "goal": "2014-11-22-sevilla_goal_73",
+   "cat": "mark",
+   "title": "西甲历史射手王",
+   "desc": "西甲第 252 球，打破萨拉 251 球的纪录。",
+   "title_en": "La Liga's record scorer",
+   "desc_en": "His 252nd La Liga goal breaks Telmo Zarra's record of 251.",
+   "title_es": "Máximo goleador histórico de LaLiga",
+   "desc_es": "Su gol 252 en LaLiga rompe el récord de Telmo Zarra, que tenía 251."
+  },
+  {
+   "goal": "2014-11-25-apoel_goal_38",
+   "cat": "mark",
+   "title": "欧冠历史射手王",
+   "desc": "欧冠第 72 球，超越劳尔的 71 球。",
+   "title_en": "Champions League record scorer",
+   "desc_en": "His 72nd Champions League goal takes him past Raúl's 71.",
+   "title_es": "Máximo goleador histórico de la Liga de Campeones",
+   "desc_es": "Su gol 72 en la Liga de Campeones deja atrás los 71 de Raúl."
+  },
+  {
+   "goal": "2016-06-21-usa_goal_32",
+   "cat": "mark",
+   "title": "阿根廷队史射手王",
+   "desc": "美洲杯半决赛打进任意球，以国家队第 55 球超越巴蒂斯图塔。",
+   "title_en": "Argentina's record scorer",
+   "desc_en": "A free kick in the Copa America semi-final is his 55th goal for Argentina, one more than Batistuta.",
+   "title_es": "Máximo goleador de la Selección",
+   "desc_es": "Tiro libre en la semifinal de la Copa América: su gol 55 con Argentina, uno más que Batistuta."
+  },
+  {
+   "goal": "2020-12-22-real-valladolid_goal_65",
+   "cat": "mark",
+   "title": "单一俱乐部进球纪录",
+   "desc": "巴萨第 644 球，超越贝利为桑托斯打进的 643 球。",
+   "title_en": "Most goals for one club",
+   "desc_en": "Goal 644 for Barcelona takes him past Pelé's 643 for Santos.",
+   "title_es": "Más goles con un mismo club",
+   "desc_es": "Su gol 644 con el Barcelona supera los 643 de Pelé con el Santos."
+  },
+  {
+   "match": "2021-09-10-bolivia",
+   "cat": "mark",
+   "title": "南美国家队射手王",
+   "desc": "对玻利维亚上演帽子戏法，国家队进球来到 79 个，超越贝利的 77 球。",
+   "title_en": "South America's top international scorer",
+   "desc_en": "A hat-trick against Bolivia takes him to 79 goals for Argentina, past Pelé's 77.",
+   "title_es": "Máximo goleador sudamericano de selecciones",
+   "desc_es": "Hat-trick a Bolivia para llegar a 79 goles con Argentina y superar los 77 de Pelé."
+  },
+  {
+   "goal": "2022-12-03-australia_goal_35",
+   "cat": "mark",
+   "title": "生涯第 1000 场",
+   "desc": "世界杯 1/8 决赛，他用进球庆祝职业生涯第 1000 场比赛。",
+   "title_en": "Game 1,000",
+   "desc_en": "World Cup round of 16: he marks the 1,000th match of his career with a goal.",
+   "title_es": "Partido 1000",
+   "desc_es": "Octavos de final del Mundial: festeja con gol el partido 1000 de su carrera."
+  },
+  {
+   "goal": "2022-12-18-france_goal_23",
+   "cat": "mark",
+   "title": "一届世界杯轮轮进球",
+   "desc": "决赛点球破门，成为首位在同一届世界杯小组赛、1/8 决赛、1/4 决赛、半决赛和决赛都有进球的球员。",
+   "title_en": "Scoring in every round",
+   "desc_en": "His penalty in the final makes him the first player to score in the group stage, round of 16, quarter-final, semi-final and final of the same World Cup.",
+   "title_es": "Gol en cada ronda del Mundial",
+   "desc_es": "Con el penal en la final se convierte en el primer jugador que marca en fase de grupos, octavos, cuartos, semifinal y final de un mismo Mundial."
+  },
+  {
+   "match": "2007-03-10-real-madrid",
+   "cat": "show",
+   "title": "国家德比帽子戏法",
+   "desc": "19 岁的他三次扳平比分，补时阶段完成生涯首个帽子戏法，3–3。",
+   "title_en": "A Clásico hat-trick",
+   "desc_en": "At 19, he pulls Barcelona level three times, completing the first hat-trick of his career in stoppage time. 3–3.",
+   "title_es": "Hat-trick en el Clásico",
+   "desc_es": "Con 19 años, iguala tres veces el partido y completa en el descuento el primer hat-trick de su carrera. 3–3."
+  },
+  {
+   "match": "2009-05-02-real-madrid",
+   "cat": "show",
+   "title": "伯纳乌 2–6",
+   "desc": "司职伪九号，梅开二度并送出一次助攻。",
+   "title_en": "2–6 at the Bernabéu",
+   "desc_en": "Deployed as a false nine, he scores twice and sets up another.",
+   "title_es": "2–6 en el Bernabéu",
+   "desc_es": "Como falso nueve, marca dos goles y da una asistencia."
+  },
+  {
+   "match": "2010-04-06-arsenal",
+   "cat": "show",
+   "title": "对阿森纳独中四元",
+   "desc": "欧冠 1/4 决赛次回合，这也是他的首个欧冠帽子戏法。",
+   "title_en": "Four past Arsenal",
+   "desc_en": "Champions League quarter-final, second leg: his first Champions League hat-trick.",
+   "title_es": "Póker al Arsenal",
+   "desc_es": "Vuelta de los cuartos de final de la Liga de Campeones: su primer hat-trick en el torneo."
+  },
+  {
+   "match": "2012-03-07-bayer-leverkusen",
+   "cat": "show",
+   "title": "欧冠单场五球",
+   "desc": "五球攻破勒沃库森，追平欧冠单场进球纪录。",
+   "title_en": "Five in one Champions League night",
+   "desc_en": "Five goals against Bayer Leverkusen equal the Champions League record for a single match.",
+   "title_es": "Cinco goles en una noche de Liga de Campeones",
+   "desc_es": "Le hace cinco al Bayer Leverkusen e iguala el récord de goles en un partido de la Liga de Campeones."
+  },
+  {
+   "match": "2017-10-11-ecuador",
+   "cat": "show",
+   "title": "基多帽子戏法",
+   "desc": "世预赛末轮客场对厄瓜多尔，开场即落后，他独中三元，把阿根廷送进世界杯。",
+   "title_en": "The Quito hat-trick",
+   "desc_en": "Last World Cup qualifier, away to Ecuador: Argentina fall behind early, and his hat-trick sends them to the World Cup.",
+   "title_es": "El hat-trick de Quito",
+   "desc_es": "Última fecha de las Eliminatorias, de visitante ante Ecuador: Argentina arranca perdiendo y él, con tres goles, la mete en el Mundial."
+  },
+  {
+   "match": "2026-10-06-benin",
+   "cat": "mark",
+   "title": "告别阿根廷队",
+   "desc": "纪念碑球场 3–0 贝宁，一球两助攻，这是他代表阿根廷的最后一战。国家队生涯定格在 126 球、67 次助攻。",
+   "title_en": "Farewell to Argentina",
+   "desc_en": "A goal and two assists in a 3–0 win over Benin at the Monumental, his final game for his country. He signs off with 126 goals and 67 assists for Argentina.",
+   "title_es": "La despedida de la Selección",
+   "desc_es": "Gol y dos asistencias en el 3–0 a Benín en el Monumental, su último partido con Argentina. Se despide de la Selección con 126 goles y 67 asistencias."
+  },
+  {
+   "match": "2010-11-29-real-madrid",
+   "cat": "show",
+   "title": "5–0 国家德比，三分钟两次直塞",
+   "desc": "诺坎普 5–0 大胜皇马，他在第 55、58 分钟两次直塞助比利亚破门。",
+   "title_en": "5–0: two through balls in three minutes",
+   "desc_en": "Barcelona thrash Real Madrid 5–0 at the Camp Nou; in the 55th and 58th minutes he twice slips David Villa through to score.",
+   "title_es": "El 5–0 del Clásico: dos pases al vacío en tres minutos",
+   "desc_es": "El Barcelona le hace cinco al Real Madrid en el Camp Nou; en los minutos 55 y 58 habilita dos veces a David Villa, que define."
+  },
+  {
+   "match": "2011-05-28-manchester-united",
+   "cat": "final",
+   "title": "温布利之夜",
+   "desc": "欧冠决赛 3–1 击败曼联，他禁区外左脚低射破门，并当选决赛最佳球员。",
+   "title_en": "The night at Wembley",
+   "desc_en": "Champions League final, 3–1 against Manchester United: a low left-footer from outside the box and the man-of-the-match award.",
+   "title_es": "La noche de Wembley",
+   "desc_es": "Final de la Liga de Campeones, 3–1 al Manchester United: zurdazo rasante desde afuera del área y elegido mejor jugador de la final."
+  },
+  {
+   "match": "2015-06-06-juventus",
+   "cat": "final",
+   "title": "柏林决赛，第二个三冠王",
+   "desc": "欧冠决赛 3–1 胜尤文图斯：他的射门被布冯扑出，苏亚雷斯补射得手。巴萨完成队史第二个三冠王。",
+   "title_en": "Berlin and a second treble",
+   "desc_en": "Champions League final, 3–1 against Juventus: Buffon parries his shot and Suárez pounces on the rebound. Barcelona complete their second treble.",
+   "title_es": "Berlín y el segundo triplete",
+   "desc_es": "Final de la Liga de Campeones, 3–1 a la Juventus: Buffon da rebote a su remate y Suárez la empuja. El Barcelona consigue su segundo triplete."
+  },
+  {
+   "match": "2023-08-19-nashville-sc",
+   "cat": "final",
+   "title": "迈阿密队史首冠",
+   "desc": "北美联杯决赛禁区外远射破门，点球大战 10–9 胜出。加盟后前七场打进 10 球，包揽最佳球员和金靴。",
+   "title_en": "Inter Miami's first trophy",
+   "desc_en": "Leagues Cup final: a long-range strike, then a 10–9 shoot-out win. Ten goals in his first seven Inter Miami games, plus the best player award and the Golden Boot.",
+   "title_es": "El primer título del Inter Miami",
+   "desc_es": "Final de la Leagues Cup: golazo desde afuera del área y triunfo 10–9 en los penales. Diez goles en sus primeros siete partidos con el Inter Miami, más el premio al mejor jugador y la Bota de Oro."
+  },
+  {
+   "match": "2024-05-04-new-york-red-bulls",
+   "cat": "show",
+   "title": "单场五次助攻",
+   "desc": "6–2 大胜纽约红牛，自己进一球，下半场又送出五次助攻，创美职联单场助攻纪录。",
+   "title_en": "Five assists in a game",
+   "desc_en": "A 6–2 rout of the New York Red Bulls: one goal of his own and five second-half assists, an MLS single-game record.",
+   "title_es": "Cinco asistencias en un partido",
+   "desc_es": "Goleada 6–2 a los New York Red Bulls: un gol y cinco asistencias en el segundo tiempo, récord de la MLS para un partido."
+  },
+  {
+   "goal": "2025-06-19-fc-porto_goal_54",
+   "cat": "goal",
+   "title": "世俱杯任意球破波尔图",
+   "desc": "世俱杯小组赛，1–1 时他直接任意球破门，迈阿密 2–1 取胜。他也成为唯一在四届世俱杯都有进球的球员。",
+   "title_en": "A Club World Cup free kick to sink Porto",
+   "desc_en": "Club World Cup group stage: at 1–1 he curls in a free kick and Inter Miami win 2–1. He becomes the only player to score at four Club World Cups.",
+   "title_es": "Tiro libre al Porto en el Mundial de Clubes",
+   "desc_es": "Fase de grupos del Mundial de Clubes: con el 1–1, clava un tiro libre y el Inter Miami gana 2–1. Es el único jugador con goles en cuatro Mundiales de Clubes."
+  },
+  {
+   "match": "2025-11-23-fc-cincinnati",
+   "cat": "show",
+   "title": "季后赛一射三传",
+   "desc": "美职联季后赛东部半决赛，客场 4–0 大胜辛辛那提，他进一球、助攻三次。",
+   "title_en": "A goal and three assists in the playoffs",
+   "desc_en": "MLS Cup Playoffs, Eastern Conference semi-final: a 4–0 win away at FC Cincinnati, with a goal and three assists.",
+   "title_es": "Un gol y tres asistencias en playoffs",
+   "desc_es": "Semifinal de la Conferencia Este en los playoffs de la MLS: 4–0 a Cincinnati de visitante, con un gol y tres asistencias."
+  },
+  {
+   "match": "2025-12-06-vancouver",
+   "cat": "final",
+   "title": "美职联杯，两助攻夺冠",
+   "desc": "美职联杯决赛 3–1 击败温哥华白浪，送出两次助攻并当选决赛最有价值球员，迈阿密捧起队史首座美职联杯。",
+   "title_en": "MLS Cup: two assists, one title",
+   "desc_en": "MLS Cup final, 3–1 against the Vancouver Whitecaps: two assists and the MVP award as Inter Miami lift their first MLS Cup.",
+   "title_es": "MLS Cup: dos asistencias y el título",
+   "desc_es": "Final de la MLS Cup, 3–1 a los Vancouver Whitecaps: dos asistencias, elegido mejor jugador de la final y primera MLS Cup para el Inter Miami."
+  },
+  {
+   "match": "2026-06-16-algeria",
+   "cat": "show",
+   "title": "世界杯最年长帽子戏法",
+   "desc": "2026 世界杯首战 3–0 阿尔及利亚，他独中三元，以 38 岁 357 天成为世界杯上演帽子戏法的最年长球员。这也是他代表阿根廷的第 200 场比赛。",
+   "title_en": "The oldest World Cup hat-trick",
+   "desc_en": "2026 World Cup opener, 3–0 against Algeria: at 38 years and 357 days he becomes the oldest player to score a World Cup hat-trick – in his 200th appearance for Argentina.",
+   "title_es": "El hat-trick más veterano de los Mundiales",
+   "desc_es": "Debut en el Mundial 2026, 3–0 a Argelia: con 38 años y 357 días, es el jugador de mayor edad en anotar un hat-trick en un Mundial. Y en su partido 200 con Argentina."
+  },
+  {
+   "goal": "2026-06-22-austria_goal_38",
+   "cat": "mark",
+   "title": "世界杯历史射手王",
+   "desc": "世界杯第 17 球，超越克洛泽的 16 球。",
+   "title_en": "World Cup record scorer",
+   "desc_en": "His 17th World Cup goal takes him past Miroslav Klose's 16.",
+   "title_es": "Máximo goleador de la historia de los Mundiales",
+   "desc_es": "Su gol 17 en Mundiales deja atrás los 16 de Miroslav Klose."
+  },
+  {
+   "goal": "2026-07-03-cape-verde_goal_29",
+   "cat": "mark",
+   "title": "世界杯六个轮次全进球",
+   "desc": "世界杯 1/16 决赛破门，成为首位在世界杯全部六个轮次（从小组赛、1/16 决赛直到决赛）都有进球的球员。",
+   "title_en": "Goals in all six World Cup rounds",
+   "desc_en": "Round of 32: he becomes the first player to have scored in all six World Cup rounds, from the group stage to the final.",
+   "title_es": "Goles en las seis rondas del Mundial",
+   "desc_es": "Dieciseisavos de final: es el primer jugador que marcó en las seis rondas del Mundial, de la fase de grupos a la final."
+  },
+  {
+   "match": "2026-07-07-egypt",
+   "cat": "show",
+   "title": "0–2 落后，一传一射逆转埃及",
+   "desc": "世界杯 1/8 决赛，阿根廷 0–2 落后，他第 79 分钟助攻罗梅罗，第 83 分钟亲自扳平，最终 3–2 逆转。他也成为唯一在六届世界杯都有助攻的球员。",
+   "title_en": "Back from 0–2 against Egypt",
+   "desc_en": "World Cup round of 16: with Argentina 0–2 down, he sets up Romero in the 79th minute and equalises himself in the 83rd before they win 3–2. He becomes the only player to provide an assist at six World Cups.",
+   "title_es": "Remontada ante Egipto desde el 0–2",
+   "desc_es": "Octavos del Mundial: con Argentina 0–2 abajo, asiste a Romero a los 79 y empata él mismo a los 83; termina 3–2. Es el único jugador con asistencias en seis Mundiales."
+  },
+  {
+   "match": "2026-07-11-switzerland",
+   "cat": "mark",
+   "title": "世界杯助攻纪录",
+   "desc": "1/4 决赛 3–1 瑞士，第 10 分钟助攻麦卡利斯特，世界杯第 10 次助攻，超越弗里茨·瓦尔特的 9 次。",
+   "title_en": "The World Cup assist record",
+   "desc_en": "Quarter-final, 3–1 against Switzerland: his 10th-minute assist for Mac Allister is his 10th at World Cups, one more than Fritz Walter's nine.",
+   "title_es": "Récord de asistencias mundialistas",
+   "desc_es": "Cuartos de final, 3–1 a Suiza: su asistencia a Mac Allister a los 10 minutos es la décima en Mundiales, una más que las nueve de Fritz Walter."
+  },
+  {
+   "match": "2026-07-15-england",
+   "cat": "show",
+   "title": "两次助攻逆转英格兰",
+   "desc": "世界杯半决赛 0–1 落后，第 85 分钟助攻恩佐扳平，补时又助攻劳塔罗绝杀，2–1 闯进决赛。",
+   "title_en": "Two assists sink England",
+   "desc_en": "World Cup semi-final, 0–1 down: he sets up Enzo Fernández's 85th-minute equaliser and Lautaro Martínez's stoppage-time winner. 2–1, and into the final.",
+   "title_es": "Dos asistencias para dar vuelta la semi ante Inglaterra",
+   "desc_es": "Semifinal del Mundial, 0–1 abajo: asiste a Enzo Fernández para el empate a los 85 y a Lautaro Martínez para el 2–1 en el descuento. Argentina, a la final."
+  },
+  {
+   "match": "2026-09-16-cruz-azul",
+   "cat": "final",
+   "title": "迈阿密第 100 球",
+   "desc": "美墨冠军杯决赛 2–0 蓝十字，一传一射，进球正是他为迈阿密国际打进的第 100 球。",
+   "title_en": "A century for Inter Miami",
+   "desc_en": "Campeones Cup final, 2–0 against Cruz Azul: a goal and an assist, the goal his 100th for Inter Miami.",
+   "title_es": "Gol 100 con el Inter Miami",
+   "desc_es": "Final de la Campeones Cup, 2–0 a Cruz Azul: gol y asistencia, y ese gol es el 100 con el Inter Miami."
+  },
+  {
+   "match": "2004-10-16-espanyol",
+   "cat": "mark",
+   "title": "巴萨一线队首秀",
+   "desc": "17 岁 114 天，客场对西班牙人替补登场，首次代表巴萨一线队参加正式比赛。",
+   "title_en": "Barcelona debut",
+   "desc_en": "Aged 17 years and 114 days, he comes off the bench away at Espanyol for his first competitive appearance for Barcelona's first team.",
+   "title_es": "Debut en el primer equipo",
+   "desc_es": "Con 17 años y 114 días, entra desde el banco en cancha del Espanyol: su primer partido oficial con el primer equipo del Barcelona."
+  },
+  {
+   "goal": "2005-05-01-albacete-balompie_goal_90p1",
+   "cat": "mark",
+   "title": "生涯首球，小罗挑传",
+   "desc": "替补登场，补时阶段接罗纳尔迪尼奥的挑传，吊射破门。",
+   "title_en": "Goal one, courtesy of Ronaldinho",
+   "desc_en": "On as a substitute, he runs onto Ronaldinho's scooped pass in stoppage time and lobs the keeper.",
+   "title_es": "El primero, con pase de Ronaldinho",
+   "desc_es": "Entra desde el banco y, en el descuento, recibe el pase por arriba de Ronaldinho y define por encima del arquero."
+  },
+  {
+   "match": "2005-07-02-nigeria-u20",
+   "cat": "final",
+   "title": "世青赛冠军，金球加金靴",
+   "desc": "U20 世青赛决赛 2–1 尼日利亚，两粒点球包办阿根廷全部进球。全届 6 球，金球、金靴一并收入囊中。",
+   "title_en": "World Youth champion, Golden Ball and Golden Boot",
+   "desc_en": "FIFA World Youth Championship final, 2–1 against Nigeria: he scores both goals from the spot. Six goals in the tournament, plus the Golden Ball and the Golden Boot.",
+   "title_es": "Campeón mundial Sub-20, Balón y Bota de Oro",
+   "desc_es": "Final del Mundial Sub-20, 2–1 a Nigeria: convierte los dos goles de penal. Seis goles en el torneo, Balón de Oro y Bota de Oro."
+  },
+  {
+   "goal": "2007-07-12-mexico_goal_61",
+   "cat": "goal",
+   "title": "挑射墨西哥",
+   "desc": "美洲杯半决赛，接特维斯传球，面对出击的门将轻巧挑射破门，阿根廷 3–0 晋级决赛。",
+   "title_en": "The chip against Mexico",
+   "desc_en": "Copa America semi-final: Tévez slips him in and he chips the onrushing keeper; Argentina win 3–0 to reach the final.",
+   "title_es": "La vaselina a México",
+   "desc_es": "Semifinal de la Copa América: recibe de Tévez y se la pica al arquero que sale; Argentina gana 3–0 y se mete en la final."
+  },
+  {
+   "match": "2008-08-23-nigeria-u23",
+   "cat": "final",
+   "title": "北京奥运金牌",
+   "desc": "奥运会男足决赛 1–0 尼日利亚，第 58 分钟他直塞迪马利亚，后者挑射破门。",
+   "title_en": "Olympic gold in Beijing",
+   "desc_en": "Olympic final, 1–0 against Nigeria: his 58th-minute through ball sends Di María clear to chip the winner.",
+   "title_es": "Oro olímpico en Pekín",
+   "desc_es": "Final olímpica, 1–0 a Nigeria: a los 58 minutos habilita a Di María, que define por arriba."
+  },
+  {
+   "match": "2011-12-18-santos",
+   "cat": "final",
+   "title": "横滨世俱杯决赛梅开二度",
+   "desc": "4–0 大胜桑托斯，他打进两球并当选决赛最佳球员。",
+   "title_en": "Two in the Club World Cup final",
+   "desc_en": "Club World Cup final in Yokohama, 4–0 against Santos: two goals and the man-of-the-match award.",
+   "title_es": "Doblete en la final del Mundial de Clubes",
+   "desc_es": "Final del Mundial de Clubes en Yokohama, 4–0 al Santos: dos goles y elegido mejor jugador de la final."
+  },
+  {
+   "match": "2012-02-29-switzerland",
+   "cat": "show",
+   "title": "国家队首个帽子戏法",
+   "desc": "伯尔尼 3–1 战胜瑞士，这是他代表阿根廷的首个帽子戏法。",
+   "title_en": "First hat-trick for Argentina",
+   "desc_en": "A 3–1 win over Switzerland in Bern brings his first hat-trick for Argentina.",
+   "title_es": "Primer hat-trick con la Selección",
+   "desc_es": "Triunfo 3–1 sobre Suiza en Berna, con su primer hat-trick para Argentina."
+  },
+  {
+   "goal": "2012-05-05-espanyol_goal_78",
+   "cat": "mark",
+   "title": "西甲单季 50 球",
+   "desc": "对西班牙人独中四元，第四球是他本季第 50 个西甲进球，创西甲单赛季进球纪录。",
+   "title_en": "Fifty in a La Liga season",
+   "desc_en": "Four goals against Espanyol; the fourth is his 50th of the La Liga season, a league record.",
+   "title_es": "50 goles en una Liga",
+   "desc_es": "Póker al Espanyol: el cuarto es su gol 50 de la temporada en LaLiga, récord del campeonato."
+  },
+  {
+   "match": "2012-06-09-brazil",
+   "cat": "show",
+   "title": "新泽西帽子戏法擒巴西",
+   "desc": "友谊赛 4–3 巴西，他独中三元，第 85 分钟禁区外弧线球打进制胜球。",
+   "title_en": "A New Jersey hat-trick against Brazil",
+   "desc_en": "A 4–3 friendly win over Brazil: three goals, the winner a curling 85th-minute shot from outside the box.",
+   "title_es": "Hat-trick a Brasil en Nueva Jersey",
+   "desc_es": "Amistoso 4–3 ante Brasil: tres goles, el del triunfo a los 85 con un remate con rosca desde afuera del área."
+  },
+  {
+   "goal": "2013-03-30-celta-vigo_goal_73",
+   "cat": "mark",
+   "title": "连续攻破西甲 19 队",
+   "desc": "对塞尔塔破门后，他在连续的联赛轮次中攻破了西甲其余全部 19 支球队，职业联赛史上第一人。",
+   "title_en": "All 19 La Liga opponents, in a row",
+   "desc_en": "His goal against Celta completes a run of consecutive league games scoring against every one of the other 19 La Liga sides – a first in professional league football.",
+   "title_es": "Gol a los 19 rivales, en fila",
+   "desc_es": "Con su gol al Celta completa una racha de jornadas consecutivas marcándoles a los otros 19 equipos de LaLiga, algo inédito en una liga profesional."
+  },
+  {
+   "goal": "2014-06-16-bosnia-and-herzegovina_goal_65",
+   "cat": "goal",
+   "title": "马拉卡纳的世界杯进球",
+   "desc": "世界杯首战对波黑，他带球内切，禁区外左脚射门击柱入网，这是他时隔八年再次在世界杯上进球。",
+   "title_en": "The Maracanã goal",
+   "desc_en": "World Cup opener against Bosnia and Herzegovina: he cuts inside and drills a left-footer from outside the box in off the post – his first World Cup goal in eight years.",
+   "title_es": "El gol en el Maracaná",
+   "desc_es": "Debut mundialista ante Bosnia y Herzegovina: encara hacia adentro y su zurdazo desde afuera del área entra tras pegar en el palo. Su primer gol en un Mundial en ocho años."
+  },
+  {
+   "match": "2016-02-14-celta-vigo",
+   "cat": "show",
+   "title": "点球传给苏亚雷斯",
+   "desc": "6–1 大胜塞尔塔：先打进任意球，后来主罚点球时把球轻推给插上的苏亚雷斯破门。",
+   "title_en": "The passed penalty",
+   "desc_en": "A 6–1 win over Celta: he scores a free kick, then rolls a penalty sideways for the onrushing Suárez to finish.",
+   "title_es": "El penal en dos tiempos con Suárez",
+   "desc_es": "Goleada 6–1 al Celta: hace un gol de tiro libre y después toca el penal al costado para que Suárez llegue y la empuje."
+  },
+  {
+   "match": "2017-03-08-paris-saint-germain",
+   "cat": "show",
+   "title": "6–1 逆转巴黎",
+   "desc": "欧冠 1/8 决赛，首回合 0–4 落后，次回合主场 6–1 完成逆转，他罚进一个点球。",
+   "title_en": "The 6–1 against PSG",
+   "desc_en": "Champions League round of 16: 0–4 down from the first leg, Barcelona win 6–1 at home, with a penalty from him.",
+   "title_es": "La remontada del 6–1 al PSG",
+   "desc_es": "Octavos de la Liga de Campeones: tras el 0–4 de la ida, el Barcelona gana 6–1 en casa; él aporta un gol de penal."
+  },
+  {
+   "match": "2021-04-17-athletic-bilbao",
+   "cat": "final",
+   "title": "国王杯决赛梅开二度",
+   "desc": "4–0 大胜毕尔巴鄂竞技，他打进两球，捧起巴萨生涯的最后一座冠军奖杯。",
+   "title_en": "Two in the Copa del Rey final",
+   "desc_en": "Copa del Rey final, 4–0 against Athletic Bilbao: two goals and his last trophy with Barcelona.",
+   "title_es": "Doblete en la final de Copa",
+   "desc_es": "Final de la Copa del Rey, 4–0 al Athletic Club: dos goles y su último título con el Barcelona."
+  },
+  {
+   "match": "2021-07-10-brazil",
+   "cat": "final",
+   "title": "马拉卡纳，首个成年国家队冠军",
+   "desc": "美洲杯决赛 1–0 击败巴西，拿到成年国家队的第一个大赛冠军，并当选美洲杯最佳球员和最佳射手。",
+   "title_en": "The Maracanã: a first senior title with Argentina",
+   "desc_en": "Copa America final, 1–0 against Brazil: his first major senior title with Argentina, plus the tournament's best player and top scorer awards.",
+   "title_es": "Maracaná: el primer título mayor con Argentina",
+   "desc_es": "Final de la Copa América, 1–0 a Brasil: su primer título mayor con la Selección, además de mejor jugador y goleador del torneo."
+  },
+  {
+   "goal": "2021-05-16-celta-vigo_goal_28",
+   "cat": "mark",
+   "title": "巴萨生涯最后一球",
+   "desc": "诺坎普对塞尔塔，接布斯克茨传球破门：巴萨第 672 球、西甲第 474 球，这也是他代表巴萨的最后一场比赛。",
+   "title_en": "His last goal for Barcelona",
+   "desc_en": "Against Celta at the Camp Nou, from Busquets' pass: his 672nd goal for Barcelona and 474th in La Liga, in what proved to be his last game for the club.",
+   "title_es": "Su último gol con el Barcelona",
+   "desc_es": "Ante el Celta en el Camp Nou, a pase de Busquets: su gol 672 con el Barcelona y el 474 en LaLiga, en el que sería su último partido con el club."
+  },
+  {
+   "match": "2014-03-23-real-madrid",
+   "cat": "show",
+   "title": "伯纳乌帽子戏法，登顶德比射手榜",
+   "desc": "伯纳乌 4–3 胜皇马，他独中三元并助攻伊涅斯塔，成为国家德比历史最佳射手。",
+   "title_en": "Bernabéu hat-trick, Clásico record",
+   "desc_en": "A 4–3 win at the Bernabéu: a hat-trick and an assist for Iniesta make him El Clásico's all-time top scorer.",
+   "title_es": "Hat-trick en el Bernabéu y récord del Clásico",
+   "desc_es": "Triunfo 4–3 en el Bernabéu: hat-trick y asistencia a Iniesta para convertirse en el máximo goleador histórico del Clásico."
+  }
+ ]
+}

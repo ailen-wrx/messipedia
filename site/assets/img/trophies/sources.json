@@ -1,0 +1,332 @@
+{
+ "la-liga": {
+  "file": "la-liga.png",
+  "width": 391,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/nco20w1650642293.png",
+  "page_url": "https://www.thesportsdb.com/honour/566-spanish-la-liga",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "High-fidelity 3D render (not a photo) of the La Liga trophy used throughout 2005-2019: hexagon studs, engraving \"CAMPEONATO NACIONAL DE LIGA 1a DIVISION\", black base. Small (512 px source). Tiny notches on the left rim of the bowl; black base has low contrast on a dark page. Higher-res copy of the same render exists (747x994, https://www.kindpng.com/picc/b/401-4018108_laliga-messi-ronaldo-savage-la-liga-trophy-png.png) but its cutout is rougher (ragged bowl edge, broken handles). | processing: trimmed transparent margins"
+ },
+ "copa-del-rey": {
+  "file": "copa-del-rey.png",
+  "width": 687,
+  "height": 1240,
+  "source_url": "https://www.pngkey.com/png/full/271-2719993_copa-del-rey-png.png",
+  "page_url": "https://www.pngkey.com/detail/u2w7y3o0e6t4t4q8_copa-del-rey-png/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "good",
+  "note": "Real photo cutout of the Copa del Rey trophy, clean edges, no watermark."
+ },
+ "supercopa-de-espana": {
+  "file": "supercopa-de-espana.png",
+  "width": 341,
+  "height": 486,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/tz1fzo1650575682.png",
+  "page_url": "https://www.thesportsdb.com/honour/568-spanish-supercopa-de-espana",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Real photo cutout of the old Supercopa trophy (silver bowl on wooden plinth with club crests) = design of 2005-2018. Low-res (512 px source); green pitch reflection visible inside the bowl/base. | processing: trimmed transparent margins"
+ },
+ "champions-league": {
+  "file": "champions-league.png",
+  "width": 1002,
+  "height": 1600,
+  "source_url": "https://www.pngitem.com/pimgs/b/292-2925177_vs-manchester-united-champions-league-hd-png-download.png",
+  "page_url": "https://www.pngitem.com/middle/iJmxxbo_vs-manchester-united-champions-league-hd-png-download/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "good",
+  "note": "Real photo cutout of the European Champion Clubs' Cup, very sharp, clean edges. Base is flush with the bottom edge (no table/shadow residue). | processing: downscaled from 1450x2315 (Lanczos) to keep file size reasonable"
+ },
+ "uefa-super-cup": {
+  "file": "uefa-super-cup.png",
+  "width": 755,
+  "height": 1600,
+  "source_url": "https://www.kindpng.com/picc/b/711-7112861_super-bowl-trophy-uefa-super-cup-png-transparent.png",
+  "page_url": "https://www.kindpng.com/imgv/Txmmoho_super-bowl-trophy-uefa-super-cup-png-transparent/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "ok",
+  "note": "Detailed digital illustration/render (airbrushed look, NOT a photo) of the post-2006 UEFA Super Cup trophy incl. marble base; correct design for 2009/2011/2015. Real-photo alternative (512 px, base cropped off, green pitch reflection): https://www.thesportsdb.com/images/media/honour/trophy/ns3wj81650576108.png | processing: downscaled from 2000x4240 (Lanczos) to keep file size reasonable"
+ },
+ "club-world-cup": {
+  "file": "club-world-cup.png",
+  "width": 346,
+  "height": 950,
+  "source_url": "https://www.kindpng.com/picc/b/419-4195439_thumb-image-fifa-world-club-trophy-hd-png.png",
+  "page_url": "https://www.kindpng.com/imgv/hboiimh_thumb-image-fifa-world-club-trophy-hd-png/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "good",
+  "note": "Realistic image of the OLD (2005-2023) Club World Cup trophy: silver pillars holding a globe, gold base \"FIFA CLUB WORLD CUP\". Correct era; narrow (346x950 source). Not the 2025 design."
+ },
+ "ligue-1": {
+  "file": "ligue-1.png",
+  "width": 474,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/oj1nt71650790210.png",
+  "page_url": "https://www.thesportsdb.com/honour/572-french-ligue-1",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "WEAKEST ITEM. Simplified 3D render of the Hexagoal (white disc + hexagon + silver ball, \"CHAMPION DE FRANCE LIGUE 1\"); the plaque body text is lorem-ipsum filler and the material rendering is crude. Design matches 2022/2023. No real-photo cutout was found anywhere reachable; only a 361x323 museum-case photo on Commons (File:Hexagoal.jpg). Recommend replacing when a better source turns up. | processing: trimmed transparent margins"
+ },
+ "trophee-des-champions": {
+  "file": "trophee-des-champions.png",
+  "width": 411,
+  "height": 833,
+  "source_url": "https://www.kindpng.com/picc/b/772-7725741_trophee-des-champions-trophy-hd-png-download.png",
+  "page_url": "https://www.kindpng.com/imgv/Tmibxmh_trophee-des-champions-trophy-hd-png-download/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "good",
+  "note": "Real photo cutout (faceted silver vase on black base with \"Trophee des Champions\" plaque). 411x833 source; black base has low contrast on a dark page."
+ },
+ "leagues-cup": {
+  "file": "leagues-cup.png",
+  "width": 969,
+  "height": 1286,
+  "source_url": "https://tmssl.akamaized.net/images/erfolge/originals/604.png",
+  "page_url": null,
+  "license_or_note": "Transfermarkt trophy graphic (c) Transfermarkt / original rights holder. Private, non-public use only.",
+  "quality": "good",
+  "note": "Official-looking photo cutout of the Leagues Cup trophy (2023 design). The bottom keeps a thin dark reflective table strip under the base. (Transfermarkt HTML pages are WAF-blocked for scripts; only the open image-CDN URL is recorded.) | processing: trimmed transparent margins"
+ },
+ "supporters-shield": {
+  "file": "supporters-shield.png",
+  "width": 642,
+  "height": 586,
+  "source_url": "https://tmssl.akamaized.net/images/erfolge/originals/243.png",
+  "page_url": null,
+  "license_or_note": "Transfermarkt trophy graphic (c) Transfermarkt / original rights holder. Private, non-public use only.",
+  "quality": "good",
+  "note": "Frontal photo cutout of the current (2013-) Supporters' Shield. (Transfermarkt HTML pages are WAF-blocked for scripts; only the open image-CDN URL is recorded.) | processing: trimmed transparent margins"
+ },
+ "mls-cup": {
+  "file": "mls-cup.png",
+  "width": 363,
+  "height": 506,
+  "source_url": "https://r2.thesportsdb.com/images/media/league/trophy/k50lm81684415987.png",
+  "page_url": "https://www.thesportsdb.com/league/4346-american-major-league-soccer",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "High-fidelity render (not a photo) of the Philip F. Anschutz Trophy with the current MLS crest. 512 px source. Alternative with the pre-2015 MLS logo (wrong era, 313x524): https://tmssl.akamaized.net/images/erfolge/originals/241.png | processing: trimmed transparent margins"
+ },
+ "mls-eastern-conference": {
+  "file": "mls-eastern-conference.png",
+  "width": 152,
+  "height": 312,
+  "source_url": null,
+  "page_url": null,
+  "license_or_note": "用户 2026-12-06 直接发来的图（300×300 透明底 PNG，正面抠图）；来源未说明。私人项目自用。",
+  "quality": "ok（分辨率低：奖杯本体 140×300，页面最大显示约 74 px 高，够用）",
+  "note": "用户 2026-12-06 发来的正面抠图，替换原来手持拍摄、需要扶正的那张。只裁掉了四周空白，图像未改。旧版留档：mls-eastern-conference_v1_raw.png（原始歪的）、mls-eastern-conference_v2_raw.png（转 12° 扶正的）。 【2026-12-06 用户：把反射的球场颜色处理成奖杯质感银色，保留奖杯上的图案】杯身偏绿（黄绿到绿色相）的像素换成银色：底色是按杯身每一行宽度做的柱面高光过渡，再叠回原图的明暗细节（雕刻的 MLS 盾徽、EASTERN CONFERENCE、竖线），细节强度 1.2（更高会把草地颗粒带出来）。杯口两侧的粉色反光、杯底蓝色球和底座没动。处理脚本 mls-eastern-conference_silver.py（用法：脚本 输入 输出 1.2），用户发来的原图留档 mls-eastern-conference_v3_raw.png。"
+ },
+ "campeones-cup": {
+  "file": "campeones-cup.png",
+  "width": 220,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/ml786j1662224547.png",
+  "page_url": "https://www.thesportsdb.com/honour/1738-campeones-cup",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Photo/official render cutout of the Campeones Cup trophy; base reads \"2018 Champions\" (same trophy design is still used). Low-res: trophy only ~210 px wide. | processing: trimmed transparent margins"
+ },
+ "world-cup": {
+  "file": "world-cup.png",
+  "width": 647,
+  "height": 1600,
+  "source_url": "https://tmssl.akamaized.net/images/erfolge/originals/101.png",
+  "page_url": null,
+  "license_or_note": "Transfermarkt trophy graphic (c) Transfermarkt / original rights holder. Private, non-public use only.",
+  "quality": "good",
+  "note": "Excellent photo cutout of the FIFA World Cup Trophy. (Transfermarkt HTML pages are WAF-blocked for scripts; only the open image-CDN URL is recorded.) | processing: downscaled from 1429x3534 (Lanczos) to keep file size reasonable"
+ },
+ "copa-america": {
+  "file": "copa-america.png",
+  "width": 419,
+  "height": 935,
+  "source_url": "https://www.kindpng.com/picc/b/282-2825667_copa-america-2020-teams-hd-png-download.png",
+  "page_url": "https://www.kindpng.com/imgv/iJbhmhw_copa-america-2020-teams-hd-png-download/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "good",
+  "note": "Real photo cutout of the Copa America trophy (silver cup on three-tier wooden base with plaques). 419x935 source."
+ },
+ "finalissima": {
+  "file": "finalissima.png",
+  "width": 276,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/cvyhj41671393007.png",
+  "page_url": "https://www.thesportsdb.com/honour/1875-conmebol-uefa-cup-of-champions",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Real photo cutout of the 2022 CONMEBOL-UEFA Cup of Champions trophy (\"FINALISSIMA\" on base). Low-res (512 px source). | processing: trimmed transparent margins"
+ },
+ "olympic-gold": {
+  "file": "olympic-gold.png",
+  "width": 673,
+  "height": 870,
+  "source_url": "https://olympic-museum-artefacts.zetcom.net/multimedia/2/multimedia-61132.large.jpg",
+  "page_url": null,
+  "license_or_note": "Olympic Museum artefact photo. Private, non-public use only.",
+  "quality": "good",
+  "note": "Beijing 2008 gold medal obverse, from olympic-gold_raw.jpg (grey studio background) -> grabCut on saturation seed; ribbon shortened with a top fade."
+ },
+ "u20-world-cup": {
+  "file": "u20-world-cup.png",
+  "width": 209,
+  "height": 461,
+  "source_url": "https://tmssl.akamaized.net/images/erfolge/originals/160.png",
+  "page_url": null,
+  "license_or_note": "aggregator transparent PNG",
+  "quality": "ok (small)",
+  "note": "现款 FIFA U-20 World Cup 奖杯（银色 + 黑色球体，底座 'FIFA U-20 WORLD CUP'），不是 2005 年那一版——用户 2026-12-06 同意用现款顶上（2005 版找不到图）。"
+ },
+ "ballon-dor": {
+  "file": "ballon-dor.png",
+  "width": 639,
+  "height": 867,
+  "source_url": "https://www.kindpng.com/picc/b/540-5407959_trophy-ballon-d-or-png-transparent-png.png",
+  "page_url": "https://www.kindpng.com/imgv/hmmoRox_trophy-ballon-d-or-png-transparent-png/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "good",
+  "note": "Real photo cutout of the actual Ballon d'Or (pyrite base, small gold plaque at lower right); the ball mirrors a stadium (green pitch reflection). 639x867 source."
+ },
+ "european-golden-shoe": {
+  "file": "european-golden-shoe.png",
+  "width": 470,
+  "height": 346,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/ntofu71650829888.png",
+  "page_url": "https://www.thesportsdb.com/honour/556-european-golden-shoe",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Cutout of a gold boot on a grey stone base, matching the ESM Golden Shoe form; looks like a render/replica photo rather than an official press photo. Low-res (512 px source). Real-trophy photo for a future cutout (museum lighting): Commons \"File:Messi's Golden Shoe (51937265513).jpg\". | processing: trimmed transparent margins"
+ },
+ "the-best-fifa": {
+  "file": "the-best-fifa.png",
+  "width": 211,
+  "height": 499,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/d4yc5x1650463359.png",
+  "page_url": "https://www.thesportsdb.com/honour/629-fifa-the-best",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Real photo cutout of The Best FIFA trophy. Low-res: trophy only ~200x488 px. | processing: trimmed transparent margins"
+ },
+ "fifa-world-player": {
+  "file": "fifa-world-player_raw.jpg",
+  "width": 900,
+  "height": 1740,
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/FIFA_World_Player_Trophy_2008_CR7_Museum.jpg/1920px-FIFA_World_Player_Trophy_2008_CR7_Museum.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:FIFA_World_Player_Trophy_2008_CR7_Museum.jpg",
+  "license_or_note": "Wikimedia Commons, uploader Tkotw12 (free licence, see file page for exact CC terms).",
+  "quality": "needs-cutout",
+  "note": "NEEDS CUTOUT (hard). Photo of the real FIFA World Player of the Year trophy (2008 edition in the CR7 Museum; identical design to Messi's 2009 one: curved gold plate with crystal football). Museum background is NOT plain (glass case, reflections, people). Original is 3024x4032 on Commons. No transparent image exists on reachable sources. | processing: cropped to the object region and re-saved as JPEG q95 | 2026-12-06: not used; user decided FIFA World Player = The Best -> fallback.json maps to the-best-fifa.png."
+ },
+ "world-cup-golden-ball": {
+  "file": "world-cup-golden-ball.png",
+  "width": 280,
+  "height": 849,
+  "source_url": "https://www.pngitem.com/pimgs/b/267-2675590_d-or-2010-hd-png-download.png",
+  "page_url": "https://www.pngitem.com/middle/ixxhooT_d-or-2010-hd-png-download/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator, original author not credited. Private, non-public use only.",
+  "quality": "ok",
+  "note": "Real photo cutout of an adidas Golden Ball (gold adidas ball on three gold rods, round base). Source title says 2010, so this is the 2010-era edition; the ball panel pattern differs per tournament (Messi: 2014 and 2022). Narrow: 280x849 source."
+ },
+ "world-cup-golden-boot": {
+  "file": "world-cup-golden-boot.png",
+  "width": 492,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/35yj9g1662051560.png",
+  "page_url": "https://www.thesportsdb.com/honour/1720-fifa-world-cup-golden-boot",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "adidas Golden Boot, 2018 edition (base text \"2018 FIFA World Cup Russia\"). Low-res (512 px source). Note: Messi has not won the World Cup Golden Boot (2022: Mbappe) - check whether this slug is needed. | processing: trimmed transparent margins"
+ },
+ "pichichi": {
+  "file": "pichichi.png",
+  "width": 563,
+  "height": 639,
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Trofeo_Pichichi_CR7Museum.jpg/1920px-Trofeo_Pichichi_CR7Museum.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Trofeo_Pichichi_CR7Museum.jpg",
+  "license_or_note": "Wikimedia Commons (see file page for licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Modern MARCA Pichichi cup from pichichi_raw.jpg (dark museum case). grabCut for the body + traced handle rods with luminance alpha. Slight ragged bits on cup left edge/base bottom; only ~560 px wide source."
+ },
+ "golden-boy": {
+  "file": "golden-boy.png",
+  "width": 496,
+  "height": 895,
+  "source_url": "https://i.pinimg.com/originals/ae/9f/cb/ae9fcb74a534f884b57b3cf04f5bcfbb.jpg",
+  "page_url": "https://www.pinterest.com/pin/76279787431360499/",
+  "license_or_note": "photo (650x450), link supplied by the user 2026-12-06",
+  "quality": "fair",
+  "note": "金童奖经典款奖杯（银色足球 + 木底座）。照片是 2013 年那座（铭牌写 Pogba，页面显示尺寸下看不清）；背景幕布抠掉：球体用清晰的右侧轮廓镜像到左侧，放大 2 倍；顶部被原图取景切平，两角修圆；底座下沿被原图切掉一点。用户另给的 cults3d 3D 模型页有防机器人验证，未能取图。 【2026-12-06 用户：球的轮廓在浅色底上不正常，稍微裁一下】球的上半部改按下半部干净轮廓拟合的椭圆收边（半轴 238×257，裁掉顶部两角和两侧台阶状毛边约 1 万像素），下半部和底座不动。上一版留档 golden-boy_v1_raw.png。"
+ },
+ "laureus": {
+  "file": "laureus.png",
+  "width": 697,
+  "height": 1236,
+  "source_url": "https://www.wright20.com/items/index/3000/110_2_objet_april_2025_cartier_laureus_world_sports_awards_trophy__toomey_auction.jpg",
+  "page_url": "https://www.wright20.com/auctions/2025/04/objet/110",
+  "license_or_note": "Wright auction house lot photo (Objet, 2 Apr 2025, lot 110), all rights reserved by Wright; no watermark. Private, non-public use only.",
+  "quality": "good",
+  "note": "Studio product photo (3000x3000, grey wall + white table) of a real Cartier Laureus statuette, 2003 edition (No. 43): frontal view, figure + ring + base with world map and \"Laureus\" wordmark, nothing occluded. Cut out via polynomial background model + ellipse-band repair of the thin ring. NOTE: 2003 base is all silver; the 2020s statuettes (Messi 2020/2023) have a gold-finished middle band, otherwise same design. Alternative real-award photos on Commons (25th Laureus Awards 2024, CC) all have hands over the base."
+ },
+ "mls-mvp": {
+  "file": "mls-mvp.png",
+  "width": 373,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/w41js31661685698.png",
+  "page_url": "https://www.thesportsdb.com/honour/1704-american-mls-mvp",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Render (not a photo) of the Landon Donovan MVP Award (current MLS-crest design); base carries placeholder text \"2015 - RECIPIENT'S NAME - CLUB\". Low-res (512 px source). | processing: trimmed transparent margins"
+ },
+ "mls-golden-boot": {
+  "file": "mls-golden-boot.png",
+  "width": 314,
+  "height": 512,
+  "source_url": "https://www.thesportsdb.com/images/media/honour/trophy/fcxg231661590079.png",
+  "page_url": "https://www.thesportsdb.com/honour/1687-american-mls-golden-boot",
+  "license_or_note": "TheSportsDB community artwork (crowd-sourced, no explicit per-image licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Photo cutout of the MLS Golden Boot presented by Audi (gold boot on brushed-metal cube with MLS crest + Audi rings). Low-res (512 px source). | processing: trimmed transparent margins"
+ },
+ "princess-of-asturias-sports": {
+  "file": "princess-of-asturias-sports.png",
+  "width": 354,
+  "height": 1236,
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Estatuilla_del_premio_Princesa_de_Asturias_%2830060%29.jpg/1920px-Estatuilla_del_premio_Princesa_de_Asturias_%2830060%29.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Estatuilla_del_premio_Princesa_de_Asturias_(30060).jpg",
+  "license_or_note": "Wikimedia Commons (see file page for licence). Private, non-public use only.",
+  "quality": "good",
+  "note": "Real Joan Miro statuette (Prince/Princess of Asturias Awards), frontal, on wooden plinth; grabCut with seeds + white-wall cleanup. Dark bronze slab has low contrast on the dark page."
+ },
+ "generic-golden-boot": {
+  "file": "generic-golden-boot.png",
+  "width": 999,
+  "height": 613,
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bota_de_Oro.jpg/1920px-Bota_de_Oro.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Bota_de_Oro.jpg",
+  "license_or_note": "Wikimedia Commons (see file page for licence). Private, non-public use only.",
+  "quality": "ok",
+  "note": "Gold boot only (Forlan's ESM Golden Shoe 2005/2009 in a museum case), base with name plaque cropped away, no text. Boot shape is an adidas Predator with embossed stripes but no wordmark. Colour+grabCut cutout; jersey stripe behind removed by hand; small nicks on the collar edge. 【2026-12-06 用户：荣誉里金靴太大，平衡一下】横向的图在奖杯柜里按高度撑满后比竖向奖杯大很多：画布上下加透明留白（靴子占画布高度 60%），图像本身没动；原图留档 generic-golden-boot_v1_raw.png。"
+ },
+ "generic-mvp": {
+  "file": "generic-mvp.png",
+  "width": 420,
+  "height": 718,
+  "source_url": "https://www.pngitem.com/pimgs/b/92-925100_trophy-hd-png-download.png",
+  "page_url": "https://www.pngitem.com/middle/xTTmwm_trophy-hd-png-download/",
+  "license_or_note": "unknown; user-uploaded to a free-PNG aggregator. Private, non-public use only.",
+  "quality": "ok",
+  "note": "Already-transparent photo of a generic gold soccer-player figurine trophy on white marble block, no text. Source 402x699 (not upscaled)."
+ },
+ "uefa-best-player-in-europe": {
+  "file": "uefa-best-player-in-europe.png",
+  "width": 205,
+  "height": 300,
+  "source_url": "https://img.a.transfermarkt.technology/titel/verybigquad/152.png",
+  "page_url": null,
+  "license_or_note": "aggregator transparent PNG (link supplied by the user 2026-12-06)",
+  "quality": "ok (small, 300 px)",
+  "note": "UEFA Best Player in Europe 奖杯（底座刻 2011/12，梅西获奖年份是 2010/11 和 2014/15，同一款奖杯）。"
+ }
+}

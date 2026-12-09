@@ -1,0 +1,2194 @@
+{
+ "_about": "梅西职业生涯（2004 至 2026-12）团队冠军与主要个人奖项，按 date 升序。生成日期 2026-12-06。口径：杯赛/决赛类取决赛日（两回合制取第二回合）；联赛类（西甲、法甲、支持者盾）取数学上锁定冠军的那一天；个人奖项取颁奖/官方公布日，射手类（Pichichi、欧洲金靴、欧冠/MLS 射手王）取该项数据最终确定的那天（联赛末轮日/决赛日）。season = date 所在的赛季（2023-06-07 之前跨年赛季，之后自然年；有 match_id 时取该场比赛的 season）；edition = 奖项/赛事自身的届次标签（如 2010 年 FIFA 金球奖 2011-01-10 颁发：edition=2010, season=2010-2011）。id：团队项 = <team>_<trophy>_<season>，个人项 = individual_<trophy>_<edition>。match_id 只在当天该队在 matches.json 有比赛且荣誉与该场直接相关时填写。金球奖 8 次 = ballon-dor 的 2009、2019、2021、2023 + FIFA 金球奖 2010、2011、2012、2015（同一 slug，name 区分）。团队项共 49 条：通行的\"48 冠\"口径 + MLS 东部冠军（不计入 48）；2005 西超杯、2005-06 欧冠梅西未出场决赛，见 note。截至生成日未定/未获：2026 MLS MVP（入围，尚未公布）、The Best 2026（尚未颁发）；2025、2026 金球奖未获（2025 未入围，2026 第 5）。_extra_slugs 是任务清单之外新起的 slug。来源以英文维基相关条目 + 官方/主流媒体报道为准，见各条 sources。 【2026-12-06 用户：世界足球先生口径统一】FIFA 世界足球先生（2009）与 The Best（2019、2022、2023）统一叫「世界足球先生」，共用 slug fifa-world-player；2010–2015 合并期的 4 次 FIFA 金球奖（2010、2011、2012、2015）带 also=[fifa-world-player]，在奖杯柜里同时计入金球奖和世界足球先生（各 8 次），但仍是一条荣誉，不重复计入个人奖项总数。",
+ "_extra_slugs": [
+  "champions-league-top-scorer",
+  "club-world-cup-golden-ball",
+  "copa-america-best-player",
+  "copa-america-golden-boot",
+  "leagues-cup-best-player",
+  "leagues-cup-top-scorer",
+  "mls-cup-mvp",
+  "princess-of-asturias-sports",
+  "u20-world-cup-golden-ball",
+  "u20-world-cup-golden-boot",
+  "uefa-best-player-in-europe",
+  "uefa-club-footballer-of-the-year",
+  "world-cup-silver-ball",
+  "world-cup-silver-boot"
+ ],
+ "honors": [
+  {
+   "id": "barcelona_la-liga_2004-2005",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2004-2005",
+   "season": "2004-2005",
+   "date": "2005-05-14",
+   "date_basis": "数学锁定日：第37轮客场 1-1 莱万特后夺冠（提前一轮）。梅西当天未出场。",
+   "match_id": null,
+   "note": "梅西该赛季联赛出场 7 次、进 1 球（首个正式进球 2005-05-01）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2004%E2%80%9305_La_Liga",
+    "https://www.fcbarcelona.com/en/news/1668578/on-this-dayla-liga-champions-with-frank-rijkaard",
+    "https://www.fcbarcelona.es/es/noticias/1668578/14-de-mayo-de-2005-la-primera-liga-de-frank-rijkaard"
+   ],
+   "name_es": "LaLiga",
+   "ref_match": "2005-05-01-albacete-balompie",
+   "ref_why": "title won without Messi on the pitch: his last match for the team that season before it (or the first, if none before)"
+  },
+  {
+   "id": "argentina-u20_u20-world-cup_2004-2005",
+   "scope": "national",
+   "team": "Argentina U20",
+   "trophy": "u20-world-cup",
+   "name_zh": "世青赛冠军",
+   "name_en": "FIFA World Youth Championship (U-20 World Cup)",
+   "edition": "2005",
+   "season": "2004-2005",
+   "date": "2005-07-02",
+   "date_basis": "决赛日：2-1 尼日利亚（荷兰乌得勒支），梅西两个点球。",
+   "match_id": "2005-07-02-nigeria-u20",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2005_FIFA_World_Youth_Championship"
+   ],
+   "name_es": "Mundial Sub-20"
+  },
+  {
+   "id": "individual_u20-world-cup-golden-ball_2005",
+   "scope": "individual",
+   "team": "Argentina U20",
+   "trophy": "u20-world-cup-golden-ball",
+   "name_zh": "世青赛金球奖",
+   "name_en": "FIFA World Youth Championship Golden Ball",
+   "edition": "2005",
+   "season": "2004-2005",
+   "date": "2005-07-02",
+   "date_basis": "决赛日赛后颁发（赛事最佳球员）。",
+   "match_id": "2005-07-02-nigeria-u20",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2005_FIFA_World_Youth_Championship"
+   ],
+   "name_es": "Balón de Oro del Mundial Sub-20"
+  },
+  {
+   "id": "individual_u20-world-cup-golden-boot_2005",
+   "scope": "individual",
+   "team": "Argentina U20",
+   "trophy": "u20-world-cup-golden-boot",
+   "name_zh": "世青赛金靴",
+   "name_en": "FIFA World Youth Championship Golden Shoe",
+   "edition": "2005",
+   "season": "2004-2005",
+   "date": "2005-07-02",
+   "date_basis": "决赛日数据确定：6 球，赛事最佳射手（Golden Shoe）。",
+   "match_id": "2005-07-02-nigeria-u20",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2005_FIFA_World_Youth_Championship"
+   ],
+   "name_es": "Bota de Oro del Mundial Sub-20"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2005-2006",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2005",
+   "season": "2005-2006",
+   "date": "2005-08-20",
+   "date_basis": "两回合制取第二回合：首回合 2005-08-13 客场 3-0 贝蒂斯，次回合 2005-08-20 主场 1-2，总比分 4-2。",
+   "match_id": null,
+   "note": "未出场决赛：梅西两回合都不在比赛名单内。巴萨官方、FIFA、RFEF 及多数媒体把这座奖杯算在他名下（通行的\"生涯 N 冠\"口径包含它），英文维基 Honours 一节按\"未进名单不计\"的共识不列。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2005_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España",
+   "ref_match": "2005-09-14-werder-bremen",
+   "ref_why": "title won without Messi on the pitch: his last match for the team that season before it (or the first, if none before)"
+  },
+  {
+   "id": "individual_golden-boy_2005",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "golden-boy",
+   "name_zh": "金童奖",
+   "name_en": "Golden Boy",
+   "edition": "2005",
+   "season": "2005-2006",
+   "date": "2005-12-13",
+   "date_basis": "公布日：《都灵体育报》评选结果于 2005-12-13 见报/被各媒体报道（梅西 225 分力压鲁尼）。",
+   "match_id": null,
+   "note": "日期精度 ±1 天：未找到一手公告；两家媒体的报道日期均为 2005-12-13，并称梅西\"本周三\"（12-14）赴都灵领奖；英文维基的获奖年龄按 2005-12-14 计算。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/Golden_Boy_(award)",
+    "https://cooperativa.cl/noticias/deportes/futbol/internacional/lionel-messi-derroto-a-wayne-rooney-en-eleccion-del-golden/2005-12-13/110240.html",
+    "https://www.libertaddigital.com/deportes/messi-gana-el-premio-chico-de-oro-europeo-2005-1276267589/"
+   ],
+   "name_es": "Golden Boy",
+   "ref_match": "2005-12-11-sevilla",
+   "ref_why": "golden-boy 2005: last match of the year before the ceremony"
+  },
+  {
+   "id": "barcelona_la-liga_2005-2006",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2005-2006",
+   "season": "2005-2006",
+   "date": "2006-05-03",
+   "date_basis": "数学锁定日：当天瓦伦西亚客场 1-2 负马略卡，巴萨随后客场 1-0 胜塞尔塔，提前卫冕。梅西因伤缺阵（当天未出场）。",
+   "match_id": null,
+   "note": "梅西该赛季联赛出场 17 次、进 6 球；3 月起因伤缺席赛季余下比赛。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2005%E2%80%9306_La_Liga",
+    "https://www.irishtimes.com/sport/soccer/barcelona-retain-spanish-title-1.1298169",
+    "https://mg.co.za/2006-05-04-barcelona-retain-spanish-title/"
+   ],
+   "name_es": "LaLiga",
+   "ref_match": "2006-03-07-chelsea",
+   "ref_why": "title won without Messi on the pitch: his last match for the team that season before it (or the first, if none before)"
+  },
+  {
+   "id": "barcelona_champions-league_2005-2006",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "champions-league",
+   "name_zh": "欧冠冠军",
+   "name_en": "UEFA Champions League",
+   "edition": "2005-2006",
+   "season": "2005-2006",
+   "date": "2006-05-17",
+   "date_basis": "决赛日：2-1 阿森纳（巴黎，法兰西大球场）。",
+   "match_id": null,
+   "note": "未出场决赛：梅西伤愈后随队前往但未进入决赛比赛名单。该届欧冠出场 6 次、进 1 球，官方及通行口径算在他名下。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final",
+    "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+   ],
+   "name_es": "Liga de Campeones de la UEFA",
+   "ref_match": "2006-03-07-chelsea",
+   "ref_why": "title won without Messi on the pitch: his last match for the team that season before it (or the first, if none before)"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2006-2007",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2006",
+   "season": "2006-2007",
+   "date": "2006-08-20",
+   "date_basis": "两回合制取第二回合：次回合主场 3-0 西班牙人（首回合客场 1-0），总比分 4-0。",
+   "match_id": "2006-08-20-espanyol",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2006_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "argentina-u23_olympic-gold_2008-2009",
+   "scope": "national",
+   "team": "Argentina U23",
+   "trophy": "olympic-gold",
+   "name_zh": "奥运会金牌",
+   "name_en": "Olympic gold medal",
+   "edition": "2008",
+   "season": "2008-2009",
+   "date": "2008-08-23",
+   "date_basis": "金牌战：1-0 尼日利亚（北京国家体育场），梅西助攻迪马利亚。",
+   "match_id": "2008-08-23-nigeria-u23",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men's_tournament"
+   ],
+   "name_es": "Medalla de oro olímpica"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2008-2009",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2008-2009",
+   "season": "2008-2009",
+   "date": "2009-05-13",
+   "date_basis": "决赛日：决赛 4-1 毕尔巴鄂竞技（瓦伦西亚，梅斯塔利亚）。",
+   "match_id": "2009-05-13-athletic-bilbao",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2008%E2%80%9309_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "barcelona_la-liga_2008-2009",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2008-2009",
+   "season": "2008-2009",
+   "date": "2009-05-16",
+   "date_basis": "数学锁定日：皇马客场 2-3 负比利亚雷亚尔，巴萨提前三轮夺冠（巴萨次日 5-17 才比赛）。梅西当天无比赛。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2008%E2%80%9309_La_Liga"
+   ],
+   "name_es": "LaLiga",
+   "ref_match": "2009-05-13-athletic-bilbao",
+   "ref_why": "title won without Messi on the pitch: his last match for the team that season before it (or the first, if none before)"
+  },
+  {
+   "id": "barcelona_champions-league_2008-2009",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "champions-league",
+   "name_zh": "欧冠冠军",
+   "name_en": "UEFA Champions League",
+   "edition": "2008-2009",
+   "season": "2008-2009",
+   "date": "2009-05-27",
+   "date_basis": "决赛日：决赛 2-0 曼联（罗马），梅西头球打进第二球。",
+   "match_id": "2009-05-27-manchester-united",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final"
+   ],
+   "name_es": "Liga de Campeones de la UEFA"
+  },
+  {
+   "id": "individual_champions-league-top-scorer_2008-2009",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "champions-league-top-scorer",
+   "name_zh": "欧冠最佳射手",
+   "name_en": "UEFA Champions League top scorer",
+   "edition": "2008-2009",
+   "season": "2008-2009",
+   "date": "2009-05-27",
+   "date_basis": "决赛日数据确定：9 球。",
+   "match_id": "2009-05-27-manchester-united",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+   ],
+   "name_es": "Máximo goleador de la Liga de Campeones"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2009-2010",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2009",
+   "season": "2009-2010",
+   "date": "2009-08-23",
+   "date_basis": "两回合制取第二回合：次回合主场 3-0 毕尔巴鄂竞技（首回合客场 2-1），总比分 5-1。",
+   "match_id": "2009-08-23-athletic-bilbao",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2009_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "individual_uefa-best-player-in-europe_2008-2009",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "uefa-best-player-in-europe",
+   "name_zh": "欧足联欧洲最佳球员",
+   "name_en": "UEFA Best Player in Europe Award",
+   "edition": "2008-2009",
+   "season": "2009-2010",
+   "date": "2009-08-27",
+   "date_basis": "颁奖日：摩纳哥欧冠小组赛抽签仪式（同时获最佳前锋）。",
+   "match_id": null,
+   "note": "用户 2026-12-06：和 2011 年起的欧足联欧洲最佳球员是同一个奖，合并计入。当年的奖项名是「欧足联年度最佳俱乐部球员」（UEFA Club Footballer of the Year）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/UEFA_Club_Footballer_of_the_Year",
+    "https://www.uefa.com/uefasupercup/news/0250-0c50f2408efc-250d73ed16cf-1000--messi-recognised-as-europe-s-finest"
+   ],
+   "orig_trophy": "uefa-club-footballer-of-the-year",
+   "orig_name_zh": "欧足联年度最佳俱乐部球员",
+   "orig_name_en": "UEFA Club Footballer of the Year",
+   "name_es": "Mejor Jugador de Europa de la UEFA",
+   "orig_name_es": "Mejor Futbolista de Clubes de la UEFA",
+   "ref_match": "2009-05-27-manchester-united",
+   "ref_why": "season award: last club match of 2008-2009"
+  },
+  {
+   "id": "barcelona_uefa-super-cup_2009-2010",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "uefa-super-cup",
+   "name_zh": "欧洲超级杯冠军",
+   "name_en": "UEFA Super Cup",
+   "edition": "2009",
+   "season": "2009-2010",
+   "date": "2009-08-28",
+   "date_basis": "决赛日：加时 1-0 顿涅茨克矿工（摩纳哥），梅西助攻佩德罗制胜。",
+   "match_id": "2009-08-28-shakhtar-donetsk",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+   ],
+   "name_es": "Supercopa de Europa"
+  },
+  {
+   "id": "individual_ballon-dor_2009",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "ballon-dor",
+   "name_zh": "金球奖",
+   "name_en": "Ballon d'Or",
+   "edition": "2009",
+   "season": "2009-2010",
+   "date": "2009-12-01",
+   "date_basis": "《法国足球》公布日（473 分，创当时分差纪录）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2009_Ballon_d'Or"
+   ],
+   "name_es": "Balón de Oro",
+   "ref_match": "2009-11-29-real-madrid",
+   "ref_why": "Ballon d'Or 2009: period to 2009-12-31, before the ceremony"
+  },
+  {
+   "id": "barcelona_club-world-cup_2009-2010",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "club-world-cup",
+   "name_zh": "世俱杯冠军",
+   "name_en": "FIFA Club World Cup",
+   "edition": "2009",
+   "season": "2009-2010",
+   "date": "2009-12-19",
+   "date_basis": "决赛日：决赛加时 2-1 拉普拉塔大学生（阿布扎比），梅西加时胸部攻入制胜球。",
+   "match_id": "2009-12-19-estudiantes",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup"
+   ],
+   "name_es": "Mundial de Clubes"
+  },
+  {
+   "id": "individual_club-world-cup-golden-ball_2009",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "club-world-cup-golden-ball",
+   "name_zh": "世俱杯金球奖",
+   "name_en": "FIFA Club World Cup Golden Ball",
+   "edition": "2009",
+   "season": "2009-2010",
+   "date": "2009-12-19",
+   "date_basis": "决赛日赛后颁发。",
+   "match_id": "2009-12-19-estudiantes",
+   "note": "清单外补充。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup"
+   ],
+   "name_es": "Balón de Oro del Mundial de Clubes"
+  },
+  {
+   "id": "individual_fifa-world-player_2009",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "fifa-world-player",
+   "name_zh": "世界足球先生",
+   "name_en": "FIFA World Player of the Year",
+   "edition": "2009",
+   "season": "2009-2010",
+   "date": "2009-12-21",
+   "date_basis": "颁奖典礼日（苏黎世）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2009_FIFA_World_Player_of_the_Year"
+   ],
+   "name_es": "Jugador Mundial de la FIFA",
+   "ref_match": "2009-12-19-estudiantes",
+   "ref_why": "FIFA award 2009: voting period to 2009-12-31, before the ceremony"
+  },
+  {
+   "id": "barcelona_la-liga_2009-2010",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2009-2010",
+   "season": "2009-2010",
+   "date": "2010-05-16",
+   "date_basis": "数学锁定日：末轮主场 4-0 巴拉多利德后夺冠（99 分）。梅西首发并进 2 球。",
+   "match_id": "2010-05-16-real-valladolid",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2009%E2%80%9310_La_Liga",
+    "https://en.wikipedia.org/wiki/2009%E2%80%9310_FC_Barcelona_season"
+   ],
+   "name_es": "LaLiga"
+  },
+  {
+   "id": "individual_european-golden-shoe_2009-2010",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "european-golden-shoe",
+   "name_zh": "欧洲金靴",
+   "name_en": "European Golden Shoe",
+   "edition": "2009-2010",
+   "season": "2009-2010",
+   "date": "2010-05-16",
+   "date_basis": "按西甲末轮日：34 球 / 68 分。",
+   "match_id": "2010-05-16-real-valladolid",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/European_Golden_Shoe"
+   ],
+   "name_es": "Bota de Oro"
+  },
+  {
+   "id": "individual_pichichi_2009-2010",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2009-2010",
+   "season": "2009-2010",
+   "date": "2010-05-16",
+   "date_basis": "西甲末轮日数据确定：34 球。",
+   "match_id": "2010-05-16-real-valladolid",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2009%E2%80%9310_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi"
+  },
+  {
+   "id": "individual_champions-league-top-scorer_2009-2010",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "champions-league-top-scorer",
+   "name_zh": "欧冠最佳射手",
+   "name_en": "UEFA Champions League top scorer",
+   "edition": "2009-2010",
+   "season": "2009-2010",
+   "date": "2010-05-22",
+   "date_basis": "决赛日数据确定：8 球（决赛国米 vs 拜仁，奥利奇 7 球未能追上）。梅西当天无比赛。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+   ],
+   "name_es": "Máximo goleador de la Liga de Campeones",
+   "ref_match": "2010-04-28-inter-milan",
+   "ref_why": "season award: last Champions League match of 2009-2010"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2010-2011",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2010",
+   "season": "2010-2011",
+   "date": "2010-08-21",
+   "date_basis": "两回合制取第二回合：次回合主场 4-0 塞维利亚（首回合客场 1-3），总比分 5-3，梅西帽子戏法。",
+   "match_id": "2010-08-21-sevilla",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2010_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "individual_ballon-dor_2010",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "ballon-dor",
+   "name_zh": "国际足联金球奖",
+   "name_en": "FIFA Ballon d'Or",
+   "edition": "2010",
+   "season": "2010-2011",
+   "date": "2011-01-10",
+   "date_basis": "颁奖典礼日（苏黎世，FIFA 金球奖）。",
+   "match_id": null,
+   "note": "2010–2015 年金球奖与 FIFA 世界足球先生合并为 FIFA 金球奖；计入金球奖 8 次。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2010_FIFA_Ballon_d'Or"
+   ],
+   "also": [
+    "fifa-world-player"
+   ],
+   "name_es": "Balón de Oro de la FIFA",
+   "ref_match": "2010-12-21-athletic-bilbao",
+   "ref_why": "Ballon d'Or 2010: period to 2010-12-31, before the ceremony"
+  },
+  {
+   "id": "barcelona_la-liga_2010-2011",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2010-2011",
+   "season": "2010-2011",
+   "date": "2011-05-11",
+   "date_basis": "数学锁定日：客场 1-1 莱万特后夺冠（提前两轮）。梅西首发。",
+   "match_id": "2011-05-11-levante",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2010%E2%80%9311_La_Liga",
+    "https://en.wikipedia.org/wiki/2010%E2%80%9311_FC_Barcelona_season"
+   ],
+   "name_es": "LaLiga"
+  },
+  {
+   "id": "barcelona_champions-league_2010-2011",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "champions-league",
+   "name_zh": "欧冠冠军",
+   "name_en": "UEFA Champions League",
+   "edition": "2010-2011",
+   "season": "2010-2011",
+   "date": "2011-05-28",
+   "date_basis": "决赛日：决赛 3-1 曼联（伦敦温布利），梅西进球并当选全场最佳。",
+   "match_id": "2011-05-28-manchester-united",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2011_UEFA_Champions_League_final"
+   ],
+   "name_es": "Liga de Campeones de la UEFA"
+  },
+  {
+   "id": "individual_champions-league-top-scorer_2010-2011",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "champions-league-top-scorer",
+   "name_zh": "欧冠最佳射手",
+   "name_en": "UEFA Champions League top scorer",
+   "edition": "2010-2011",
+   "season": "2010-2011",
+   "date": "2011-05-28",
+   "date_basis": "决赛日数据确定：12 球。",
+   "match_id": "2011-05-28-manchester-united",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2010%E2%80%9311_UEFA_Champions_League"
+   ],
+   "name_es": "Máximo goleador de la Liga de Campeones"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2011-2012",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2011",
+   "season": "2011-2012",
+   "date": "2011-08-17",
+   "date_basis": "两回合制取第二回合：次回合主场 3-2 皇马（首回合客场 2-2），总比分 5-4。",
+   "match_id": "2011-08-17-real-madrid",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2011_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "individual_uefa-best-player-in-europe_2010-2011",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "uefa-best-player-in-europe",
+   "name_zh": "欧足联欧洲最佳球员",
+   "name_en": "UEFA Best Player in Europe Award",
+   "edition": "2010-2011",
+   "season": "2011-2012",
+   "date": "2011-08-25",
+   "date_basis": "颁奖日：摩纳哥欧冠抽签仪式（首届）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/UEFA_Men's_Player_of_the_Year_Award",
+    "https://www.uefa.com/insideuefa/news/01f4-0e795fedd8f7-e512920e3881-1000--messi-wins-uefa-best-player-in-europe-award-2010-11/"
+   ],
+   "name_es": "Mejor Jugador de Europa de la UEFA",
+   "ref_match": "2011-05-28-manchester-united",
+   "ref_why": "season award: last club match of 2010-2011"
+  },
+  {
+   "id": "barcelona_uefa-super-cup_2011-2012",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "uefa-super-cup",
+   "name_zh": "欧洲超级杯冠军",
+   "name_en": "UEFA Super Cup",
+   "edition": "2011",
+   "season": "2011-2012",
+   "date": "2011-08-26",
+   "date_basis": "决赛日：2-0 波尔图（摩纳哥），梅西进球。",
+   "match_id": "2011-08-26-fc-porto",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2011_UEFA_Super_Cup"
+   ],
+   "name_es": "Supercopa de Europa"
+  },
+  {
+   "id": "barcelona_club-world-cup_2011-2012",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "club-world-cup",
+   "name_zh": "世俱杯冠军",
+   "name_en": "FIFA Club World Cup",
+   "edition": "2011",
+   "season": "2011-2012",
+   "date": "2011-12-18",
+   "date_basis": "决赛日：决赛 4-0 桑托斯（横滨），梅西 2 球。",
+   "match_id": "2011-12-18-santos",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup"
+   ],
+   "name_es": "Mundial de Clubes"
+  },
+  {
+   "id": "individual_club-world-cup-golden-ball_2011",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "club-world-cup-golden-ball",
+   "name_zh": "世俱杯金球奖",
+   "name_en": "FIFA Club World Cup Golden Ball",
+   "edition": "2011",
+   "season": "2011-2012",
+   "date": "2011-12-18",
+   "date_basis": "决赛日赛后颁发。",
+   "match_id": "2011-12-18-santos",
+   "note": "清单外补充。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup"
+   ],
+   "name_es": "Balón de Oro del Mundial de Clubes"
+  },
+  {
+   "id": "individual_ballon-dor_2011",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "ballon-dor",
+   "name_zh": "国际足联金球奖",
+   "name_en": "FIFA Ballon d'Or",
+   "edition": "2011",
+   "season": "2011-2012",
+   "date": "2012-01-09",
+   "date_basis": "颁奖典礼日（苏黎世，FIFA 金球奖）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2011_FIFA_Ballon_d'Or"
+   ],
+   "also": [
+    "fifa-world-player"
+   ],
+   "name_es": "Balón de Oro de la FIFA",
+   "ref_match": "2011-12-18-santos",
+   "ref_why": "Ballon d'Or 2011: period to 2011-12-31, before the ceremony"
+  },
+  {
+   "id": "individual_european-golden-shoe_2011-2012",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "european-golden-shoe",
+   "name_zh": "欧洲金靴",
+   "name_en": "European Golden Shoe",
+   "edition": "2011-2012",
+   "season": "2011-2012",
+   "date": "2012-05-13",
+   "date_basis": "按西甲收官日：50 球 / 100 分。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/European_Golden_Shoe"
+   ],
+   "name_es": "Bota de Oro",
+   "ref_match": "2012-05-12-real-betis",
+   "ref_why": "season award: last La Liga match of 2011-2012"
+  },
+  {
+   "id": "individual_pichichi_2011-2012",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2011-2012",
+   "season": "2011-2012",
+   "date": "2012-05-13",
+   "date_basis": "西甲收官日数据确定：50 球（单赛季纪录）。巴萨末轮在 5-12（客场 2-2 贝蒂斯，梅西未进球），C 罗 5-13 踢完最后一场后以 46 球收官。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2011%E2%80%9312_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi",
+   "ref_match": "2012-05-12-real-betis",
+   "ref_why": "season award: last La Liga match of 2011-2012"
+  },
+  {
+   "id": "individual_champions-league-top-scorer_2011-2012",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "champions-league-top-scorer",
+   "name_zh": "欧冠最佳射手",
+   "name_en": "UEFA Champions League top scorer",
+   "edition": "2011-2012",
+   "season": "2011-2012",
+   "date": "2012-05-19",
+   "date_basis": "决赛日数据确定：14 球（决赛拜仁 vs 切尔西，戈麦斯 12 球未能追上）。梅西当天无比赛。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2011%E2%80%9312_UEFA_Champions_League"
+   ],
+   "name_es": "Máximo goleador de la Liga de Campeones",
+   "ref_match": "2012-04-24-chelsea",
+   "ref_why": "season award: last Champions League match of 2011-2012"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2011-2012",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2011-2012",
+   "season": "2011-2012",
+   "date": "2012-05-25",
+   "date_basis": "决赛日：决赛 3-0 毕尔巴鄂竞技（马德里，卡尔德隆）。",
+   "match_id": "2012-05-25-athletic-bilbao",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2011%E2%80%9312_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "individual_ballon-dor_2012",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "ballon-dor",
+   "name_zh": "国际足联金球奖",
+   "name_en": "FIFA Ballon d'Or",
+   "edition": "2012",
+   "season": "2012-2013",
+   "date": "2013-01-07",
+   "date_basis": "颁奖典礼日（苏黎世，FIFA 金球奖）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2012_FIFA_Ballon_d'Or"
+   ],
+   "also": [
+    "fifa-world-player"
+   ],
+   "name_es": "Balón de Oro de la FIFA",
+   "ref_match": "2012-12-22-real-valladolid",
+   "ref_why": "Ballon d'Or 2012: period to 2012-12-31, before the ceremony"
+  },
+  {
+   "id": "barcelona_la-liga_2012-2013",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2012-2013",
+   "season": "2012-2013",
+   "date": "2013-05-11",
+   "date_basis": "数学锁定日：皇马客场 1-1 平西班牙人，巴萨提前夺冠（巴萨次日 5-12 客场对马竞）。梅西当天无比赛。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2012%E2%80%9313_La_Liga",
+    "https://en.wikipedia.org/wiki/2012%E2%80%9313_FC_Barcelona_season"
+   ],
+   "name_es": "LaLiga",
+   "ref_match": "2013-05-05-real-betis",
+   "ref_why": "title won without Messi on the pitch: his last match for the team that season before it (or the first, if none before)"
+  },
+  {
+   "id": "individual_european-golden-shoe_2012-2013",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "european-golden-shoe",
+   "name_zh": "欧洲金靴",
+   "name_en": "European Golden Shoe",
+   "edition": "2012-2013",
+   "season": "2012-2013",
+   "date": "2013-06-01",
+   "date_basis": "按西甲收官日：46 球 / 92 分。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/European_Golden_Shoe"
+   ],
+   "name_es": "Bota de Oro",
+   "ref_match": "2013-05-12-atletico-madrid",
+   "ref_why": "season award: last La Liga match of 2012-2013"
+  },
+  {
+   "id": "individual_pichichi_2012-2013",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2012-2013",
+   "season": "2012-2013",
+   "date": "2013-06-01",
+   "date_basis": "西甲收官日数据确定：46 球。梅西因伤未踢末轮。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2012%E2%80%9313_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi",
+   "ref_match": "2013-05-12-atletico-madrid",
+   "ref_why": "season award: last La Liga match of 2012-2013"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2013-2014",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2013",
+   "season": "2013-2014",
+   "date": "2013-08-28",
+   "date_basis": "两回合制取第二回合：次回合主场 0-0 马竞（首回合客场 1-1），客场进球夺冠。",
+   "match_id": "2013-08-28-atletico-madrid",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2013_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "individual_world-cup-golden-ball_2014",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "world-cup-golden-ball",
+   "name_zh": "世界杯金球奖",
+   "name_en": "FIFA World Cup Golden Ball",
+   "edition": "2014",
+   "season": "2013-2014",
+   "date": "2014-07-13",
+   "date_basis": "决赛日赛后颁发（阿根廷 0-1 德国获亚军）。",
+   "match_id": "2014-07-13-germany",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_awards"
+   ],
+   "name_es": "Balón de Oro del Mundial"
+  },
+  {
+   "id": "barcelona_la-liga_2014-2015",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2014-2015",
+   "season": "2014-2015",
+   "date": "2015-05-17",
+   "date_basis": "数学锁定日：第37轮客场 1-0 马竞后夺冠（提前一轮），梅西打进唯一进球。",
+   "match_id": "2015-05-17-atletico-madrid",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2014%E2%80%9315_La_Liga"
+   ],
+   "name_es": "LaLiga"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2014-2015",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2014-2015",
+   "season": "2014-2015",
+   "date": "2015-05-30",
+   "date_basis": "决赛日：决赛 3-1 毕尔巴鄂竞技（诺坎普）。",
+   "match_id": "2015-05-30-athletic-bilbao",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2014%E2%80%9315_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "barcelona_champions-league_2014-2015",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "champions-league",
+   "name_zh": "欧冠冠军",
+   "name_en": "UEFA Champions League",
+   "edition": "2014-2015",
+   "season": "2014-2015",
+   "date": "2015-06-06",
+   "date_basis": "决赛日：决赛 3-1 尤文图斯（柏林）。",
+   "match_id": "2015-06-06-juventus",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final"
+   ],
+   "name_es": "Liga de Campeones de la UEFA"
+  },
+  {
+   "id": "individual_champions-league-top-scorer_2014-2015",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "champions-league-top-scorer",
+   "name_zh": "欧冠最佳射手",
+   "name_en": "UEFA Champions League top scorer",
+   "edition": "2014-2015",
+   "season": "2014-2015",
+   "date": "2015-06-06",
+   "date_basis": "决赛日数据确定：10 球，与内马尔、C 罗并列。",
+   "match_id": "2015-06-06-juventus",
+   "note": "并列最佳射手（内马尔、C 罗同为 10 球）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Champions_League"
+   ],
+   "name_es": "Máximo goleador de la Liga de Campeones"
+  },
+  {
+   "id": "individual_copa-america-best-player_2015",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "copa-america-best-player",
+   "name_zh": "美洲杯最佳球员",
+   "name_en": "Copa América Best Player",
+   "edition": "2015",
+   "season": "2014-2015",
+   "date": "2015-07-04",
+   "date_basis": "决赛日（阿根廷点球负智利获亚军）。",
+   "match_id": "2015-07-04-chile",
+   "note": "有分歧：梅西被评为赛事最佳球员，但据报道他在颁奖时拒绝领取，奖杯被撤下。英文维基 Honours 及 2015 美洲杯条目仍列他为最佳球员（Copa América awards 条目加注\"拒领\"）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2015_Copa_Am%C3%A9rica",
+    "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_awards"
+   ],
+   "name_es": "Mejor jugador de la Copa América"
+  },
+  {
+   "id": "barcelona_uefa-super-cup_2015-2016",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "uefa-super-cup",
+   "name_zh": "欧洲超级杯冠军",
+   "name_en": "UEFA Super Cup",
+   "edition": "2015",
+   "season": "2015-2016",
+   "date": "2015-08-11",
+   "date_basis": "决赛日：加时 5-4 塞维利亚（第比利斯），梅西两个任意球。",
+   "match_id": "2015-08-11-sevilla",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2015_UEFA_Super_Cup"
+   ],
+   "name_es": "Supercopa de Europa"
+  },
+  {
+   "id": "individual_uefa-best-player-in-europe_2014-2015",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "uefa-best-player-in-europe",
+   "name_zh": "欧足联欧洲最佳球员",
+   "name_en": "UEFA Best Player in Europe Award",
+   "edition": "2014-2015",
+   "season": "2015-2016",
+   "date": "2015-08-27",
+   "date_basis": "颁奖日：摩纳哥欧冠抽签仪式。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/UEFA_Men's_Player_of_the_Year_Award",
+    "https://www.uefa.com/news-media/news/0253-0d8010f4daf5-96e9bd17274b-1000--messi-named-best-player-in-europe-for-second-time/"
+   ],
+   "name_es": "Mejor Jugador de Europa de la UEFA",
+   "ref_match": "2015-06-06-juventus",
+   "ref_why": "season award: last club match of 2014-2015"
+  },
+  {
+   "id": "barcelona_club-world-cup_2015-2016",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "club-world-cup",
+   "name_zh": "世俱杯冠军",
+   "name_en": "FIFA Club World Cup",
+   "edition": "2015",
+   "season": "2015-2016",
+   "date": "2015-12-20",
+   "date_basis": "决赛日：决赛 3-0 河床（横滨），梅西进球。",
+   "match_id": "2015-12-20-river-plate",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2015_FIFA_Club_World_Cup"
+   ],
+   "name_es": "Mundial de Clubes"
+  },
+  {
+   "id": "individual_ballon-dor_2015",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "ballon-dor",
+   "name_zh": "国际足联金球奖",
+   "name_en": "FIFA Ballon d'Or",
+   "edition": "2015",
+   "season": "2015-2016",
+   "date": "2016-01-11",
+   "date_basis": "颁奖典礼日（苏黎世，FIFA 金球奖）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2015_FIFA_Ballon_d'Or"
+   ],
+   "also": [
+    "fifa-world-player"
+   ],
+   "name_es": "Balón de Oro de la FIFA",
+   "ref_match": "2015-12-30-real-betis",
+   "ref_why": "Ballon d'Or 2015: period to 2015-12-31, before the ceremony"
+  },
+  {
+   "id": "barcelona_la-liga_2015-2016",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2015-2016",
+   "season": "2015-2016",
+   "date": "2016-05-14",
+   "date_basis": "数学锁定日：末轮客场 3-0 格拉纳达后夺冠。梅西首发。",
+   "match_id": "2016-05-14-granada",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2015%E2%80%9316_La_Liga",
+    "https://en.wikipedia.org/wiki/2015%E2%80%9316_FC_Barcelona_season"
+   ],
+   "name_es": "LaLiga"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2015-2016",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2015-2016",
+   "season": "2015-2016",
+   "date": "2016-05-22",
+   "date_basis": "决赛日：决赛加时 2-0 塞维利亚（马德里，卡尔德隆）。",
+   "match_id": "2016-05-22-sevilla",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2015%E2%80%9316_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2016-2017",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2016",
+   "season": "2016-2017",
+   "date": "2016-08-17",
+   "date_basis": "两回合制取第二回合：次回合主场 3-0 塞维利亚（首回合客场 2-0），总比分 5-0。",
+   "match_id": "2016-08-17-sevilla",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2016_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "individual_european-golden-shoe_2016-2017",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "european-golden-shoe",
+   "name_zh": "欧洲金靴",
+   "name_en": "European Golden Shoe",
+   "edition": "2016-2017",
+   "season": "2016-2017",
+   "date": "2017-05-21",
+   "date_basis": "按西甲末轮日：37 球 / 74 分。",
+   "match_id": "2017-05-21-eibar",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/European_Golden_Shoe"
+   ],
+   "name_es": "Bota de Oro"
+  },
+  {
+   "id": "individual_pichichi_2016-2017",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2016-2017",
+   "season": "2016-2017",
+   "date": "2017-05-21",
+   "date_basis": "西甲末轮日数据确定：37 球（当天主场 4-2 埃瓦尔，梅西 2 球）。",
+   "match_id": "2017-05-21-eibar",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2016%E2%80%9317_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2016-2017",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2016-2017",
+   "season": "2016-2017",
+   "date": "2017-05-27",
+   "date_basis": "决赛日：决赛 3-1 阿拉维斯（马德里，卡尔德隆）。",
+   "match_id": "2017-05-27-alaves",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2016%E2%80%9317_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2017-2018",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2017-2018",
+   "season": "2017-2018",
+   "date": "2018-04-21",
+   "date_basis": "决赛日：决赛 5-0 塞维利亚（马德里，万达大都会）。",
+   "match_id": "2018-04-21-sevilla",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2017%E2%80%9318_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "barcelona_la-liga_2017-2018",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2017-2018",
+   "season": "2017-2018",
+   "date": "2018-04-29",
+   "date_basis": "数学锁定日：客场 4-2 拉科鲁尼亚后夺冠（提前四轮），梅西帽子戏法。",
+   "match_id": "2018-04-29-deportivo-la-coruna",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2017%E2%80%9318_La_Liga"
+   ],
+   "name_es": "LaLiga"
+  },
+  {
+   "id": "individual_european-golden-shoe_2017-2018",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "european-golden-shoe",
+   "name_zh": "欧洲金靴",
+   "name_en": "European Golden Shoe",
+   "edition": "2017-2018",
+   "season": "2017-2018",
+   "date": "2018-05-20",
+   "date_basis": "按西甲末轮日：34 球 / 68 分。",
+   "match_id": "2018-05-20-real-sociedad",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/European_Golden_Shoe"
+   ],
+   "name_es": "Bota de Oro"
+  },
+  {
+   "id": "individual_pichichi_2017-2018",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2017-2018",
+   "season": "2017-2018",
+   "date": "2018-05-20",
+   "date_basis": "西甲末轮日数据确定：34 球（当天主场 1-0 皇家社会，梅西替补登场）。",
+   "match_id": "2018-05-20-real-sociedad",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2017%E2%80%9318_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi"
+  },
+  {
+   "id": "barcelona_supercopa-de-espana_2018-2019",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "supercopa-de-espana",
+   "name_zh": "西班牙超级杯冠军",
+   "name_en": "Supercopa de España",
+   "edition": "2018",
+   "season": "2018-2019",
+   "date": "2018-08-12",
+   "date_basis": "决赛日：单场决赛 2-1 塞维利亚（摩洛哥丹吉尔），梅西出任第一队长后的首冠。",
+   "match_id": "2018-08-12-sevilla",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2018_Supercopa_de_Espa%C3%B1a"
+   ],
+   "name_es": "Supercopa de España"
+  },
+  {
+   "id": "barcelona_la-liga_2018-2019",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "la-liga",
+   "name_zh": "西甲冠军",
+   "name_en": "La Liga",
+   "edition": "2018-2019",
+   "season": "2018-2019",
+   "date": "2019-04-27",
+   "date_basis": "数学锁定日：主场 1-0 莱万特后夺冠（提前三轮），梅西替补登场打进唯一进球。",
+   "match_id": "2019-04-27-levante",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2018%E2%80%9319_La_Liga",
+    "https://en.wikipedia.org/wiki/2018%E2%80%9319_FC_Barcelona_season"
+   ],
+   "name_es": "LaLiga"
+  },
+  {
+   "id": "individual_european-golden-shoe_2018-2019",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "european-golden-shoe",
+   "name_zh": "欧洲金靴",
+   "name_en": "European Golden Shoe",
+   "edition": "2018-2019",
+   "season": "2018-2019",
+   "date": "2019-05-19",
+   "date_basis": "按西甲末轮日：36 球 / 72 分。",
+   "match_id": "2019-05-19-eibar",
+   "note": "严格的数学锁定要到 2019-05-24 法甲末轮（姆巴佩最终 33 球）；这里与其他赛季统一取西甲末轮日。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/European_Golden_Shoe"
+   ],
+   "name_es": "Bota de Oro"
+  },
+  {
+   "id": "individual_pichichi_2018-2019",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2018-2019",
+   "season": "2018-2019",
+   "date": "2019-05-19",
+   "date_basis": "西甲末轮日数据确定：36 球（当天客场 2-2 埃瓦尔，梅西 2 球）。",
+   "match_id": "2019-05-19-eibar",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2018%E2%80%9319_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi"
+  },
+  {
+   "id": "individual_champions-league-top-scorer_2018-2019",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "champions-league-top-scorer",
+   "name_zh": "欧冠最佳射手",
+   "name_en": "UEFA Champions League top scorer",
+   "edition": "2018-2019",
+   "season": "2018-2019",
+   "date": "2019-06-01",
+   "date_basis": "决赛日数据确定：12 球（巴萨止步半决赛）。梅西当天无比赛。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2018%E2%80%9319_UEFA_Champions_League"
+   ],
+   "name_es": "Máximo goleador de la Liga de Campeones",
+   "ref_match": "2019-05-07-liverpool",
+   "ref_why": "season award: last Champions League match of 2018-2019"
+  },
+  {
+   "id": "individual_fifa-world-player_2019",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "fifa-world-player",
+   "name_zh": "世界足球先生",
+   "name_en": "FIFA World Player of the Year",
+   "edition": "2019",
+   "season": "2019-2020",
+   "date": "2019-09-23",
+   "date_basis": "颁奖典礼日（米兰斯卡拉歌剧院）。",
+   "match_id": null,
+   "note": "原奖项名：国际足联最佳男足球员（The Best FIFA Men's Player）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/The_Best_FIFA_Football_Awards_2019"
+   ],
+   "name_es": "Jugador Mundial de la FIFA",
+   "ref_match": "2019-07-06-chile",
+   "ref_why": "FIFA award 2019: voting period to 2019-07-19, before the ceremony"
+  },
+  {
+   "id": "individual_ballon-dor_2019",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "ballon-dor",
+   "name_zh": "金球奖",
+   "name_en": "Ballon d'Or",
+   "edition": "2019",
+   "season": "2019-2020",
+   "date": "2019-12-02",
+   "date_basis": "颁奖典礼日（巴黎夏特莱剧院）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2019_Ballon_d'Or"
+   ],
+   "name_es": "Balón de Oro",
+   "ref_match": "2019-12-01-atletico-madrid",
+   "ref_why": "Ballon d'Or 2019: period to 2019-12-31, before the ceremony"
+  },
+  {
+   "id": "individual_laureus_2020",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "laureus",
+   "name_zh": "劳伦斯年度最佳男运动员",
+   "name_en": "Laureus World Sportsman of the Year",
+   "edition": "2020",
+   "season": "2019-2020",
+   "date": "2020-02-17",
+   "date_basis": "颁奖典礼日（柏林）。",
+   "match_id": null,
+   "note": "与刘易斯·汉密尔顿并列获奖（票数相同）；首位获此奖的足球运动员。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/Laureus_World_Sports_Award_for_Sportsman_of_the_Year",
+    "https://www.aljazeera.com/sports/2020/2/18/messi-hamilton-jointly-crowned-laureus-sportsman-of-the-year",
+    "https://www.fcbarcelona.com/en/news/1613453/messi-wins-the-laureus-award-for-best-sportsman-of-the-year"
+   ],
+   "name_es": "Premio Laureus al Mejor Deportista del Año",
+   "ref_match": "2019-12-21-alaves",
+   "ref_why": "Laureus 2020 honours 2019"
+  },
+  {
+   "id": "individual_pichichi_2019-2020",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2019-2020",
+   "season": "2019-2020",
+   "date": "2020-07-19",
+   "date_basis": "西甲末轮日数据确定：25 球（当天客场 5-0 阿拉维斯，梅西 2 球）。",
+   "match_id": "2020-07-19-alaves",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2019%E2%80%9320_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi"
+  },
+  {
+   "id": "barcelona_copa-del-rey_2020-2021",
+   "scope": "club",
+   "team": "Barcelona",
+   "trophy": "copa-del-rey",
+   "name_zh": "国王杯冠军",
+   "name_en": "Copa del Rey",
+   "edition": "2020-2021",
+   "season": "2020-2021",
+   "date": "2021-04-17",
+   "date_basis": "决赛日：决赛 4-0 毕尔巴鄂竞技（塞维利亚，卡图哈）。",
+   "match_id": "2021-04-17-athletic-bilbao",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2020%E2%80%9321_Copa_del_Rey"
+   ],
+   "name_es": "Copa del Rey"
+  },
+  {
+   "id": "individual_pichichi_2020-2021",
+   "scope": "individual",
+   "team": "Barcelona",
+   "trophy": "pichichi",
+   "name_zh": "西甲金靴（皮奇奇奖）",
+   "name_en": "Pichichi Trophy",
+   "edition": "2020-2021",
+   "season": "2020-2021",
+   "date": "2021-05-23",
+   "date_basis": "西甲收官日：30 球。梅西末轮（5-22 客场对埃瓦尔）获准缺席；主要竞争者本泽马、赫拉德·莫雷诺（均 23 球）5-22 已踢完，联赛 5-23 全部结束。",
+   "match_id": null,
+   "note": "实际悬念在 2021-05-22 已结束；取联赛正式收官日 5-23。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2020%E2%80%9321_La_Liga",
+    "https://en.wikipedia.org/wiki/Pichichi_Trophy"
+   ],
+   "name_es": "Trofeo Pichichi",
+   "ref_match": "2021-05-16-celta-vigo",
+   "ref_why": "season award: last La Liga match of 2020-2021"
+  },
+  {
+   "id": "argentina_copa-america_2020-2021",
+   "scope": "national",
+   "team": "Argentina",
+   "trophy": "copa-america",
+   "name_zh": "美洲杯冠军",
+   "name_en": "Copa América",
+   "edition": "2021",
+   "season": "2020-2021",
+   "date": "2021-07-10",
+   "date_basis": "决赛日：1-0 巴西（里约马拉卡纳）。",
+   "match_id": "2021-07-10-brazil",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica"
+   ],
+   "name_es": "Copa América"
+  },
+  {
+   "id": "individual_copa-america-best-player_2021",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "copa-america-best-player",
+   "name_zh": "美洲杯最佳球员",
+   "name_en": "Copa América Best Player",
+   "edition": "2021",
+   "season": "2020-2021",
+   "date": "2021-07-10",
+   "date_basis": "决赛日赛后公布。",
+   "match_id": "2021-07-10-brazil",
+   "note": "与内马尔并列最佳球员。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica",
+    "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_awards"
+   ],
+   "name_es": "Mejor jugador de la Copa América"
+  },
+  {
+   "id": "individual_copa-america-golden-boot_2021",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "copa-america-golden-boot",
+   "name_zh": "美洲杯金靴",
+   "name_en": "Copa América Golden Boot",
+   "edition": "2021",
+   "season": "2020-2021",
+   "date": "2021-07-10",
+   "date_basis": "决赛日数据确定：4 球（另有 5 次助攻）。",
+   "match_id": "2021-07-10-brazil",
+   "note": "与哥伦比亚的路易斯·迪亚斯同为 4 球。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica",
+    "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica_awards"
+   ],
+   "name_es": "Máximo goleador de la Copa América"
+  },
+  {
+   "id": "individual_ballon-dor_2021",
+   "scope": "individual",
+   "team": "Paris Saint-Germain",
+   "trophy": "ballon-dor",
+   "name_zh": "金球奖",
+   "name_en": "Ballon d'Or",
+   "edition": "2021",
+   "season": "2021-2022",
+   "date": "2021-11-29",
+   "date_basis": "颁奖典礼日（巴黎夏特莱剧院）。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2021_Ballon_d'Or"
+   ],
+   "name_es": "Balón de Oro",
+   "ref_match": "2021-11-28-st-etienne",
+   "ref_why": "Ballon d'Or 2021: period to 2021-12-31, before the ceremony"
+  },
+  {
+   "id": "paris-saint-germain_ligue-1_2021-2022",
+   "scope": "club",
+   "team": "Paris Saint-Germain",
+   "trophy": "ligue-1",
+   "name_zh": "法甲冠军",
+   "name_en": "Ligue 1",
+   "edition": "2021-2022",
+   "season": "2021-2022",
+   "date": "2022-04-23",
+   "date_basis": "数学锁定日：主场 1-1 朗斯后夺冠（提前四轮），梅西打进巴黎的进球。",
+   "match_id": "2022-04-23-lens",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2021%E2%80%9322_Ligue_1"
+   ],
+   "name_es": "Ligue 1"
+  },
+  {
+   "id": "argentina_finalissima_2021-2022",
+   "scope": "national",
+   "team": "Argentina",
+   "trophy": "finalissima",
+   "name_zh": "欧美杯冠军",
+   "name_en": "Finalissima (CONMEBOL–UEFA Cup of Champions)",
+   "edition": "2022",
+   "season": "2021-2022",
+   "date": "2022-06-01",
+   "date_basis": "决赛日：3-0 意大利（伦敦温布利），梅西 2 次助攻并当选全场最佳。",
+   "match_id": "2022-06-01-italy",
+   "note": "2026 年欧美杯（原定 2026-03-27 卢赛尔，西班牙 vs 阿根廷）已于 2026-03-15 被取消，没有第二座。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2022_Finalissima",
+    "https://en.wikipedia.org/wiki/2026_Finalissima"
+   ],
+   "name_es": "Finalissima"
+  },
+  {
+   "id": "paris-saint-germain_trophee-des-champions_2022-2023",
+   "scope": "club",
+   "team": "Paris Saint-Germain",
+   "trophy": "trophee-des-champions",
+   "name_zh": "法国超级杯冠军",
+   "name_en": "Trophée des Champions",
+   "edition": "2022",
+   "season": "2022-2023",
+   "date": "2022-07-31",
+   "date_basis": "决赛日：4-0 南特（特拉维夫），梅西进球。",
+   "match_id": "2022-07-31-nantes",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2022_Troph%C3%A9e_des_Champions"
+   ],
+   "name_es": "Supercopa de Francia"
+  },
+  {
+   "id": "argentina_world-cup_2022-2023",
+   "scope": "national",
+   "team": "Argentina",
+   "trophy": "world-cup",
+   "name_zh": "世界杯冠军",
+   "name_en": "FIFA World Cup",
+   "edition": "2022",
+   "season": "2022-2023",
+   "date": "2022-12-18",
+   "date_basis": "决赛日：3-3 法国，点球 4-2（卢赛尔），梅西 2 球。",
+   "match_id": "2022-12-18-france",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+   ],
+   "name_es": "Copa Mundial de la FIFA"
+  },
+  {
+   "id": "individual_world-cup-golden-ball_2022",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "world-cup-golden-ball",
+   "name_zh": "世界杯金球奖",
+   "name_en": "FIFA World Cup Golden Ball",
+   "edition": "2022",
+   "season": "2022-2023",
+   "date": "2022-12-18",
+   "date_basis": "决赛日赛后颁发；史上唯一两次获奖者。",
+   "match_id": "2022-12-18-france",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_awards"
+   ],
+   "name_es": "Balón de Oro del Mundial"
+  },
+  {
+   "id": "individual_world-cup-silver-boot_2022",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "world-cup-silver-boot",
+   "name_zh": "世界杯银靴",
+   "name_en": "FIFA World Cup Silver Boot",
+   "edition": "2022",
+   "season": "2022-2023",
+   "date": "2022-12-18",
+   "date_basis": "决赛日数据确定：7 球 3 助攻，仅次于姆巴佩（8 球）。",
+   "match_id": "2022-12-18-france",
+   "note": "梅西从未获得世界杯金靴；这是银靴。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "https://en.wikipedia.org/wiki/FIFA_World_Cup_awards"
+   ],
+   "name_es": "Bota de Plata del Mundial"
+  },
+  {
+   "id": "individual_fifa-world-player_2022",
+   "scope": "individual",
+   "team": "Paris Saint-Germain",
+   "trophy": "fifa-world-player",
+   "name_zh": "世界足球先生",
+   "name_en": "FIFA World Player of the Year",
+   "edition": "2022",
+   "season": "2022-2023",
+   "date": "2023-02-27",
+   "date_basis": "颁奖典礼日（巴黎）。",
+   "match_id": null,
+   "note": "原奖项名：国际足联最佳男足球员（The Best FIFA Men's Player）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/The_Best_FIFA_Football_Awards_2022"
+   ],
+   "name_es": "Jugador Mundial de la FIFA",
+   "ref_match": "2022-12-18-france",
+   "ref_why": "FIFA award 2022: voting period to 2022-12-18, before the ceremony"
+  },
+  {
+   "id": "individual_laureus_2023",
+   "scope": "individual",
+   "team": "Paris Saint-Germain",
+   "trophy": "laureus",
+   "name_zh": "劳伦斯年度最佳男运动员",
+   "name_en": "Laureus World Sportsman of the Year",
+   "edition": "2023",
+   "season": "2022-2023",
+   "date": "2023-05-08",
+   "date_basis": "颁奖典礼日（巴黎）。",
+   "match_id": null,
+   "note": "同晚阿根廷国家队获年度最佳团队。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/Laureus_World_Sports_Award_for_Sportsman_of_the_Year",
+    "https://www.thenationalnews.com/sport/football/2023/05/09/lionel-messi-wins-laureus-sports-award-but-which-athlete-has-won-the-most"
+   ],
+   "name_es": "Premio Laureus al Mejor Deportista del Año",
+   "ref_match": "2022-12-18-france",
+   "ref_why": "Laureus 2023 honours 2022"
+  },
+  {
+   "id": "paris-saint-germain_ligue-1_2022-2023",
+   "scope": "club",
+   "team": "Paris Saint-Germain",
+   "trophy": "ligue-1",
+   "name_zh": "法甲冠军",
+   "name_en": "Ligue 1",
+   "edition": "2022-2023",
+   "season": "2022-2023",
+   "date": "2023-05-27",
+   "date_basis": "数学锁定日：客场 1-1 斯特拉斯堡后夺冠（提前一轮），梅西打进巴黎的进球。",
+   "match_id": "2023-05-27-strasbourg",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2022%E2%80%9323_Ligue_1"
+   ],
+   "name_es": "Ligue 1"
+  },
+  {
+   "id": "inter-miami_leagues-cup_2023",
+   "scope": "club",
+   "team": "Inter Miami",
+   "trophy": "leagues-cup",
+   "name_zh": "北美联杯冠军",
+   "name_en": "Leagues Cup",
+   "edition": "2023",
+   "season": "2023",
+   "date": "2023-08-19",
+   "date_basis": "决赛日：1-1 纳什维尔，点球 10-9（纳什维尔 Geodis Park），梅西进球。",
+   "match_id": "2023-08-19-nashville-sc",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2023_Leagues_Cup",
+    "https://en.wikipedia.org/wiki/2023_Leagues_Cup_final"
+   ],
+   "name_es": "Leagues Cup"
+  },
+  {
+   "id": "individual_leagues-cup-best-player_2023",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "leagues-cup-best-player",
+   "name_zh": "北美联杯最佳球员",
+   "name_en": "Leagues Cup Best Player",
+   "edition": "2023",
+   "season": "2023",
+   "date": "2023-08-19",
+   "date_basis": "决赛日赛后颁发。",
+   "match_id": "2023-08-19-nashville-sc",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2023_Leagues_Cup"
+   ],
+   "name_es": "Mejor jugador de la Leagues Cup"
+  },
+  {
+   "id": "individual_leagues-cup-top-scorer_2023",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "leagues-cup-top-scorer",
+   "name_zh": "北美联杯金靴",
+   "name_en": "Leagues Cup Top Scorer",
+   "edition": "2023",
+   "season": "2023",
+   "date": "2023-08-19",
+   "date_basis": "决赛日数据确定：7 场 10 球。",
+   "match_id": "2023-08-19-nashville-sc",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2023_Leagues_Cup"
+   ],
+   "name_es": "Máximo goleador de la Leagues Cup"
+  },
+  {
+   "id": "individual_ballon-dor_2023",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "ballon-dor",
+   "name_zh": "金球奖",
+   "name_en": "Ballon d'Or",
+   "edition": "2023",
+   "season": "2023",
+   "date": "2023-10-30",
+   "date_basis": "颁奖典礼日（巴黎夏特莱剧院）；第 8 座。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2023_Ballon_d'Or"
+   ],
+   "name_es": "Balón de Oro",
+   "ref_match": "2023-08-19-nashville-sc",
+   "ref_why": "Ballon d'Or 2023: period to 2023-08-20, before the ceremony"
+  },
+  {
+   "id": "individual_fifa-world-player_2023",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "fifa-world-player",
+   "name_zh": "世界足球先生",
+   "name_en": "FIFA World Player of the Year",
+   "edition": "2023",
+   "season": "2024",
+   "date": "2024-01-15",
+   "date_basis": "颁奖典礼日（伦敦）；梅西未出席。",
+   "match_id": null,
+   "note": "与哈兰德同为 48 分，按规则以国家队队长票数胜出。 原奖项名：国际足联最佳男足球员（The Best FIFA Men's Player）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/The_Best_FIFA_Football_Awards_2023"
+   ],
+   "name_es": "Jugador Mundial de la FIFA",
+   "ref_match": "2023-08-19-nashville-sc",
+   "ref_why": "FIFA award 2023: voting period to 2023-08-20, before the ceremony"
+  },
+  {
+   "id": "argentina_copa-america_2024",
+   "scope": "national",
+   "team": "Argentina",
+   "trophy": "copa-america",
+   "name_zh": "美洲杯冠军",
+   "name_en": "Copa América",
+   "edition": "2024",
+   "season": "2024",
+   "date": "2024-07-15",
+   "date_basis": "决赛日：加时 1-0 哥伦比亚（迈阿密硬石体育场）。官方比赛日为当地时间 2024-07-14；开球因球迷入场混乱推迟 82 分钟，加时结束已过当地午夜。这里沿用 matches.json 的日期 2024-07-15 以便与比赛对齐。",
+   "match_id": "2024-07-15-colombia",
+   "note": "日期口径有分歧：官方/维基记 2024-07-14，本库比赛记录为 2024-07-15。梅西下半场伤退。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica_final"
+   ],
+   "name_es": "Copa América"
+  },
+  {
+   "id": "inter-miami_supporters-shield_2024",
+   "scope": "club",
+   "team": "Inter Miami",
+   "trophy": "supporters-shield",
+   "name_zh": "支持者盾",
+   "name_en": "Supporters' Shield",
+   "edition": "2024",
+   "season": "2024",
+   "date": "2024-10-02",
+   "date_basis": "数学锁定日：客场 3-2 哥伦布机员后提前两轮锁定常规赛第一，梅西 2 球。",
+   "match_id": "2024-10-02-columbus",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2024_Major_League_Soccer_season",
+    "https://www.mlssoccer.com/news/inter-miami-win-2024-mls-supporters-shield"
+   ],
+   "name_es": "Supporters' Shield"
+  },
+  {
+   "id": "individual_mls-mvp_2024",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "mls-mvp",
+   "name_zh": "美职联常规赛最有价值球员",
+   "name_en": "Landon Donovan MLS MVP",
+   "edition": "2024",
+   "season": "2024",
+   "date": "2024-12-06",
+   "date_basis": "MLS 官方公布日。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/Landon_Donovan_MVP_Award",
+    "https://www.mlssoccer.com/news/inter-miami-s-lionel-messi-named-2024-landon-donovan-mls-mvp"
+   ],
+   "name_es": "MVP de la MLS (Premio Landon Donovan)",
+   "ref_match": "2024-10-19-new-england",
+   "ref_why": "MLS MVP 2024: last regular-season match"
+  },
+  {
+   "id": "individual_mls-golden-boot_2025",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "mls-golden-boot",
+   "name_zh": "美职联金靴",
+   "name_en": "MLS Golden Boot",
+   "edition": "2025",
+   "season": "2025",
+   "date": "2025-10-18",
+   "date_basis": "常规赛收官日（Decision Day）数据确定：28 场 29 球；当天客场 5-2 纳什维尔，梅西帽子戏法。",
+   "match_id": "2025-10-18-nashville-sc",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/MLS_Golden_Boot",
+    "https://en.wikipedia.org/wiki/2025_Major_League_Soccer_season"
+   ],
+   "name_es": "Bota de Oro de la MLS"
+  },
+  {
+   "id": "inter-miami_mls-eastern-conference_2025",
+   "scope": "club",
+   "team": "Inter Miami",
+   "trophy": "mls-eastern-conference",
+   "name_zh": "美职联东部冠军",
+   "name_en": "MLS Eastern Conference champions",
+   "edition": "2025",
+   "season": "2025",
+   "date": "2025-11-29",
+   "date_basis": "东部决赛日：主场 5-1 纽约城，梅西 1 次助攻；赛后颁发东部冠军奖杯。",
+   "match_id": "2025-11-29-new-york-city",
+   "note": "MLS 会颁发东部冠军奖杯，但 FIFA/通行的\"生涯冠军数\"（MLS 官方 2026-09 称 Campeones Cup 为第 48 冠）不计入这一项；英文维基 Honours 也只在脚注里提。matches.json 把这场记为 MLS Cup 的 SF。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2025_MLS_Cup_playoffs",
+    "https://www.intermiamicf.com/news/match-recap-inter-miami-cf-crowned-eastern-conference-champion-advances-mls-cup-with-historic-5-1-victory-over-nycfc",
+    "https://www.mlssoccer.com/news/mls-cup-awaits-inter-miami-dominate-new-york-city-fc"
+   ],
+   "name_es": "Conferencia Este de la MLS"
+  },
+  {
+   "id": "inter-miami_mls-cup_2025",
+   "scope": "club",
+   "team": "Inter Miami",
+   "trophy": "mls-cup",
+   "name_zh": "美职联杯冠军",
+   "name_en": "MLS Cup",
+   "edition": "2025",
+   "season": "2025",
+   "date": "2025-12-06",
+   "date_basis": "决赛日：主场 3-1 温哥华白浪（劳德代尔堡 Chase Stadium），梅西 2 次助攻并当选决赛 MVP。",
+   "match_id": "2025-12-06-vancouver",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/MLS_Cup_2025",
+    "https://global.espn.com/football/story/_/id/47225110/mls-cup-final-inter-miami-lionel-messi-vancouver-whitecaps",
+    "https://www.nbcnews.com/sports/mls/inter-miami-wins-mls-cup-final-rcna247784"
+   ],
+   "name_es": "MLS Cup"
+  },
+  {
+   "id": "individual_mls-cup-mvp_2025",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "mls-cup-mvp",
+   "name_zh": "美职联杯决赛最有价值球员",
+   "name_en": "MLS Cup MVP",
+   "edition": "2025",
+   "season": "2025",
+   "date": "2025-12-06",
+   "date_basis": "决赛日赛后颁发（2 次助攻）。",
+   "match_id": "2025-12-06-vancouver",
+   "note": "清单外补充（2025 新增）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/MLS_Cup_2025",
+    "https://global.espn.com/football/story/_/id/47225110/mls-cup-final-inter-miami-lionel-messi-vancouver-whitecaps"
+   ],
+   "name_es": "MVP de la final de la MLS Cup"
+  },
+  {
+   "id": "individual_mls-mvp_2025",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "mls-mvp",
+   "name_zh": "美职联常规赛最有价值球员",
+   "name_en": "Landon Donovan MLS MVP",
+   "edition": "2025",
+   "season": "2025",
+   "date": "2025-12-09",
+   "date_basis": "MLS 官方公布日（MLS 杯决赛后三天）；联盟史上首位蝉联者，得票 70.4%。",
+   "match_id": null,
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/Landon_Donovan_MVP_Award",
+    "https://www.mlssoccer.com/news/inter-miami-s-lionel-messi-repeats-as-landon-donovan-mls-mvp",
+    "https://www.intermiamicf.com/news/inter-miami-cf-captain-leo-messi-named-2025-landon-donovan-mls-most-valuable-player"
+   ],
+   "name_es": "MVP de la MLS (Premio Landon Donovan)",
+   "ref_match": "2025-10-18-nashville-sc",
+   "ref_why": "MLS MVP 2025: last regular-season match"
+  },
+  {
+   "id": "individual_princess-of-asturias-sports_2026",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "princess-of-asturias-sports",
+   "name_zh": "阿斯图里亚斯公主奖（体育）",
+   "name_en": "Princess of Asturias Award for Sports",
+   "edition": "2026",
+   "season": "2026",
+   "date": "2026-10-23",
+   "date_basis": "颁奖典礼日（奥维耶多坎波阿莫尔剧院）；评审团 2026-06-03 公布获奖。",
+   "match_id": null,
+   "note": "清单外补充（2026 新增，跨项目综合体育奖，量级与劳伦斯相当）；首位以个人身份获奖的足球运动员。若只要足球奖项可按 slug 过滤掉。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://www.fpa.es/en/area-of-communication-and-media/press-releases/leo-messi-princess-of-asturias-award-for-sports-2026/",
+    "https://www.fcbarcelona.com/en/news/4513403/messi-wins-2026-princess-of-asturias-award-for-sports",
+    "https://www.aljazeera.com/sports/2026/10/24/lionel-messi-receives-top-spanish-award-in-recognition-of-social-work"
+   ],
+   "name_es": "Premio Princesa de Asturias de los Deportes",
+   "ref_match": "2026-10-17-atlanta-united",
+   "ref_why": "princess-of-asturias-sports 2026: last match of the year before the ceremony"
+  },
+  {
+   "id": "individual_world-cup-silver-ball_2026",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "world-cup-silver-ball",
+   "name_zh": "世界杯银球奖",
+   "name_en": "FIFA World Cup Silver Ball",
+   "edition": "2026",
+   "season": "2026",
+   "date": "2026-07-19",
+   "date_basis": "决赛日赛后颁发（阿根廷加时 0-1 西班牙获亚军）；金球奖为罗德里，铜球奖姆巴佩。",
+   "match_id": "2026-07-19-spain",
+   "note": "清单外补充（2026 新增）。不是金球奖。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup#Awards",
+    "https://www.si.com/soccer/2026-world-cup-individual-award-winners-full-list",
+    "https://www.aljazeera.com/sports/2026/7/20/mbappe-takes-home-second-golden-boot-spain-sweeps-world-cup-awards"
+   ],
+   "name_es": "Balón de Plata del Mundial"
+  },
+  {
+   "id": "individual_world-cup-silver-boot_2026",
+   "scope": "individual",
+   "team": "Argentina",
+   "trophy": "world-cup-silver-boot",
+   "name_zh": "世界杯银靴",
+   "name_en": "FIFA World Cup Silver Boot",
+   "edition": "2026",
+   "season": "2026",
+   "date": "2026-07-19",
+   "date_basis": "决赛日数据确定：8 球 4 助攻，仅次于姆巴佩（10 球）。",
+   "match_id": "2026-07-19-spain",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup#Awards",
+    "https://www.si.com/soccer/2026-world-cup-individual-award-winners-full-list",
+    "https://www.thescore.com/worldcup/news/3550006/rodri-takes-golden-ball-over-messi-mbappe-claims-golden-boot-again"
+   ],
+   "name_es": "Bota de Plata del Mundial"
+  },
+  {
+   "id": "inter-miami_campeones-cup_2026",
+   "scope": "club",
+   "team": "Inter Miami",
+   "trophy": "campeones-cup",
+   "name_zh": "美墨冠军杯冠军",
+   "name_en": "Campeones Cup",
+   "edition": "2026",
+   "season": "2026",
+   "date": "2026-09-16",
+   "date_basis": "决赛日（单场）：主场 2-0 蓝十字（迈阿密 Nu Stadium），梅西 24' 头球（迈阿密生涯第 100 球）并助攻卡塞米罗。",
+   "match_id": "2026-09-16-cruz-azul",
+   "note": "属实。MLS 官方称这是梅西生涯第 48 座奖杯（含 2005 西超杯、U20 世青赛、奥运金牌；不含东部冠军）。",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lionel_Messi#Honours",
+    "https://en.wikipedia.org/wiki/2026_Campeones_Cup",
+    "https://www.mlssoccer.com/news/champions-inter-miami-win-2026-campeones-cup-over-cruz-azul",
+    "https://www.mlssoccer.com/news/lionel-messi-lifts-record-48th-trophy-as-inter-miami-win-campeones-cup"
+   ],
+   "name_es": "Campeones Cup"
+  },
+  {
+   "id": "individual_mls-golden-boot_2026",
+   "scope": "individual",
+   "team": "Inter Miami",
+   "trophy": "mls-golden-boot",
+   "name_zh": "美职联金靴",
+   "name_en": "MLS Golden Boot",
+   "edition": "2026",
+   "season": "2026",
+   "date": "2026-11-07",
+   "date_basis": "常规赛收官日（Decision Day）数据确定：31 场 26 球（另 17 助攻），领先穆萨（22 球）；联盟史上首位蝉联金靴。",
+   "match_id": "2026-11-07-charlotte-fc",
+   "note": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/MLS_Golden_Boot",
+    "https://www.mlssoccer.com/news/inter-miami-s-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi",
+    "https://www.intermiamicf.com/news/leo-messi-adds-another-milestone-by-becoming-first-player-in-mls-history-to-secure-the-golden-boot-in-consecutive-seasons"
+   ],
+   "name_es": "Bota de Oro de la MLS"
+  }
+ ]
+}

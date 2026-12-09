@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-3.429 -4.152 269.853 212.498" width="126.99" height="100" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" id="svg24748" version="1.1" inkscape:version="0.91 r13725" sodipodi:docname="supercopa de espana.svg">
+  <defs id="defs24750">
+    <clipPath id="clipPath22766" clipPathUnits="userSpaceOnUse">
+      <path inkscape:connector-curvature="0" id="path22768" d="m 0,0 1190.551,0 0,841.89 L 0,841.89 0,0 Z"/>
+    </clipPath>
+    <clipPath id="clipPath22786" clipPathUnits="userSpaceOnUse">
+      <path inkscape:connector-curvature="0" id="path22788" d="m 0,0 1190.551,0 0,841.89 L 0,841.89 0,0 Z"/>
+    </clipPath>
+    <clipPath id="clipPath22806" clipPathUnits="userSpaceOnUse">
+      <path inkscape:connector-curvature="0" id="path22808" d="m 0,0 1190.551,0 0,841.89 L 0,841.89 0,0 Z"/>
+    </clipPath>
+    <radialGradient id="radialGradient22830" spreadMethod="pad" gradientTransform="matrix(82.052574,0,0,-89.911346,116.62331,671.46909)" gradientUnits="userSpaceOnUse" r="1" cy="0" cx="0" fy="0" fx="0">
+      <stop id="stop22832" offset="0" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop22834" offset="0.2" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop22836" offset="1" style="stop-opacity:1;stop-color:#f3cd87"/>
+    </radialGradient>
+    <linearGradient id="linearGradient22852" spreadMethod="pad" gradientTransform="matrix(0,75.722237,75.722237,0,-94.460712,653.44186)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop22854" offset="0" style="stop-opacity:1;stop-color:#5d87a1"/>
+      <stop id="stop22856" offset="1" style="stop-opacity:1;stop-color:#c2d1d4"/>
+    </linearGradient>
+    <linearGradient id="linearGradient22872" spreadMethod="pad" gradientTransform="matrix(0,75.718033,75.718033,0,-61.212016,653.44186)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop22874" offset="0" style="stop-opacity:1;stop-color:#5d87a1"/>
+      <stop id="stop22876" offset="1" style="stop-opacity:1;stop-color:#c2d1d4"/>
+    </linearGradient>
+    <radialGradient id="radialGradient22892" spreadMethod="pad" gradientTransform="matrix(25.011579,0,0,-30.643902,121.7038,665.8204)" gradientUnits="userSpaceOnUse" r="1" cy="0" cx="0" fy="0" fx="0">
+      <stop id="stop22894" offset="0" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop22896" offset="0.2" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop22898" offset="1" style="stop-opacity:1;stop-color:#f3cd87"/>
+    </radialGradient>
+    <radialGradient id="radialGradient22914" spreadMethod="pad" gradientTransform="matrix(21.378241,0,0,-24.919584,60.180695,668.66263)" gradientUnits="userSpaceOnUse" r="1" cy="0" cx="0" fy="0" fx="0">
+      <stop id="stop22916" offset="0" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop22918" offset="0.2" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop22920" offset="1" style="stop-opacity:1;stop-color:#f3cd87"/>
+    </radialGradient>
+    <linearGradient id="linearGradient22936" spreadMethod="pad" gradientTransform="matrix(0,-9.8707047,-9.8707047,0,23.008537,637.94659)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop22938" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop22940" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient22956" spreadMethod="pad" gradientTransform="matrix(0,-9.7893286,-9.7893286,0,34.335541,637.86388)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop22958" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop22960" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient22976" spreadMethod="pad" gradientTransform="matrix(0,-9.661068,-9.661068,0,46.724747,637.86388)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop22978" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop22980" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient22996" spreadMethod="pad" gradientTransform="matrix(0,-9.661068,-9.661068,0,57.353783,637.86388)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop22998" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop23000" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient23016" spreadMethod="pad" gradientTransform="matrix(0,-9.661068,-9.661068,0,67.626289,637.86388)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop23018" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop23020" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient23036" spreadMethod="pad" gradientTransform="matrix(0,-9.8520994,-9.8520994,0,77.579224,637.91902)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop23038" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop23040" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient23056" spreadMethod="pad" gradientTransform="matrix(0,-9.8520994,-9.8520994,0,88.542664,637.95215)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop23058" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop23060" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient23076" spreadMethod="pad" gradientTransform="matrix(0,-9.661068,-9.661068,0,102.26375,637.86388)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop23078" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop23080" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <linearGradient id="linearGradient23096" spreadMethod="pad" gradientTransform="matrix(0,-9.661068,-9.661068,0,111.73865,637.86388)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop23098" offset="0" style="stop-opacity:1;stop-color:#bfc2c3"/>
+      <stop id="stop23100" offset="1" style="stop-opacity:1;stop-color:#6992a5"/>
+    </linearGradient>
+    <clipPath id="clipPath23108" clipPathUnits="userSpaceOnUse">
+      <path inkscape:connector-curvature="0" id="path23110" d="m 0,0 1190.551,0 0,841.89 L 0,841.89 0,0 Z"/>
+    </clipPath>
+    <linearGradient id="linearGradient23140" spreadMethod="pad" gradientTransform="matrix(0,3.4735355,3.4735355,0,124.41092,640.20279)" gradientUnits="userSpaceOnUse" y2="0" x2="1" y1="0" x1="0">
+      <stop id="stop23142" offset="0" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop23144" offset="0.2" style="stop-opacity:1;stop-color:#c58c5a"/>
+      <stop id="stop23146" offset="1" style="stop-opacity:1;stop-color:#f3cd87"/>
+    </linearGradient>
+    <clipPath id="clipPath23154" clipPathUnits="userSpaceOnUse">
+      <path inkscape:connector-curvature="0" id="path23156" d="m 66.36,640.409 c 0,0 13.828,1.645 25.436,1.645 l 0,0 c 11.614,0 25.443,-1.645 25.443,-1.645 l 0,0 c 0,0 -11.917,3.059 -25.443,3.059 l 0,0 c -13.52,0 -25.436,-3.059 -25.436,-3.059"/>
+    </clipPath>
+    <clipPath id="clipPath23166" clipPathUnits="userSpaceOnUse">
+      <path inkscape:connector-curvature="0" id="path23168" d="m 0,0 1190.551,0 0,841.89 L 0,841.89 0,0 Z"/>
+    </clipPath>
+  </defs>
+  <sodipodi:namedview id="base" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:zoom="1.81" inkscape:cx="131.5" inkscape:cy="151" inkscape:document-units="px" inkscape:current-layer="layer1" showgrid="false" units="px" inkscape:window-width="1280" inkscape:window-height="744" inkscape:window-x="-4" inkscape:window-y="-4" inkscape:window-maximized="1"/>
+  <metadata id="metadata24753">
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <dc:title/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g inkscape:label="Layer 1" inkscape:groupmode="layer" id="layer1" transform="translate(0,-750.36218)">
+    
+    
+    
+    
+    
+    
+    
+    <g id="g22818" transform="matrix(2.6613865,0,0,-2.6613865,-112.81395,2693.5888)">
+      <g id="g22820">
+        <g id="g22826">
+          <g id="g22828">
+            <path d="m 58.361,729.78 0,-4.129 c 0,-50.194 41.538,-64.948 63.04,-52.57 l 0,0 C 80.501,664.69 82.067,729.78 82.067,729.78 l 0,0 -23.706,0 z" style="fill:url(#radialGradient22830);stroke:none" id="path22838" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g22840" transform="matrix(2.6613865,0,0,-2.6613865,-112.81395,2693.5888)">
+      <g id="g22842">
+        <g id="g22848">
+          <g id="g22850">
+            <path d="m 88.926,653.953 c 24.728,-1.587 32.475,10.186 32.475,15.229 l 0,0 C 77.45,655.095 62.546,688.824 61.778,693.214 l 0,0 c -4.794,-16.034 -3.711,-37.28 27.148,-39.261" style="fill:url(#linearGradient22852);stroke:none" id="path22858" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g22860" transform="matrix(2.6613865,0,0,-2.6613865,-112.81395,2693.5888)">
+      <g id="g22862">
+        <g id="g22868">
+          <g id="g22870">
+            <path d="m 90.224,729.78 c 0,-52.6 19.76,-54.52 31.177,-52.836 l 0,0 c 0,15.33 -14.426,21.93 2.952,52.836 l 0,0 -34.129,0 z" style="fill:url(#linearGradient22872);stroke:none" id="path22878" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g22880" transform="matrix(2.6613865,0,0,-2.6613865,-112.81395,2693.5888)">
+      <g id="g22882">
+        <g id="g22888">
+          <g id="g22890">
+            <path d="m 121.816,665.911 c 3.298,3.711 6.974,9.583 12.84,7.969 l 0,0 c 5.866,-1.613 7.814,6.398 3.526,10.685 l 0,0 c -0.773,0.772 -1.586,1.113 -2.422,1.113 l 0,0 c -6.354,0 -13.944,-19.767 -13.944,-19.767" style="fill:url(#radialGradient22892);stroke:none" id="path22900" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="g22902" transform="matrix(2.6613865,0,0,-2.6613865,-112.81395,2693.5888)">
+      <g id="g22904">
+        <g id="g22910">
+          <g id="g22912">
+            <path d="M 45.414,684.445 C 41.126,680.157 43.08,672.126 48.94,673.76 l 0,0 c 4.219,1.178 8.114,-1.366 11.413,-5.076 l 0,0 c 0,0 -6.284,16.994 -12.3,16.994 l 0,0 c -0.893,0 -1.78,-0.373 -2.639,-1.233" style="fill:url(#radialGradient22914);stroke:none" id="path22922" inkscape:connector-curvature="0"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </g>
+</svg>

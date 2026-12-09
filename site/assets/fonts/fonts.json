@@ -1,0 +1,947 @@
+{
+ "_about": "Kit lettering (back name + number) per team/competition/era for Messi's shirts. Official kit fonts are proprietary (Nike/adidas/LaLiga/LFP/F37 for MLS) and have no free licence, so every 'file' here is a free OFL Google Font picked as the closest look-alike (is_substitute=true). Paths are relative to site/. Each font dir under assets/fonts/google/ has its OFL.txt. css.wght applies to variable fonts. Generated 2026-11-14.",
+ "notes_general": [
+  "UEFA Champions League: there was never a UEFA-wide name/number font in Messi's era. Clubs wore their manufacturer/club font in UCL. Only the sleeve badges were standardised, and those are not lettering.",
+  "LaLiga: no league font until 2016-17. The league-wide LaLiga font was mandatory from 2017-18 until it was replaced in 2023-24. Before 2017 Barça wore Nike club fonts in every competition.",
+  "Ligue 1: the LFP standard font from 2020-21 (Uber Eats era) was mandatory in league games. PSG wore its own Nike/Jordan fonts in the UCL.",
+  "MLS: the F37 'MLS Streets' league-wide font (Rick Banks/Face37) has been on all MLS kits since 2020. Inter Miami's shirts use it in every competition.",
+  "FIFA World Cup / Copa América: there is no tournament-wide lettering. Each team wears its manufacturer's tournament template (adidas for Argentina), and FIFA only regulates size, placement and single colour."
+ ],
+ "kit_fonts": [
+  {
+   "slug": "fcb-nike-2004",
+   "name": "Nike FC Barcelona 2004–06 club font (bold condensed block numerals, small crest at the foot)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "league",
+     "seasons": [
+      "2004-05",
+      "2005-06"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2004-05",
+      "2005-06"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2004-05",
+      "2005-06"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    30
+   ],
+   "file": "assets/fonts/google/anton/Anton-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Anton (OFL)",
+   "source_url": "https://www.footyheadlines.com/2021/08/messis-kit-font-history-at-barca.html",
+   "license": "OFL-1.1 (substitute). Original is proprietary to Nike/FCB.",
+   "notes": "MESSI 30 in yellow (home). The names are a heavy straight sans and the numbers are blocky with flat terminals. The same font was used in every competition.",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/fcb-nike-2004/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "fcb-nike-2006",
+   "name": "Nike 2006 font (uncial lower-case-style 'm' in names, tall rounded numerals; the Nike WC-2006 template family)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "league",
+     "seasons": [
+      "2006-07",
+      "2007-08"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2006-07",
+      "2007-08"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2006-07",
+      "2007-08"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    19
+   ],
+   "file": "assets/fonts/google/squadaone/SquadaOne-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Squada One (OFL). It has the uncial-looking M, but its numerals are much squarer than the real rounded 19.",
+   "source_url": "https://www.footyheadlines.com/2021/08/messis-kit-font-history-at-barca.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Gold numbers on the 2006-07 home kit. The 'm' in 'mESSI' is the giveaway. The '1' has a flag-shaped top and the '9' has a long curved tail.",
+   "confidence": "high (era) / low-medium (look-alike)",
+   "sample": "assets/fonts/kit/fcb-nike-2006/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "fcb-nike-2008",
+   "name": "Nike FC Barcelona 2008–12 club font (uncial 'm' names, heavy condensed numerals)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "league",
+     "seasons": [
+      "2008-09",
+      "2009-10",
+      "2010-11",
+      "2011-12"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2008-09",
+      "2009-10",
+      "2010-11",
+      "2011-12"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2008-09",
+      "2009-10",
+      "2010-11",
+      "2011-12"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/squadaone/SquadaOne-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Squada One (OFL)",
+   "source_url": "https://www.footyheadlines.com/2021/08/messis-kit-font-history-at-barca.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "In the illustrations, 2008-09 has slimmer gold numerals, while 2009-10 to 2011-12 have heavier yellow ones (2010-11 numbers are textured). There may be two sub-versions, so treat this as one family.",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/fcb-nike-2008/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "fcb-vasava-2012",
+   "name": "FC Barcelona 2012–15 font by Studio Vasava (commissioned by Nike)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "league",
+     "seasons": [
+      "2012-13",
+      "2013-14",
+      "2014-15"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2012-13",
+      "2013-14",
+      "2014-15"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2012-13",
+      "2013-14",
+      "2014-15"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/bigshouldersstencildisplay/BigShouldersStencilDisplay[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Big Shoulders Stencil Display 800 (OFL), which echoes the cut/split strokes",
+   "source_url": "https://www.creativebloq.com/typography/check-out-new-nike-fc-barcelona-shirt-typeface-812573",
+   "license": "OFL-1.1 (substitute). The Vasava original was never released.",
+   "notes": "Condensed numerals with thin internal cuts. The 2014-15 version is the often-copied one. Vasava also sells retail fonts such as Matchpoint, but those are not the kit font.",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/fcb-vasava-2012/sample.png",
+   "css": {
+    "wght": 800
+   }
+  },
+  {
+   "slug": "fcb-nike-2015",
+   "name": "Nike/FCB 2015–17 font (redesign of the Vasava font; slimmer classic numerals)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "league",
+     "seasons": [
+      "2015-16",
+      "2016-17"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2015-16",
+      "2016-17"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2015-16",
+      "2016-17"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/antonio/Antonio[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Antonio 700 (OFL)",
+   "source_url": "https://www.footyheadlines.com/2015/05/barcelona-reveal-new-typeface-for-15-16-kits.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Gold names and numbers on the hooped 2015-16 home kit. LaLiga had no league font yet.",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/fcb-nike-2015/sample.png",
+   "css": {
+    "wght": 700
+   }
+  },
+  {
+   "slug": "laliga-2017",
+   "name": "LaLiga league-wide font (2017-18 to 2022-23)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "league",
+     "seasons": [
+      "2017-18",
+      "2018-19",
+      "2019-20",
+      "2020-21"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/barlowcondensed/BarlowCondensed-SemiBold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Barlow Condensed SemiBold (OFL)",
+   "source_url": "https://www.footyheadlines.com/2017/05/league-wide-la-liga-17-18-font.html",
+   "license": "OFL-1.1 (substitute). The LaLiga font is proprietary and has no public download.",
+   "notes": "Mandatory in LaLiga matches. Clubs could only change colours and the crest at the foot of the numbers. Barça debuted it on the 2017-18 home kit. It was replaced by a new LaLiga font in 2023-24, after Messi left. Barça's own 2021 farewell video used the later LaLiga font, which is not accurate.",
+   "confidence": "high",
+   "sample": "assets/fonts/kit/laliga-2017/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "fcb-nike-cup-2017",
+   "name": "Nike FC Barcelona UCL/cup font 2017–19 (numbers with an offset inline outline)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2017-18",
+      "2018-19"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2017-18",
+      "2018-19"
+     ],
+     "note": "Copa del Rey / Supercopa use is likely but not verified"
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/barlowcondensed/BarlowCondensed-ExtraBold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Barlow Condensed ExtraBold (OFL). Add an offset inner outline in CSS to imitate the inline.",
+   "source_url": "https://www.footyheadlines.com/2021/08/messis-kit-font-history-at-barca.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "In the footyheadlines photo, the 2018-19 numbers are dotted-mesh gold with a second offset outline.",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/fcb-nike-cup-2017/sample.png",
+   "css": {
+    "css_hint": "paint-order + text-shadow/-webkit-text-stroke for the inline"
+   }
+  },
+  {
+   "slug": "fcb-play-2019",
+   "name": "'FC Barcelona Play' (club's own in-house typeface, first non-Nike font)",
+   "used_by": [
+    {
+     "team": "FC Barcelona",
+     "context": "ucl",
+     "seasons": [
+      "2019-20",
+      "2020-21"
+     ]
+    },
+    {
+     "team": "FC Barcelona",
+     "context": "cup",
+     "seasons": [
+      "2019-20",
+      "2020-21"
+     ],
+     "note": "Announced for UCL, friendlies and the Copa del Rey final (e.g. the 2021 final against Athletic). Supercopa unverified."
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/sairacondensed/SairaCondensed-Bold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Saira Condensed Bold (OFL)",
+   "source_url": "https://www.footyheadlines.com/2019/07/fc-barcelona-to-finally-have-own-kit-font.html",
+   "license": "OFL-1.1 (substitute). Barcelona Play is club-owned.",
+   "notes": "League games in these seasons used laliga-2017.",
+   "confidence": "high (adoption) / medium (look-alike)",
+   "sample": "assets/fonts/kit/fcb-play-2019/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "ligue1-2020",
+   "name": "Ligue 1 Uber Eats official font (LFP, 2020-21 to 2023-24; names common, 3 number styles)",
+   "used_by": [
+    {
+     "team": "Paris Saint-Germain",
+     "context": "league",
+     "seasons": [
+      "2021-22",
+      "2022-23"
+     ]
+    },
+    {
+     "team": "Paris Saint-Germain",
+     "context": "cup",
+     "seasons": [
+      "2022-23"
+     ],
+     "note": "Trophée des Champions 2022 is probably the league font, but this is unverified"
+    }
+   ],
+   "messi_numbers": [
+    30
+   ],
+   "file": "assets/fonts/google/rajdhani/Rajdhani-Bold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Rajdhani Bold (OFL)",
+   "source_url": "https://www.nssmag.com/en/sports/23122/the-new-ligue-1-fonts-for-the-2020-2021-season",
+   "license": "OFL-1.1 (substitute). LFP proprietary.",
+   "notes": "It replaced the font used since 2008. Retail Messi #30 shirts came with the 'Official Ligue 1 print'. A gold Ballon d'Or variant based on the Ligue 1 font was worn once in Dec 2021. Which of the 3 number styles PSG used was not checked.",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/ligue1-2020/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "psg-ucl-2021",
+   "name": "PSG 2021-22 kit-specific Nike/Jordan fonts (home: Chicago-Bulls/Jordan-inspired; away: unusual; third: modular blocks)",
+   "used_by": [
+    {
+     "team": "Paris Saint-Germain",
+     "context": "ucl",
+     "seasons": [
+      "2021-22"
+     ]
+    },
+    {
+     "team": "Paris Saint-Germain",
+     "context": "cup",
+     "seasons": [
+      "2021-22"
+     ],
+     "note": "Coupe de France is probably the same, but this is unverified"
+    }
+   ],
+   "messi_numbers": [
+    30
+   ],
+   "file": "assets/fonts/google/oswald/Oswald[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Oswald 600 (OFL)",
+   "source_url": "https://www.footyheadlines.com/2021/09/psg-21-22-third-kit-font-leaked-psg-to.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "The font differs per kit. For Messi's first UCL goal (vs Man City, home kit), the Jordan/Bulls style is the reference.",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/psg-ucl-2021/sample.png",
+   "css": {
+    "wght": 600
+   }
+  },
+  {
+   "slug": "psg-ucl-2022",
+   "name": "PSG 2022-23 UCL fonts (Nike home/third: white serif-style with thin red border; Jordan away: striped fill)",
+   "used_by": [
+    {
+     "team": "Paris Saint-Germain",
+     "context": "ucl",
+     "seasons": [
+      "2022-23"
+     ]
+    },
+    {
+     "team": "Paris Saint-Germain",
+     "context": "cup",
+     "seasons": [
+      "2022-23"
+     ],
+     "note": "unverified"
+    }
+   ],
+   "messi_numbers": [
+    30
+   ],
+   "file": "assets/fonts/google/oswald/Oswald[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Oswald 600 (OFL). A poor match for the serif; no slab was downloaded.",
+   "source_url": "https://www.footyheadlines.com/2022/08/psg-to-have-2-22-23-champions-league-fonts.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Debuted vs Juventus (UCL MD1 2022-23).",
+   "confidence": "medium (era) / low (look-alike)",
+   "sample": "assets/fonts/kit/psg-ucl-2022/sample.png",
+   "css": {
+    "wght": 600
+   }
+  },
+  {
+   "slug": "mls-2020",
+   "name": "MLS league-wide font 'MLS Streets' (F37 Foundry / Rick Banks, since 2020)",
+   "used_by": [
+    {
+     "team": "Inter Miami",
+     "context": "league",
+     "seasons": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ]
+    },
+    {
+     "team": "Inter Miami",
+     "context": "cup",
+     "seasons": [
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ],
+     "note": "Leagues Cup, US Open Cup, Concacaf Champions Cup and MLS Cup playoffs all used the same kits. The 2025 Club World Cup is unverified."
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/teko/Teko[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Teko 600 (OFL), angled terminals",
+   "source_url": "https://www.footyheadlines.com/2020/01/all-new-mls-2020-kit-font.html",
+   "license": "OFL-1.1 (substitute). The F37 original is commercial. F37's terms forbid redistribution, and the fan recreation on freefootballfont.blogspot forbids webfont use, so neither was downloaded.",
+   "notes": "The angles of the number terminals follow the points of the MLS logo stars. The 2024 MLS third kits used a separate retro adidas font, but Miami's third kit and Messi's usage there were not checked. No 2025/2026 font change was found.",
+   "confidence": "high (2023-25) / medium (2026)",
+   "sample": "assets/fonts/kit/mls-2020/sample.png",
+   "css": {
+    "wght": 600
+   }
+  },
+  {
+   "slug": "arg-adidas-2005",
+   "name": "adidas Argentina 2005 font (U20: South American U20 Championship Jan 2005, World Youth Championship Jun 2005)",
+   "used_by": [
+    {
+     "team": "Argentina U20",
+     "context": "tournament",
+     "seasons": [
+      "2005"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    18
+   ],
+   "file": "assets/fonts/google/anton/Anton-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Anton (OFL), generic placeholder",
+   "source_url": null,
+   "license": "OFL-1.1 (substitute)",
+   "notes": "GAP: the lettering was not verified. Messi wore #18 at the 2005 World Youth Championship. His number at the Jan 2005 South American U20 tournament is unverified.",
+   "confidence": "low",
+   "sample": "assets/fonts/kit/arg-adidas-2005/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2006",
+   "name": "adidas 2006 World Cup font (multi-line 'stripe' numerals inspired by 1974; condensed angular names)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "2006 World Cup"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2006"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    19
+   ],
+   "file": "assets/fonts/google/sairaextracondensed/SairaExtraCondensed-Bold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Names: Saira Extra Condensed Bold. Numbers: Monoton (multi-line neon look, closest free feel to the striped numerals). Both OFL.",
+   "source_url": "https://www.footyheadlines.com/2017/11/in-detail-adidas-world-cup-fonts-1990-2018.html",
+   "license": "OFL-1.1 (substitutes)",
+   "notes": "Black on the home kit. Shared with the other adidas teams (France, Germany, Spain, Japan with a dotted fill). The FontSpace 'reGermany2006' (shareware) was checked: it is the FIFA WC 2006 event-branding font, not the kit font, so it was rejected. Messi #19.",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/arg-adidas-2006/sample.png",
+   "css": {
+    "num_file": "assets/fonts/google/monoton/Monoton-Regular.woff2"
+   }
+  },
+  {
+   "slug": "arg-adidas-2007",
+   "name": "adidas 2007–09 national-team font (uncial 'm' names, heavy rounded numerals)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "Copa América 2007",
+      "2008 Olympics"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2007",
+      "2008",
+      "2009"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    18,
+    15,
+    10
+   ],
+   "file": "assets/fonts/google/squadaone/SquadaOne-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Squada One (OFL)",
+   "source_url": "https://www.soccerbible.com/design/miscellaneous/2026/02/messis-argentina-kit-font-through-the-years/",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Seen on the 2008 Olympics 'mESSI 15' photo. The Copa América 2007 lettering is assumed to be the same (Messi #18 there, unverified). He took #10 for qualifiers from about late 2008.",
+   "confidence": "medium (2008) / low (2007, 2009)",
+   "sample": "assets/fonts/kit/arg-adidas-2007/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2010",
+   "name": "adidas 'Unity' 2010 World Cup font (widely spaced rounded names, rounded condensed numerals)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "2010 World Cup"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2010"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/exo2/Exo2[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Exo 2 600 (OFL). Use wide letter-spacing for the name.",
+   "source_url": "https://www.footyheadlines.com/2017/11/in-detail-adidas-world-cup-fonts-1990-2018.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Shared adidas template, part of the adidas 'Unity' visual language for 2010.",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/arg-adidas-2010/sample.png",
+   "css": {
+    "wght": 600
+   }
+  },
+  {
+   "slug": "arg-adidas-2011",
+   "name": "Copa América 2011 Argentina lettering (numbers only, no names)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "Copa América 2011"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/exo2/Exo2[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Exo 2 700 (OFL)",
+   "source_url": "https://www.soccerbible.com/design/miscellaneous/2026/02/messis-argentina-kit-font-through-the-years/",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "No name on the back, so render only '10'. 2011–13 friendlies and qualifiers are not mapped.",
+   "confidence": "low-medium",
+   "sample": "assets/fonts/kit/arg-adidas-2011/sample.png",
+   "css": {
+    "wght": 700
+   }
+  },
+  {
+   "slug": "arg-adidas-2014",
+   "name": "adidas 2014 World Cup font (clean compact condensed with shadow cut; Germany/Spain/Argentina etc.)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "2014 World Cup",
+      "Copa América 2015"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2014",
+      "2015"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/sairaextracondensed/SairaExtraCondensed-Bold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Saira Extra Condensed Bold (OFL)",
+   "source_url": "https://www.footyheadlines.com/2017/11/in-detail-adidas-world-cup-fonts-1990-2018.html",
+   "license": "OFL-1.1 (substitute). footballfont.blogspot only offers a limited 'preview' recreation with unclear terms, so it was not downloaded.",
+   "notes": "The real numbers have a two-tone shadow effect that a single-colour font cannot reproduce. Mapping Copa 2015 to this font is inferred.",
+   "confidence": "high (2014) / medium (2015)",
+   "sample": "assets/fonts/kit/arg-adidas-2014/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2016",
+   "name": "adidas 2016 font (Copa América Centenario; near-identical to 2014 with a tweaked '1')",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "Copa América 2016"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2016",
+      "2017"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/sairaextracondensed/SairaExtraCondensed-Bold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Saira Extra Condensed Bold (OFL)",
+   "source_url": "https://www.soccerbible.com/design/miscellaneous/2026/02/messis-argentina-kit-font-through-the-years/",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/arg-adidas-2016/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2018",
+   "name": "adidas 2018 World Cup font (squared geometric 'digital' numerals, federation crest at foot; Argentina variant slightly different)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "2018 World Cup"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2018"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/chakrapetch/ChakraPetch-Bold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Chakra Petch Bold (OFL)",
+   "source_url": "https://www.footyheadlines.com/2018/06/did-you-notice-this-argentina-2018-world-cup-font-is-slightly-different-to-all-other-adidas-2018-world-cup-fonts.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "",
+   "confidence": "high (era) / medium (look-alike)",
+   "sample": "assets/fonts/kit/arg-adidas-2018/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2019",
+   "name": "adidas 2019 Argentina font (Copa América 2019; faint 3D shadow)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "Copa América 2019"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2019",
+      "2020"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/kanit/Kanit-SemiBold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Kanit SemiBold (OFL)",
+   "source_url": "https://www.footyheadlines.com/2019/03/unique-for-every-team-3-adidas-2019-national-team-kit-fonts.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "In 2019 adidas gave several national teams their own fonts.",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/arg-adidas-2019/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2021",
+   "name": "adidas 2021 Argentina font (Copa América 2021; slim rounded names, sculpted numbers with subtle shadow)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "Copa América 2021"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2021"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/exo2/Exo2[wght].woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Exo 2 700 (OFL)",
+   "source_url": "https://www.soccerbible.com/design/miscellaneous/2026/02/messis-argentina-kit-font-through-the-years/",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/arg-adidas-2021/sample.png",
+   "css": {
+    "wght": 700
+   }
+  },
+  {
+   "slug": "arg-adidas-2022",
+   "name": "adidas 2022 World Cup font (blocky numbers with angular cuts / segmented shapes)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "2022 World Cup",
+      "Finalissima 2022"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2022",
+      "2023"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/sairastencilone/SairaStencilOne-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Saira Stencil One (OFL)",
+   "source_url": "https://www.footyheadlines.com/2022/09/adidas-argentina-2022-world-cup-away-kit-features-silver-numbers.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Black numbers on the home kit, silver on the away kit (worn vs Mexico/Poland?, unverified). The 2023 post-WC kit had gold trim. Mapping Finalissima to this font is inferred.",
+   "confidence": "high (WC) / medium (look-alike)",
+   "sample": "assets/fonts/kit/arg-adidas-2022/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2024",
+   "name": "adidas 2024 Argentina font (Copa América 2024; slim rounded names, smooth bold numbers, soft 3D shadow, gold border)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "Copa América 2024"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2024",
+      "2025"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/barlowcondensed/BarlowCondensed-ExtraBold.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Barlow Condensed ExtraBold (OFL)",
+   "source_url": "https://www.nss-sports.com/en/lifestyle/37267/copa-america-font-club-2024-brand",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "Copa América 2024 had no standard tournament font.",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/arg-adidas-2024/sample.png",
+   "css": {}
+  },
+  {
+   "slug": "arg-adidas-2026",
+   "name": "adidas 2026 World Cup home font (rounded-edge numerals with subtle cuts, tall condensed names; navy with white border)",
+   "used_by": [
+    {
+     "team": "Argentina",
+     "context": "tournament",
+     "seasons": [
+      "2026 World Cup"
+     ]
+    },
+    {
+     "team": "Argentina",
+     "context": "national",
+     "seasons": [
+      "2025-11",
+      "2026"
+     ]
+    }
+   ],
+   "messi_numbers": [
+    10
+   ],
+   "file": "assets/fonts/google/russoone/RussoOne-Regular.woff2",
+   "is_substitute": true,
+   "substitute_for_look": "Russo One (OFL)",
+   "source_url": "https://www.footyheadlines.com/2025/07/adidas-2026-kit-font.html",
+   "license": "OFL-1.1 (substitute)",
+   "notes": "adidas also has a separate blocky away font. Argentina's away kit use is unverified.",
+   "confidence": "medium",
+   "sample": "assets/fonts/kit/arg-adidas-2026/sample.png",
+   "css": {}
+  }
+ ],
+ "ui_fonts": [
+  {
+   "slug": "barlow-condensed",
+   "name": "Barlow Condensed",
+   "role": "display: headings, scores, stat numbers, season labels (500/600/700/800)",
+   "files": [
+    "assets/fonts/google/barlowcondensed/BarlowCondensed-Medium.woff2",
+    "assets/fonts/google/barlowcondensed/BarlowCondensed-SemiBold.woff2",
+    "assets/fonts/google/barlowcondensed/BarlowCondensed-Bold.woff2",
+    "assets/fonts/google/barlowcondensed/BarlowCondensed-ExtraBold.woff2"
+   ],
+   "license": "OFL-1.1",
+   "source_url": "https://fonts.google.com/specimen/Barlow+Condensed",
+   "notes": "Its condensed sports-broadcast look suits premium football graphics and has tabular-friendly figures. Latin only, so CJK falls back."
+  },
+  {
+   "slug": "barlow",
+   "name": "Barlow",
+   "role": "UI/body Latin text, numbers inside Chinese UI (400/500/600)",
+   "files": [
+    "assets/fonts/google/barlow/Barlow-Regular.woff2",
+    "assets/fonts/google/barlow/Barlow-Medium.woff2",
+    "assets/fonts/google/barlow/Barlow-SemiBold.woff2"
+   ],
+   "license": "OFL-1.1",
+   "source_url": "https://fonts.google.com/specimen/Barlow",
+   "notes": "Same skeleton as the display face. Its x-height sits well next to PingFang/Noto Sans SC."
+  }
+ ],
+ "cjk_fallback": {
+  "display": "'Barlow Condensed', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif",
+  "body": "'Barlow', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', system-ui, sans-serif",
+  "note": "Do not bundle CJK fonts (several MB). Latin-first ordering makes digits and Latin use Barlow while Chinese falls through to the system font. For headings, use font-weight 600–700 so system CJK bold looks consistent."
+ },
+ "gaps": [
+  "Official kit fonts: none are freely licensed. All files are OFL look-alikes, and a single-colour webfont cannot reproduce effects (2006 stripes, 2014 shadow, 2018-19 Barça inline, borders).",
+  "Argentina U20 2005 lettering and Messi's number at the Jan 2005 South American U20 tournament.",
+  "Argentina 2007 Copa América lettering (assumed = 2008 Olympics font); 2009, 2011–13 friendly/qualifier lettering.",
+  "Barça Copa del Rey/Supercopa 2017-18 and 2018-19: club Nike cup font vs LaLiga font not verified (2019-21 Copa del Rey final = Barcelona Play per FCB/footyheadlines).",
+  "Barça 2008–12: possible two sub-versions (2008-09 slimmer gold vs 2009-12 heavier) not separated.",
+  "PSG: which of the 3 Ligue 1 number styles PSG used; per-kit UCL font mapping for each Messi match (kit worn per game); Coupe de France / Trophée des Champions lettering.",
+  "Inter Miami: 2025 Club World Cup lettering; whether any 2026 MLS font change happened (none found); third-kit retro font (2024).",
+  "Argentina 2026 away-kit font; silver 2022 away numbers."
+ ]
+}

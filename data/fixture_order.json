@@ -1,0 +1,896 @@
+{
+ "_about": "Official fixture order (name listed first / nominal home team) for every matches.json match with home_away == 'N'. first='team' = Messi's side listed first; 'opponent' = opponent listed first. Tournament matches: team1/team2 of {{Football box}} on the competition's own en.wikipedia pages (group/knockout/final pages, 2026-12-06), cross-checked where available against FIFA's match-centre API (Home/Away; World Cup, U-20 World Cup, Olympics, Club World Cup, friendlies from 2022) and UEFA's match API (Champions League, Super Cup). Neutral-venue friendlies have no tournament page: decided from Soccerway match titles / archived int.soccerway URLs (home/away slug), 11v11 URLs, opponent results-page footballboxes and FIFA API where it has the match; conf mid when >=2 sources agree, low for single-source or conflicting cases (see note). Built by a one-off script (job 2c36cc65); does not modify matches.json.",
+ "order": {
+  "2005-01-13-venezuela-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Venezuela",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-01-15-bolivia-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Bolivia",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-01-17-peru-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Peru",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-01-21-colombia-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Colombia",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-01-25-venezuela-u20": {
+   "first": "opponent",
+   "listed": "Venezuela v Argentina U20",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-01-27-chile-u20": {
+   "first": "opponent",
+   "listed": "Chile v Argentina U20",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-01-30-uruguay-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Uruguay",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-02-02-colombia-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Colombia",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-02-06-brazil-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Brazil",
+   "source": "en.wikipedia: 2005 South American U-20 Championship",
+   "conf": "high"
+  },
+  "2005-06-11-united-states-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v United States",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2005-06-14-egypt-u20": {
+   "first": "opponent",
+   "listed": "Egypt v Argentina U20",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2005-06-18-germany-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Germany",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2005-06-22-colombia-u20": {
+   "first": "opponent",
+   "listed": "Colombia v Argentina U20",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2005-06-25-spain-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Spain",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2005-06-28-brazil-u20": {
+   "first": "opponent",
+   "listed": "Brazil v Argentina U20",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2005-07-02-nigeria-u20": {
+   "first": "team",
+   "listed": "Argentina U20 v Nigeria",
+   "source": "en.wikipedia: 2005 FIFA World Youth Championship; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2006-03-01-croatia": {
+   "first": "opponent",
+   "listed": "Croatia v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "low",
+   "note": "Soccerway title + archived soccerway URL (croatia/argentina) + HNS report URL hrvatska-argentina put Croatia first; Croatia results (2000–2009) footballbox puts Argentina first. Conflict, chose Soccerway/HNS."
+  },
+  "2006-05-30-angola": {
+   "first": "team",
+   "listed": "Argentina v Angola",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Angola results (2000–2019) footballbox agree."
+  },
+  "2006-06-16-serbia": {
+   "first": "team",
+   "listed": "Argentina v Serbia",
+   "source": "en.wikipedia: 2006 FIFA World Cup Group C; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2006-06-21-netherlands": {
+   "first": "opponent",
+   "listed": "Netherlands v Argentina",
+   "source": "en.wikipedia: 2006 FIFA World Cup Group C; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2006-06-24-mexico": {
+   "first": "team",
+   "listed": "Argentina v Mexico",
+   "source": "en.wikipedia: 2006 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2006-08-25-sevilla": {
+   "first": "team",
+   "listed": "Barcelona v Sevilla",
+   "source": "en.wikipedia: 2006 UEFA Super Cup; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2006-09-03-brazil": {
+   "first": "opponent",
+   "listed": "Brazil v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and 11v11 URL (brazil-v-argentina) agree."
+  },
+  "2007-06-05-algeria": {
+   "first": "opponent",
+   "listed": "Algeria v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "low",
+   "note": "Soccerway title + archived URL put Algeria first; Algeria results (2000–2009) footballbox (dated 7 June 2007) puts Argentina first. Conflict, chose Soccerway."
+  },
+  "2007-06-29-usa": {
+   "first": "team",
+   "listed": "Argentina v USA",
+   "source": "en.wikipedia: 2007 Copa América Group C",
+   "conf": "high"
+  },
+  "2007-07-03-colombia": {
+   "first": "team",
+   "listed": "Argentina v Colombia",
+   "source": "en.wikipedia: 2007 Copa América Group C",
+   "conf": "high"
+  },
+  "2007-07-06-paraguay": {
+   "first": "team",
+   "listed": "Argentina v Paraguay",
+   "source": "en.wikipedia: 2007 Copa América Group C",
+   "conf": "high"
+  },
+  "2007-07-09-peru": {
+   "first": "team",
+   "listed": "Argentina v Peru",
+   "source": "en.wikipedia: 2007 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2007-07-12-mexico": {
+   "first": "opponent",
+   "listed": "Mexico v Argentina",
+   "source": "en.wikipedia: 2007 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2007-07-15-brazil": {
+   "first": "opponent",
+   "listed": "Brazil v Argentina",
+   "source": "en.wikipedia: 2007 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2008-06-04-mexico": {
+   "first": "opponent",
+   "listed": "Mexico v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Mexico results (2000–2019) footballbox agree; local date 4 June, Soccerway 5 June (UTC)."
+  },
+  "2008-08-07-ivory-coast-u23": {
+   "first": "opponent",
+   "listed": "Ivory Coast v Argentina U23",
+   "source": "en.wikipedia: Football at the 2008 Summer Olympics – Men's tournament; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2008-08-10-australia-u23": {
+   "first": "team",
+   "listed": "Argentina U23 v Australia",
+   "source": "en.wikipedia: Football at the 2008 Summer Olympics – Men's tournament; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2008-08-16-netherlands-u23": {
+   "first": "team",
+   "listed": "Argentina U23 v Netherlands",
+   "source": "en.wikipedia: Football at the 2008 Summer Olympics – Men's tournament; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2008-08-19-brazil-u23": {
+   "first": "team",
+   "listed": "Argentina U23 v Brazil",
+   "source": "en.wikipedia: Football at the 2008 Summer Olympics – Men's tournament; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2008-08-23-nigeria-u23": {
+   "first": "opponent",
+   "listed": "Nigeria v Argentina U23",
+   "source": "en.wikipedia: Football at the 2008 Summer Olympics – Men's tournament; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2009-05-13-athletic-bilbao": {
+   "first": "opponent",
+   "listed": "Athletic Bilbao v Barcelona",
+   "source": "en.wikipedia: 2009 Copa del Rey final; confirmed by es.wikipedia final page",
+   "conf": "high"
+  },
+  "2009-05-27-manchester-united": {
+   "first": "team",
+   "listed": "Barcelona v Manchester United",
+   "source": "en.wikipedia: 2009 UEFA Champions League final; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2009-08-28-shakhtar-donetsk": {
+   "first": "team",
+   "listed": "Barcelona v Shakhtar Donetsk",
+   "source": "en.wikipedia: 2009 UEFA Super Cup; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2009-12-16-atlante-f-c": {
+   "first": "opponent",
+   "listed": "Atlante F.C. v Barcelona",
+   "source": "en.wikipedia: 2009 FIFA Club World Cup; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2009-12-19-estudiantes": {
+   "first": "opponent",
+   "listed": "Estudiantes v Barcelona",
+   "source": "en.wikipedia: 2009 FIFA Club World Cup; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2010-06-12-nigeria": {
+   "first": "team",
+   "listed": "Argentina v Nigeria",
+   "source": "en.wikipedia: 2010 FIFA World Cup Group B; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2010-06-17-south-korea": {
+   "first": "team",
+   "listed": "Argentina v South Korea",
+   "source": "en.wikipedia: 2010 FIFA World Cup Group B; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2010-06-22-greece": {
+   "first": "opponent",
+   "listed": "Greece v Argentina",
+   "source": "en.wikipedia: 2010 FIFA World Cup Group B; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2010-06-27-mexico": {
+   "first": "team",
+   "listed": "Argentina v Mexico",
+   "source": "en.wikipedia: 2010 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2010-07-03-germany": {
+   "first": "team",
+   "listed": "Argentina v Germany",
+   "source": "en.wikipedia: 2010 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2010-11-17-brazil": {
+   "first": "team",
+   "listed": "Argentina v Brazil",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and 11v11 URL (argentina-v-brazil) agree."
+  },
+  "2011-02-09-portugal": {
+   "first": "team",
+   "listed": "Argentina v Portugal",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Portugal results (2000–2019) footballbox agree."
+  },
+  "2011-04-20-real-madrid": {
+   "first": "team",
+   "listed": "Barcelona v Real Madrid",
+   "source": "en.wikipedia: 2011 Copa del Rey final",
+   "conf": "high"
+  },
+  "2011-05-28-manchester-united": {
+   "first": "team",
+   "listed": "Barcelona v Manchester United",
+   "source": "en.wikipedia: 2011 UEFA Champions League final; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2011-08-26-fc-porto": {
+   "first": "team",
+   "listed": "Barcelona v FC Porto",
+   "source": "en.wikipedia: 2011 UEFA Super Cup; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2011-09-02-venezuela": {
+   "first": "opponent",
+   "listed": "Venezuela v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Venezuela results (2000–2019) footballbox agree."
+  },
+  "2011-09-06-nigeria": {
+   "first": "team",
+   "listed": "Argentina v Nigeria",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Nigeria results (2010–2019) footballbox agree."
+  },
+  "2011-12-15-al-sadd-sc": {
+   "first": "opponent",
+   "listed": "Al-Sadd SC v Barcelona",
+   "source": "en.wikipedia: 2011 FIFA Club World Cup; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2011-12-18-santos": {
+   "first": "opponent",
+   "listed": "Santos v Barcelona",
+   "source": "en.wikipedia: 2011 FIFA Club World Cup; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2012-05-25-athletic-bilbao": {
+   "first": "opponent",
+   "listed": "Athletic Bilbao v Barcelona",
+   "source": "en.wikipedia: 2012 Copa del Rey final",
+   "conf": "high"
+  },
+  "2012-06-09-brazil": {
+   "first": "team",
+   "listed": "Argentina v Brazil",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and 11v11 URL (argentina-v-brazil) agree."
+  },
+  "2014-04-16-real-madrid": {
+   "first": "opponent",
+   "listed": "Real Madrid v Barcelona",
+   "source": "en.wikipedia: 2014 Copa del Rey final",
+   "conf": "high"
+  },
+  "2014-06-16-bosnia-and-herzegovina": {
+   "first": "team",
+   "listed": "Argentina v Bosnia and Herzegovina",
+   "source": "en.wikipedia: 2014 FIFA World Cup Group F; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-06-21-iran": {
+   "first": "team",
+   "listed": "Argentina v Iran",
+   "source": "en.wikipedia: 2014 FIFA World Cup Group F; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-06-25-nigeria": {
+   "first": "opponent",
+   "listed": "Nigeria v Argentina",
+   "source": "en.wikipedia: 2014 FIFA World Cup Group F; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-07-01-switzerland": {
+   "first": "team",
+   "listed": "Argentina v Switzerland",
+   "source": "en.wikipedia: 2014 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-07-05-belgium": {
+   "first": "team",
+   "listed": "Argentina v Belgium",
+   "source": "en.wikipedia: 2014 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-07-09-netherlands": {
+   "first": "opponent",
+   "listed": "Netherlands v Argentina",
+   "source": "en.wikipedia: 2014 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-07-13-germany": {
+   "first": "opponent",
+   "listed": "Germany v Argentina",
+   "source": "en.wikipedia: 2014 FIFA World Cup final; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2014-10-11-brazil": {
+   "first": "opponent",
+   "listed": "Brazil v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "2014 Superclásico de las Américas footballbox, Soccerway (title + archived URL) and 11v11 URL all Brazil first."
+  },
+  "2014-11-12-croatia": {
+   "first": "team",
+   "listed": "Argentina v Croatia",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL), Croatia results (2010–2019) footballbox and HNS report URL argentina-hrvatska agree."
+  },
+  "2014-11-18-portugal": {
+   "first": "team",
+   "listed": "Argentina v Portugal",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Portugal results (2000–2019) footballbox agree."
+  },
+  "2015-06-06-juventus": {
+   "first": "opponent",
+   "listed": "Juventus v Barcelona",
+   "source": "en.wikipedia: 2015 UEFA Champions League final; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2015-06-13-paraguay": {
+   "first": "team",
+   "listed": "Argentina v Paraguay",
+   "source": "en.wikipedia: 2015 Copa América Group B",
+   "conf": "high"
+  },
+  "2015-06-17-uruguay": {
+   "first": "team",
+   "listed": "Argentina v Uruguay",
+   "source": "en.wikipedia: 2015 Copa América Group B",
+   "conf": "high"
+  },
+  "2015-06-20-jamaica": {
+   "first": "team",
+   "listed": "Argentina v Jamaica",
+   "source": "en.wikipedia: 2015 Copa América Group B",
+   "conf": "high"
+  },
+  "2015-06-27-colombia": {
+   "first": "team",
+   "listed": "Argentina v Colombia",
+   "source": "en.wikipedia: 2015 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2015-07-01-paraguay": {
+   "first": "team",
+   "listed": "Argentina v Paraguay",
+   "source": "en.wikipedia: 2015 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2015-08-11-sevilla": {
+   "first": "team",
+   "listed": "Barcelona v Sevilla",
+   "source": "en.wikipedia: 2015 UEFA Super Cup; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2015-09-04-bolivia": {
+   "first": "team",
+   "listed": "Argentina v Bolivia",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "low",
+   "note": "Only Soccerway (title + archived URL; cited on both Argentina and Bolivia results pages). Soccerway date 5 Sept (UTC)."
+  },
+  "2015-09-09-mexico": {
+   "first": "team",
+   "listed": "Argentina v Mexico",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "low",
+   "note": "Soccerway title + archived URL put Argentina first; Mexico results (2000–2019) footballbox (dated 8 Sept local) puts Mexico first. Conflict, chose Soccerway."
+  },
+  "2015-12-20-river-plate": {
+   "first": "opponent",
+   "listed": "River Plate v Barcelona",
+   "source": "en.wikipedia: 2015 FIFA Club World Cup final; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2016-05-22-sevilla": {
+   "first": "team",
+   "listed": "Barcelona v Sevilla",
+   "source": "en.wikipedia: 2016 Copa del Rey final",
+   "conf": "high"
+  },
+  "2016-06-10-panama": {
+   "first": "team",
+   "listed": "Argentina v Panama",
+   "source": "en.wikipedia: Copa América Centenario Group D",
+   "conf": "high"
+  },
+  "2016-06-14-bolivia": {
+   "first": "team",
+   "listed": "Argentina v Bolivia",
+   "source": "en.wikipedia: Copa América Centenario Group D",
+   "conf": "high"
+  },
+  "2016-06-18-venezuela": {
+   "first": "team",
+   "listed": "Argentina v Venezuela",
+   "source": "en.wikipedia: Copa América Centenario knockout stage",
+   "conf": "high"
+  },
+  "2016-06-26-chile": {
+   "first": "team",
+   "listed": "Argentina v Chile",
+   "source": "en.wikipedia: Copa América Centenario final",
+   "conf": "high"
+  },
+  "2017-05-27-alaves": {
+   "first": "team",
+   "listed": "Barcelona v Alaves",
+   "source": "en.wikipedia: 2017 Copa del Rey final",
+   "conf": "high"
+  },
+  "2017-06-09-brazil": {
+   "first": "opponent",
+   "listed": "Brazil v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "2017 Superclásico de las Américas footballbox, Soccerway (title + archived URL) and 11v11 URL all Brazil first."
+  },
+  "2018-04-21-sevilla": {
+   "first": "opponent",
+   "listed": "Sevilla v Barcelona",
+   "source": "en.wikipedia: 2018 Copa del Rey final",
+   "conf": "high"
+  },
+  "2018-06-16-iceland": {
+   "first": "team",
+   "listed": "Argentina v Iceland",
+   "source": "en.wikipedia: 2018 FIFA World Cup Group D; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2018-06-21-croatia": {
+   "first": "team",
+   "listed": "Argentina v Croatia",
+   "source": "en.wikipedia: 2018 FIFA World Cup Group D; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2018-06-26-nigeria": {
+   "first": "opponent",
+   "listed": "Nigeria v Argentina",
+   "source": "en.wikipedia: 2018 FIFA World Cup Group D; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2018-06-30-france": {
+   "first": "opponent",
+   "listed": "France v Argentina",
+   "source": "en.wikipedia: 2018 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2018-08-12-sevilla": {
+   "first": "opponent",
+   "listed": "Sevilla v Barcelona",
+   "source": "en.wikipedia: 2018 Supercopa de España",
+   "conf": "high"
+  },
+  "2019-03-22-venezuela": {
+   "first": "team",
+   "listed": "Argentina v Venezuela",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "Soccerway (title + archived URL) and Venezuela results (2000–2019) footballbox agree."
+  },
+  "2019-05-25-valencia": {
+   "first": "team",
+   "listed": "Barcelona v Valencia",
+   "source": "en.wikipedia: 2019 Copa del Rey final",
+   "conf": "high"
+  },
+  "2019-06-15-colombia": {
+   "first": "team",
+   "listed": "Argentina v Colombia",
+   "source": "en.wikipedia: 2019 Copa América Group B",
+   "conf": "high"
+  },
+  "2019-06-20-paraguay": {
+   "first": "team",
+   "listed": "Argentina v Paraguay",
+   "source": "en.wikipedia: 2019 Copa América Group B",
+   "conf": "high"
+  },
+  "2019-06-23-qatar": {
+   "first": "opponent",
+   "listed": "Qatar v Argentina",
+   "source": "en.wikipedia: 2019 Copa América Group B",
+   "conf": "high"
+  },
+  "2019-06-28-venezuela": {
+   "first": "opponent",
+   "listed": "Venezuela v Argentina",
+   "source": "en.wikipedia: 2019 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2019-07-06-chile": {
+   "first": "team",
+   "listed": "Argentina v Chile",
+   "source": "en.wikipedia: 2019 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2019-11-15-brazil": {
+   "first": "opponent",
+   "listed": "Brazil v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "mid",
+   "note": "2019 Superclásico de las Américas footballbox, Soccerway (title + archived URL) and 11v11 URL all Brazil first."
+  },
+  "2019-11-18-uruguay": {
+   "first": "team",
+   "listed": "Argentina v Uruguay",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages",
+   "conf": "low",
+   "note": "Only Soccerway (title + archived URL); Argentina–Uruguay rivalry table gives no order."
+  },
+  "2020-01-09-atletico-madrid": {
+   "first": "team",
+   "listed": "Barcelona v Atletico Madrid",
+   "source": "en.wikipedia: 2020 Supercopa de España; confirmed by es.wikipedia final page",
+   "conf": "high"
+  },
+  "2020-08-14-bayern-munich": {
+   "first": "team",
+   "listed": "Barcelona v Bayern Munich",
+   "source": "en.wikipedia: 2019–20 UEFA Champions League knockout phase; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2021-01-17-athletic-bilbao": {
+   "first": "team",
+   "listed": "Barcelona v Athletic Bilbao",
+   "source": "en.wikipedia: 2021 Supercopa de España final",
+   "conf": "high"
+  },
+  "2021-04-17-athletic-bilbao": {
+   "first": "opponent",
+   "listed": "Athletic Bilbao v Barcelona",
+   "source": "en.wikipedia: 2021 Copa del Rey final",
+   "conf": "high"
+  },
+  "2021-06-14-chile": {
+   "first": "team",
+   "listed": "Argentina v Chile",
+   "source": "en.wikipedia: 2021 Copa América Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2021-06-18-uruguay": {
+   "first": "team",
+   "listed": "Argentina v Uruguay",
+   "source": "en.wikipedia: 2021 Copa América Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2021-06-21-paraguay": {
+   "first": "team",
+   "listed": "Argentina v Paraguay",
+   "source": "en.wikipedia: 2021 Copa América Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2021-06-28-bolivia": {
+   "first": "opponent",
+   "listed": "Bolivia v Argentina",
+   "source": "en.wikipedia: 2021 Copa América Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2021-07-03-ecuador": {
+   "first": "team",
+   "listed": "Argentina v Ecuador",
+   "source": "en.wikipedia: 2021 Copa América knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2021-07-07-colombia": {
+   "first": "team",
+   "listed": "Argentina v Colombia",
+   "source": "en.wikipedia: 2021 Copa América knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-06-01-italy": {
+   "first": "opponent",
+   "listed": "Italy v Argentina",
+   "source": "en.wikipedia: 2022 Finalissima; confirmed by UEFA API match.uefa.com/v5/matches",
+   "conf": "high"
+  },
+  "2022-06-05-estonia": {
+   "first": "team",
+   "listed": "Argentina v Estonia",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "high",
+   "note": "FIFA match-centre API (Home=Argentina), Soccerway and Estonia results (2020–present) footballbox agree."
+  },
+  "2022-07-31-nantes": {
+   "first": "team",
+   "listed": "Paris Saint-Germain v Nantes",
+   "source": "en.wikipedia: 2022 Trophée des Champions; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-09-23-honduras": {
+   "first": "team",
+   "listed": "Argentina v Honduras",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "high",
+   "note": "FIFA match-centre API (Home=Argentina), Soccerway and Honduras results (2020–present) footballbox agree."
+  },
+  "2022-09-27-jamaica": {
+   "first": "team",
+   "listed": "Argentina v Jamaica",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "mid",
+   "note": "FIFA match-centre API (Home=Argentina) and Soccerway title agree; but the archived Soccerway URL cited on the Jamaica results page is friendlies/jamaica/argentina."
+  },
+  "2022-11-22-saudi-arabia": {
+   "first": "team",
+   "listed": "Argentina v Saudi Arabia",
+   "source": "en.wikipedia: 2022 FIFA World Cup Group C; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-11-26-mexico": {
+   "first": "team",
+   "listed": "Argentina v Mexico",
+   "source": "en.wikipedia: 2022 FIFA World Cup Group C; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-11-30-poland": {
+   "first": "opponent",
+   "listed": "Poland v Argentina",
+   "source": "en.wikipedia: 2022 FIFA World Cup Group C; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-12-03-australia": {
+   "first": "team",
+   "listed": "Argentina v Australia",
+   "source": "en.wikipedia: 2022 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-12-09-netherlands": {
+   "first": "opponent",
+   "listed": "Netherlands v Argentina",
+   "source": "en.wikipedia: Battle of Lusail; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-12-13-croatia": {
+   "first": "team",
+   "listed": "Argentina v Croatia",
+   "source": "en.wikipedia: 2022 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2022-12-18-france": {
+   "first": "team",
+   "listed": "Argentina v France",
+   "source": "en.wikipedia: 2022 FIFA World Cup final; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2023-06-15-australia": {
+   "first": "team",
+   "listed": "Argentina v Australia",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "high",
+   "note": "FIFA match-centre API (Home=Argentina), Soccerway and Australia results (2020–present) footballbox agree."
+  },
+  "2024-06-09-ecuador": {
+   "first": "team",
+   "listed": "Argentina v Ecuador",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "high",
+   "note": "FIFA match-centre API (Home=Argentina) and Soccerway title (cited on Argentina and Ecuador results pages) agree."
+  },
+  "2024-06-14-guatemala": {
+   "first": "team",
+   "listed": "Argentina v Guatemala",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "mid",
+   "note": "FIFA match-centre API (Home=Argentina) and Soccerway title agree; the archived Soccerway URL is friendlies/guatemala/argentina."
+  },
+  "2024-06-20-canada": {
+   "first": "team",
+   "listed": "Argentina v Canada",
+   "source": "en.wikipedia: 2024 Copa América Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2024-06-25-chile": {
+   "first": "opponent",
+   "listed": "Chile v Argentina",
+   "source": "en.wikipedia: 2024 Copa América Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2024-07-04-ecuador": {
+   "first": "team",
+   "listed": "Argentina v Ecuador",
+   "source": "en.wikipedia: 2024 Copa América knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2024-07-09-canada": {
+   "first": "team",
+   "listed": "Argentina v Canada",
+   "source": "en.wikipedia: 2024 Copa América knockout stage",
+   "conf": "high"
+  },
+  "2024-07-15-colombia": {
+   "first": "team",
+   "listed": "Argentina v Colombia",
+   "source": "en.wikipedia: 2024 Copa América final; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2025-06-15-al-ahly": {
+   "first": "opponent",
+   "listed": "Al Ahly v Inter Miami",
+   "source": "en.wikipedia: 2025 FIFA Club World Cup Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2025-06-19-fc-porto": {
+   "first": "team",
+   "listed": "Inter Miami v FC Porto",
+   "source": "en.wikipedia: 2025 FIFA Club World Cup Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2025-06-23-palmeiras": {
+   "first": "team",
+   "listed": "Inter Miami v Palmeiras",
+   "source": "en.wikipedia: 2025 FIFA Club World Cup Group A; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2025-06-29-paris-saint-germain": {
+   "first": "opponent",
+   "listed": "Paris Saint-Germain v Inter Miami",
+   "source": "en.wikipedia: 2025 FIFA Club World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2025-10-14-puerto-rico": {
+   "first": "opponent",
+   "listed": "Puerto Rico v Argentina",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "high",
+   "note": "FIFA match-centre API (Home=Puerto Rico), Soccerway and Puerto Rico results footballbox agree."
+  },
+  "2026-06-09-iceland": {
+   "first": "team",
+   "listed": "Argentina v Iceland",
+   "source": "Soccerway refs on \"Argentina national football team results (2000–2019)/(2020–present)\" + opponent pages; FIFA API api.fifa.com/api/v3/calendar/matches",
+   "conf": "high",
+   "note": "FIFA match-centre API (Home=Argentina), Soccerway and Iceland results (2020–present) footballbox agree."
+  },
+  "2026-06-16-algeria": {
+   "first": "team",
+   "listed": "Argentina v Algeria",
+   "source": "en.wikipedia: 2026 FIFA World Cup Group J; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-06-22-austria": {
+   "first": "team",
+   "listed": "Argentina v Austria",
+   "source": "en.wikipedia: 2026 FIFA World Cup Group J; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-06-27-jordan": {
+   "first": "opponent",
+   "listed": "Jordan v Argentina",
+   "source": "en.wikipedia: 2026 FIFA World Cup Group J; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-07-03-cape-verde": {
+   "first": "team",
+   "listed": "Argentina v Cape Verde",
+   "source": "en.wikipedia: 2026 FIFA World Cup round of 32; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-07-07-egypt": {
+   "first": "team",
+   "listed": "Argentina v Egypt",
+   "source": "en.wikipedia: 2026 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-07-11-switzerland": {
+   "first": "team",
+   "listed": "Argentina v Switzerland",
+   "source": "en.wikipedia: 2026 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-07-15-england": {
+   "first": "opponent",
+   "listed": "England v Argentina",
+   "source": "en.wikipedia: 2026 FIFA World Cup knockout stage; confirmed by FIFA API",
+   "conf": "high"
+  },
+  "2026-07-19-spain": {
+   "first": "opponent",
+   "listed": "Spain v Argentina",
+   "source": "en.wikipedia: 2026 FIFA World Cup final; confirmed by FIFA API",
+   "conf": "high"
+  }
+ }
+}

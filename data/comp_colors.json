@@ -1,0 +1,689 @@
+{
+ "_about": {
+  "说明": "各赛事官方主题色，用于比赛列表按赛事着色。键=data/matches.json 里 competition 原样写法；editions 键=比赛日期公历年；World Cup 2026 另有 by_city（键用数据里的城市写法，未出现的用官方英文城市名）。联赛与友谊赛不着色（null）。color=主色，color2=第二主色，on_dark=在近黑背景 #0a0b0d 上使用的同色相可读版本（主色对比度<3 时必给）。contrast_on_bg/on_dark_contrast=WCAG 对比度（相对 #0a0b0d）。basis 写依据类型：品牌手册 / 官方标志取色（官方网站或官方矢量文件）/ 媒体报道 / Wikipedia 收录的官方标志矢量文件取色。",
+  "查找顺序": "官方品牌手册色值 > 官方矢量/位图标志取色 > 媒体报道",
+  "生成日期": "2026-12-06",
+  "生成者": "Claude 调研 agent（颜色调研，2026-12-06）"
+ },
+ "competitions": {
+  "La Liga": {
+   "default": {
+    "color": null,
+    "color2": null,
+    "on_dark": null,
+    "basis": "联赛不着色（用户口径）",
+    "source": null
+   }
+  },
+  "Ligue 1": {
+   "default": {
+    "color": null,
+    "color2": null,
+    "on_dark": null,
+    "basis": "联赛不着色（用户口径）",
+    "source": null
+   }
+  },
+  "MLS": {
+   "default": {
+    "color": null,
+    "color2": null,
+    "on_dark": null,
+    "basis": "联赛不着色（用户口径）",
+    "source": null
+   }
+  },
+  "International Friendly": {
+   "default": {
+    "color": null,
+    "color2": null,
+    "on_dark": null,
+    "basis": "友谊赛不着色（用户口径）",
+    "source": null
+   }
+  },
+  "Copa del Rey": {
+   "default": {
+    "color": "#ff0b32",
+    "color2": "#221c35",
+    "on_dark": null,
+    "basis": "官方标志取色：RFEF 2021 版国王杯标志矢量文件，红色字标/主色 #FF0B32（另一色为深藏青 #221C35）。2021 年前没有统一视觉，全部年份沿用此红",
+    "source": "https://commons.wikimedia.org/wiki/File:Copa_del_Rey_logo_(2021).svg",
+    "contrast_on_bg": 5.01
+   }
+  },
+  "Supercopa de Espana": {
+   "default": {
+    "color": "#ff2b07",
+    "color2": null,
+    "on_dark": null,
+    "basis": "官方标志取色：RFEF 西班牙超级杯标志矢量文件，主色橙红 #FF2B07（其余为黑）。与国王杯同属 RFEF 新视觉，色相偏橙以区分",
+    "source": "https://en.wikipedia.org/wiki/File:Supercopa-de-España-RFEF.svg",
+    "contrast_on_bg": 5.25
+   }
+  },
+  "Champions League": {
+   "default": {
+    "color": "#00004b",
+    "color2": null,
+    "on_dark": "#6565ff",
+    "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+    "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+    "contrast_on_bg": 1.03,
+    "on_dark_contrast": 4.56
+   },
+   "editions": {
+    "2004": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2005": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2006": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2007": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2008": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2009": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2010": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2011": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2012": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2013": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2014": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2015": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2016": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2017": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2018": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2019": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2020": {
+     "color": "#00004b",
+     "color2": null,
+     "on_dark": "#6565ff",
+     "basis": "官方标志取色：UEFA Champions League 标志矢量文件（Wikipedia 收录）单色 #00004B（经典深藏青星球标志）；2018–21 品牌主视觉同为深藏青（媒体发布的 UEFA 官方主视觉实测 #050D70，辅以品红/青色点缀）。2021 年夏换新视觉前的各届都用此色；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://en.wikipedia.org/wiki/File:UEFA_Champions_League.svg",
+     "contrast_on_bg": 1.03,
+     "on_dark_contrast": 4.56
+    },
+    "2021": {
+     "color": "#0211b4",
+     "color2": null,
+     "on_dark": "#5c6afd",
+     "basis": "媒体报道+官方视觉取色：2021/22 赛季起的新品牌（footyheadlines 2021-05 发布的 UEFA 官方新旧对比图，新版背景为饱和皇家蓝，实测 #0211B4/#020EAE）。2021 公历年里 2–3 月的欧冠仍是旧视觉，但该年梅西的欧冠多数在新赛季（巴黎），统一记新版；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://www.footyheadlines.com/2021/05/exclusive-uefa-champions-league-2021.html",
+     "contrast_on_bg": 1.63,
+     "on_dark_contrast": 4.63
+    },
+    "2022": {
+     "color": "#0211b4",
+     "color2": null,
+     "on_dark": "#5c6afd",
+     "basis": "媒体报道+官方视觉取色：2021/22 赛季起的新品牌（footyheadlines 2021-05 发布的 UEFA 官方新旧对比图，新版背景为饱和皇家蓝，实测 #0211B4/#020EAE）。2021 公历年里 2–3 月的欧冠仍是旧视觉，但该年梅西的欧冠多数在新赛季（巴黎），统一记新版；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://www.footyheadlines.com/2021/05/exclusive-uefa-champions-league-2021.html",
+     "contrast_on_bg": 1.63,
+     "on_dark_contrast": 4.63
+    },
+    "2023": {
+     "color": "#0211b4",
+     "color2": null,
+     "on_dark": "#5c6afd",
+     "basis": "媒体报道+官方视觉取色：2021/22 赛季起的新品牌（footyheadlines 2021-05 发布的 UEFA 官方新旧对比图，新版背景为饱和皇家蓝，实测 #0211B4/#020EAE）。2021 公历年里 2–3 月的欧冠仍是旧视觉，但该年梅西的欧冠多数在新赛季（巴黎），统一记新版；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://www.footyheadlines.com/2021/05/exclusive-uefa-champions-league-2021.html",
+     "contrast_on_bg": 1.63,
+     "on_dark_contrast": 4.63
+    }
+   },
+   "_note": "2024/25 起欧冠又换了新视觉（深靛蓝 #020169 + 彩虹描边），梅西已不在欧冠，未列入 editions"
+  },
+  "UEFA Super Cup": {
+   "default": {
+    "color": "#8b99b9",
+    "color2": "#292f4a",
+    "on_dark": null,
+    "basis": "官方标志取色：UEFA Super Cup 标志矢量文件（银色奖杯+深藏青），主色取银蓝 #8B99B9（深色 #292F4A 作第二色）；标志本身是银/藏青，选银蓝是为了在深底上可辨",
+    "source": "https://en.wikipedia.org/wiki/File:UEFA_Super_Cup_logo.svg",
+    "contrast_on_bg": 6.9
+   }
+  },
+  "World Cup": {
+   "default": null,
+   "editions": {
+    "2006": {
+     "color": "#54b948",
+     "color2": "#0071bc",
+     "on_dark": null,
+     "basis": "官方标志取色：2006 德国世界杯会徽矢量文件（三张笑脸），绿色 #54B948 占比最大，蓝 #0071BC 次之",
+     "source": "https://en.wikipedia.org/wiki/File:2006_FIFA_World_Cup.svg",
+     "contrast_on_bg": 7.89
+    },
+    "2010": {
+     "color": "#ffdd00",
+     "color2": "#007236",
+     "on_dark": null,
+     "basis": "官方标志取色：2010 南非世界杯会徽矢量文件，会徽笔触黄 #FFDD00（南非国旗金黄）+ 绿 #007236；会徽里面积最大的蓝 #004B97 是 FIFA 通用框底色，不代表本届，故不取",
+     "source": "https://en.wikipedia.org/wiki/File:2010_FIFA_World_Cup.svg",
+     "contrast_on_bg": 14.62
+    },
+    "2014": {
+     "color": "#4e8829",
+     "color2": "#fbba0f",
+     "on_dark": null,
+     "basis": "官方标志取色：2014 巴西世界杯会徽矢量文件（三只手托举奖杯），绿手渐变中间值 #4E8829（渐变两端 #377021–#66A031），黄 #FBBA0F 为第二主色",
+     "source": "https://en.wikipedia.org/wiki/File:2014_FIFA_World_Cup.svg",
+     "contrast_on_bg": 4.57
+    },
+    "2018": {
+     "color": "#d20a11",
+     "color2": "#0073af",
+     "on_dark": null,
+     "basis": "官方标志取色：2018 俄罗斯世界杯会徽矢量文件，红 #D20A11（填充次数最多），蓝 #0073AF 为第二主色",
+     "source": "https://en.wikipedia.org/wiki/File:2018_FIFA_World_Cup.svg",
+     "contrast_on_bg": 3.56
+    },
+    "2022": {
+     "color": "#8a1538",
+     "color2": null,
+     "on_dark": "#e03468",
+     "basis": "官方标志取色 + 国家品牌色：卡塔尔 2022 会徽矢量文件为酒红渐变（#791426–#AF1C3B，渲染中位 #9A1032）；取卡塔尔国家品牌规范里的国旗酒红 Al Adaam #8A1538（Pantone 1955 C，与会徽渐变中段一致）；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+     "source": "https://gba.gco.gov.qa/?p=69 ; https://en.wikipedia.org/wiki/File:2022_FIFA_World_Cup.svg",
+     "contrast_on_bg": 2.1,
+     "on_dark_contrast": 4.56
+    },
+    "2026": {
+     "color": "#bc9444",
+     "color2": null,
+     "on_dark": null,
+     "basis": "官方标志取色：2026 世界杯主会徽本身为黑/白 + 奖杯金（Wikipedia 收录的会徽矢量文件，奖杯金中位 #BC9444）；本届官方的做法是每个主办城市各有配色（见 by_city），没有城市信息的场次用此金色",
+     "source": "https://en.wikipedia.org/wiki/File:2026_FIFA_World_Cup_emblem.svg",
+     "by_city": {
+      "Arlington": {
+       "color": "#005f63",
+       "color2": "#aeea00",
+       "on_dark": "#008b91",
+       "basis": "官方标志取色：FIFA World Cup 26 Dallas 官网站标（dallasfwc26.com 的 dallicon2），深青绿 26 字样 #005F63 + 荧光黄绿底 #AEEA00；TUDN 报道「Dallas 用深绿以区别于其他城市」。数据里写 Arlington（AT&T Stadium），官方主办城市名为 Dallas；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+       "source": "https://www.dallasfwc26.com/wp-content/uploads/2023/06/cropped-dallicon2-192x192.jpg",
+       "official_name": "Dallas",
+       "contrast_on_bg": 2.64,
+       "on_dark_contrast": 4.78
+      },
+      "Kansas City": {
+       "color": "#ff1644",
+       "color2": "#1a237e",
+       "on_dark": null,
+       "basis": "官方标志取色：kansascityfwc26.com 的单色城市标志 fwc2026_Small.png 为 #FF1644（TUDN：「26 为鲜艳的玫红」）；官网 favicon 的配色为深靛 #1A237E + 青 #4CD0DF + #FF1645",
+       "source": "https://kansascityfwc26.com/wp-content/uploads/2023/05/fwc2026_Small.png",
+       "contrast_on_bg": 5.11
+      },
+      "Miami": {
+       "color": "#e91e63",
+       "color2": "#ff6e3f",
+       "on_dark": null,
+       "basis": "官方标志取色：miamifwc26.com 的城市横版标志，玫红 #E91E63 + 橙 #FF6E3F（TUDN：「粉色背景」）",
+       "source": "https://miamifwc26.com/wp-content/uploads/2026/03/miamifwc26.png",
+       "contrast_on_bg": 4.53
+      },
+      "Atlanta": {
+       "color": "#00bcd4",
+       "color2": "#304ffe",
+       "on_dark": null,
+       "basis": "官方标志取色 + 官方新闻稿：atlantafwc26.com 的城市标志 ATL-WC26-LOGO.png 主色 #00BCD4；FIFA/亚特兰大主办委员会新闻稿称主色为 “Iris Blue”，辅色 Aquamarine / Rich Red / Deep Lilac / Persian Red",
+       "source": "https://atlantafwc26.com/wp-content/uploads/2023/05/ATL-WC26-LOGO.png ; https://metroatlantachamber.com/fifa-and-atlanta-world-cup-host-committee/",
+       "contrast_on_bg": 8.57
+      },
+      "Boston": {
+       "color": "#187f1b",
+       "color2": null,
+       "on_dark": null,
+       "basis": "官方标志取色：bostonfwc26.com 站标 fwcboston-2026-logo.png，单色绿 #187F1B",
+       "source": "https://bostonfwc26.com/wp-content/uploads/2022/01/fwcboston-2026-logo.png",
+       "contrast_on_bg": 3.84
+      },
+      "Houston": {
+       "color": "#2196f3",
+       "color2": null,
+       "on_dark": null,
+       "basis": "官方标志取色：fwc26houston.com 站标（We Are 26 Houston），天蓝 #2196F3；TUDN：「休斯敦把会徽涂成天蓝色」",
+       "source": "https://static.wixstatic.com/media/b29f32_c16cff241798478da81e5c904b10d3c6~mv2.png",
+       "contrast_on_bg": 6.3
+      },
+      "Los Angeles": {
+       "color": "#ff5252",
+       "color2": "#26c6da",
+       "on_dark": null,
+       "basis": "官方标志取色：losangelesfwc26.com 的城市标志 fwc2026-hcl-la-lax-rgbt-pat-logo.png / FWC26_vertical-logo.png，珊瑚红 #FF5252 + 青 #26C6DA（点缀黄 #F4FF81）",
+       "source": "https://losangelesfwc26.com/wp-content/uploads/2023/05/fwc2026-hcl-la-lax-rgbt-pat-logo.png",
+       "contrast_on_bg": 6.17
+      },
+      "New York New Jersey": {
+       "color": "#304ffe",
+       "color2": "#10164f",
+       "on_dark": null,
+       "basis": "官方标志取色：nynjfwc26.com 分享图「We Are 26 New York New Jersey」底色 #304FFE（站内图案 fifa-wheel.svg 同色，配青 #03BFA5；站点辅助藏青 #10164F）。TUDN 描述为「深色调、绿底、藏青」，与官网现用配色不完全一致",
+       "source": "https://nynjfwc26.com/wp-content/uploads/2025/06/DD-NYC-FIFA-WORLD-CUP-SOCIAL-SHARE-IMAGE-new.jpg",
+       "official_name": "New York New Jersey (East Rutherford, MetLife Stadium)",
+       "contrast_on_bg": 3.45
+      },
+      "Philadelphia": {
+       "color": "#193c9c",
+       "color2": "#eeff42",
+       "on_dark": "#4d75e2",
+       "basis": "官方标志取色：phillyfwc26.com 的城市支持者标志 fwc2026-philly-logo.png，蓝 #193C9C；站内「We Are 26」字标为荧光黄 #EEFF42。TUDN：费城标志为蓝/红；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+       "source": "https://ps2026-assets.s3.amazonaws.com/fwc2026-philly-logo.png",
+       "contrast_on_bg": 2.03,
+       "on_dark_contrast": 4.65
+      },
+      "San Francisco Bay Area": {
+       "color": "#dd2c01",
+       "color2": "#304ffe",
+       "on_dark": null,
+       "basis": "官方标志取色：sfbayareafwc26.com 的城市支持者标志（金门大桥图案），橙红 #DD2C01 + 蓝 #304FFE + 淡紫 #B388FF；TUDN：「旧金山用鲜红色」",
+       "source": "https://images.squarespace-cdn.com/content/v1/69249f27eb393514af5939cf/7fc659be-bbe9-499c-a815-9f97645c0e36/fwc2026_hcscl_sfba_la_rgbf_pat_m+%282%29.png",
+       "official_name": "San Francisco Bay Area (Santa Clara)",
+       "contrast_on_bg": 4.16
+      },
+      "Seattle": {
+       "color": "#1ee9b6",
+       "color2": "#304ffe",
+       "on_dark": null,
+       "basis": "官方标志取色 + 城市宣传手册：seattlefwc26.org 的城市图案标志 fwc2026_hcl_sea_rgbt_pat_m，配色深青 #006064 / 蓝 #304FFE / 薄荷绿 #1EE9B6（字标橄榄 #827718）；Visit Seattle 社区手册把 TEAL #1EE9B6（PMS 3385 C）列为主色，故取薄荷绿为主、蓝为第二色",
+       "source": "https://cdn.prod.website-files.com/66c60fb42f2b388110e985ff/67990c6db09f514725ac037a_677c599ed19a4122596420dd_fwc2026_hcl_sea_rgbt_pat_m%201%20(1).png",
+       "contrast_on_bg": 12.55
+      },
+      "Toronto": {
+       "color": "#1947ba",
+       "color2": null,
+       "on_dark": "#4876e6",
+       "basis": "官方标志取色：多伦多市政府 FIFA 页面的「We Are Toronto」字标 #1947BA；加拿大足协新闻稿：多伦多品牌为蓝+绿（绿色版本未取到）；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成）",
+       "source": "https://www.toronto.ca/wp-content/uploads/2026/04/8d84-We-Are-Toronto-Black-Blue.png ; https://news.canadasoccer.com/toronto-and-vancouver-reveal-their-host-city-brand-for-the-fifa-world-cup-2026.json",
+       "contrast_on_bg": 2.49,
+       "on_dark_contrast": 4.7
+      },
+      "Vancouver": {
+       "color": "#00362c",
+       "color2": "#827718",
+       "on_dark": "#a7ffeb",
+       "basis": "官方标志取色：City of Vancouver 发布的城市品牌图（Destination BC / Voice Online 转载的官方图），单色版深墨绿 #00362C，配薄荷 #A7FFEB、橄榄 #827718、蓝 #448AFF；TUDN：「深绿、棕色调」。on_dark 用官方辅助色薄荷 #A7FFEB",
+       "source": "https://voiceonline.com/wp-content/uploads/2023/05/NEWS-FIFA.png ; https://www.destinationbc.ca/content/uploads/2023/05/We-Are-Vancouver.jpg",
+       "contrast_on_bg": 1.47,
+       "on_dark_contrast": 17.01
+      },
+      "Guadalajara": {
+       "color": "#e91e63",
+       "color2": "#7c4dff",
+       "on_dark": null,
+       "basis": "官方标志取色：guadalajarafwc26.com 站标 logo.svg（渲染取色）墨西哥玫红 #E91E63 + 紫 #7C4DFF；N+ / Los Tiempos：「rosa mexicano y morado」",
+       "source": "https://www.guadalajarafwc26.com/img/logo.svg",
+       "contrast_on_bg": 4.53
+      },
+      "Mexico City": {
+       "color": "#7c4dff",
+       "color2": "#197f1b",
+       "on_dark": null,
+       "basis": "官方标志取色（FIFA 发布的三城标志合图，N+ 转载）：字标和条纹为紫 #804DFE（≈#7C4DFF，蓝花楹紫）、绿 #197F1B，另有橙（万寿菊）条纹；Los Tiempos/N+：「morado (jacaranda)、naranja (cempasúchil)、verde」。字标紫取为主色",
+       "source": "https://static.nmas.com.mx/Nmas/cms/1775361768762-marcas-de-identidad-de-las-ciudades-mexicanas-sede-del-mundial-2026-foto-twitter-fifaworldcup.jpg",
+       "contrast_on_bg": 4.09
+      },
+      "Monterrey": {
+       "color": "#03bfa5",
+       "color2": "#b71d1c",
+       "on_dark": null,
+       "basis": "官方标志取色：fwc26monterrey.com 的 MonterreyFWC_Logo_Colour.svg 矢量填充：青绿 #03BFA5（山）、亮青 #64FFDA、红 #B71D1C（天空）；N+：「山为蓝、天空为红」",
+       "source": "https://cdn.prod.website-files.com/667d9e22669ca919a891cfef/6683d50e8dd81a3d59136e15_MonterreyFWC_Logo_Colour.svg",
+       "contrast_on_bg": 8.44
+      }
+     },
+     "contrast_on_bg": 6.99,
+     "mono": {
+      "list_light": "#7d786a",
+      "list_dark": "#f2efe8",
+      "main_light": "#1c1a14",
+      "main_dark": "#f2efe8"
+     },
+     "mono_note": "用户 2026-12-06：2026 美加墨世界杯在赛季/生涯列表里的颜色 = 浅色模式灰色、深色模式白色；主界面（对阵行、本场卡片）用黑白（浅色模式黑字、深色模式白字）。有 mono 时页面不再用 color / by_city（各主办城市的配色只留作记录）。"
+    }
+   }
+  },
+  "Copa America": {
+   "default": null,
+   "editions": {
+    "2007": {
+     "color": "#da2128",
+     "color2": "#005b9e",
+     "on_dark": null,
+     "basis": "官方标志取色：2007 委内瑞拉美洲杯标志矢量文件，红 #DA2128（字标 #C61D23）+ 蓝 #005B9E（委内瑞拉国旗色）",
+     "source": "https://en.wikipedia.org/wiki/File:2007_Copa_América_logo.svg",
+     "contrast_on_bg": 3.97
+    },
+    "2011": {
+     "color": "#049acc",
+     "color2": "#fbc928",
+     "on_dark": null,
+     "basis": "官方标志取色：2011 阿根廷美洲杯标志矢量文件，天蓝 #049ACC + 金黄 #FBC928",
+     "source": "https://en.wikipedia.org/wiki/File:2011_Copa_América_logo.svg",
+     "contrast_on_bg": 6.09
+    },
+    "2015": {
+     "color": "#b72126",
+     "color2": "#003375",
+     "on_dark": null,
+     "basis": "官方标志取色：2015 智利美洲杯标志矢量文件，红 #B72126（「COPA AMÉRICA」字样）+ 藏青 #003375（「chile2015」）",
+     "source": "https://en.wikipedia.org/wiki/File:2015_Copa_América.svg",
+     "contrast_on_bg": 3.06
+    },
+    "2016": {
+     "color": "#d1a229",
+     "color2": "#d21f26",
+     "on_dark": null,
+     "basis": "官方标志取色：Copa América Centenario 标志矢量文件，奖杯金（渲染中位 #D1A229）+ 红 #D21F26",
+     "source": "https://en.wikipedia.org/wiki/File:Copa_América_Centenario.svg",
+     "contrast_on_bg": 8.35
+    },
+    "2019": {
+     "color": "#63900a",
+     "color2": "#fec400",
+     "on_dark": null,
+     "basis": "官方标志取色：2019 巴西美洲杯标志矢量文件，绿 #63900A（渲染占比最大）+ 黄 #FEC400、藏青 #002B82",
+     "source": "https://en.wikipedia.org/wiki/File:2019_Copa_América_logo.svg",
+     "contrast_on_bg": 5.18
+    },
+    "2021": {
+     "color": "#fdce3d",
+     "color2": "#003282",
+     "on_dark": null,
+     "basis": "官方标志取色：2021 美洲杯标志矢量文件，奖杯金黄 #FDCE3D + 藏青 #003282（另有浅蓝 #95C6E6、红 #DE2E33、绿 #58AA41）",
+     "source": "https://en.wikipedia.org/wiki/File:2021_Copa_América_logo.svg",
+     "contrast_on_bg": 13.19
+    },
+    "2024": {
+     "color": "#0063e1",
+     "color2": "#ff2626",
+     "on_dark": null,
+     "basis": "官方标志取色：2024 美国美洲杯标志矢量文件，蓝 #0063E1 + 红 #FF2626（藏青 #002D82 为字标）",
+     "source": "https://en.wikipedia.org/wiki/File:2024_Copa_América_logo.svg",
+     "contrast_on_bg": 3.63
+    }
+   }
+  },
+  "Club World Cup": {
+   "default": null,
+   "editions": {
+    "2009": {
+     "color": "#da2126",
+     "color2": "#104d96",
+     "on_dark": null,
+     "basis": "官方标志取色：2009 阿联酋世俱杯标志矢量文件，阿拉伯书法红 #DA2126；蓝 #104D96 是 FIFA 通用框底色，作第二色",
+     "source": "https://en.wikipedia.org/wiki/File:2009_FIFA_Club_World_Cup.svg",
+     "contrast_on_bg": 3.96
+    },
+    "2011": {
+     "color": "#faba00",
+     "color2": "#e20019",
+     "on_dark": null,
+     "basis": "官方标志取色：2011 日本世俱杯标志矢量文件，太阳金黄 #FABA00 + 红 #E20019（藏青 #003766 是 FIFA 通用框底色，不取）",
+     "source": "https://en.wikipedia.org/wiki/File:2011_FIFA_Club_World_Cup.svg",
+     "contrast_on_bg": 11.33
+    },
+    "2015": {
+     "color": "#ed1c24",
+     "color2": "#085a9f",
+     "on_dark": null,
+     "basis": "官方标志取色：2015 日本世俱杯标志矢量文件，红 #ED1C24（「JAPAN 2015」字样）+ 蓝 #085A9F",
+     "source": "https://en.wikipedia.org/wiki/File:2015_FIFA_Club_World_Cup.svg",
+     "contrast_on_bg": 4.49
+    },
+    "2025": {
+     "color": "#f3be54",
+     "color2": null,
+     "on_dark": null,
+     "basis": "媒体报道 + 官方视觉取色：2025 新版世俱杯品牌为黑/白/金（It's Nice That、FIFA 新闻稿；金色版为主标志），金色取自 FIFA 官方宣传图（footyheadlines 转载）#F3BE54",
+     "source": "https://www.footyheadlines.com/2024/09/new-fifa-club-world-cup-logo.html ; https://itsnicethat.com/articles/fifa-club-world-cup-logo-graphic-design-project-110924",
+     "contrast_on_bg": 11.54
+    }
+   },
+   "_note": "2009/2011/2015 为旧版（每届一个会徽），2025 为新版品牌"
+  },
+  "Leagues Cup": {
+   "default": {
+    "color": "#03b86f",
+    "color2": "#0031e1",
+    "on_dark": null,
+    "basis": "官方视觉取色：Leagues Cup 主标志是黑白的（无彩色主色）；2026 品牌升级官方新闻稿给出辅助色——蓝/红代表 MLS（美国、加拿大），绿/粉代表 Liga MX（墨西哥），官方配色图实测 绿 #03B86F、红 #FC0000、蓝 #0031E1。取绿色为主色（避免与欧冠/各种蓝撞色）。2023/2025 旧版同为黑白标志，查不到彩色主色，沿用此配色",
+    "source": "https://leaguescup.com/news/leagues-cup-unveils-brand-evolution-ahead-of-2026-tournament",
+    "contrast_on_bg": 7.58
+   }
+  },
+  "CONCACAF Champions Cup": {
+   "default": {
+    "color": "#001d32",
+    "color2": null,
+    "on_dark": "#226ba0",
+    "basis": "官方标志取色：Concacaf 官网 champions-cup 的 CCC_Secondary_Color_RGB.svg / CCC_Icon 矢量文件为单色深藏青 #001D32，官网 CSS 也以此为主色。没查到官方蓝绿（teal）色值——官方标志和网站都是深藏青；on_dark 为同色相提亮；on_dark 为同色相提亮（HLS 提高明度至对比度≥4.5，脚本生成） ｜ 用户 2026-12-06 确认：中北美冠军杯就是深藏青（不是蓝绿）。on_dark = 同色相（约 205°）提亮到在近黑底上看得见的藏青蓝 #226ba0（对比度约 3.4），Claude 取值。",
+    "source": "https://images.concacaf.com/image/private/t_q_good/v1748245384/prd/assets/logos/champions-cup/CCC_Secondary_Color_RGB_fwl3qp.svg",
+    "contrast_on_bg": 1.15,
+    "on_dark_contrast": 4.54
+   }
+  },
+  "Olympic Games": {
+   "default": {
+    "color": "#d71921",
+    "color2": null,
+    "on_dark": null,
+    "basis": "官方标志取色：北京 2008 奥运会会徽「中国印·舞动的北京」矢量文件，中国红 #D71921",
+    "source": "https://en.wikipedia.org/wiki/File:2008_Summer_Olympics_logo.svg",
+    "contrast_on_bg": 3.8
+   }
+  },
+  "FIFA World Youth Championship": {
+   "default": {
+    "color": "#ce5a1e",
+    "color2": "#4b528a",
+    "on_dark": null,
+    "basis": "官方标志取色（低清）：2005 荷兰世青赛会徽（Wikipedia 收录 GIF，130×96），荷兰橙 #CE5A1E + 蓝灰 #4B528A；源图很小，色值有误差",
+    "source": "https://en.wikipedia.org/wiki/File:2005_FIFA_World_Youth_Championship.gif",
+    "contrast_on_bg": 4.79
+   }
+  },
+  "Coupe de France": {
+   "default": {
+    "color": "#1d2362",
+    "color2": "#0075bf",
+    "on_dark": "#0075bf",
+    "basis": "官方标志取色：Coupe de France 2022 版标志矢量文件，深蓝 #1D2362（字标）+ 蓝 #0075BF（盾牌）；on_dark 用标志里的蓝 #0075BF",
+    "source": "https://en.wikipedia.org/wiki/File:Coupe_de_France_logo_(2022).svg",
+    "contrast_on_bg": 1.38,
+    "on_dark_contrast": 4.03
+   }
+  },
+  "Finalissima": {
+   "default": {
+    "color": "#000032",
+    "color2": "#ca333a",
+    "on_dark": "#6dabe4",
+    "basis": "官方标志取色：2022 Finalissima 标志（Wikipedia 收录 PNG）深藏青底 #000032，奖杯外环为 CONMEBOL/UEFA 彩色描边（浅蓝 #6DABE4、红 #CA333A、金 #C48816、绿 #007932）；on_dark 用外环浅蓝 #6DABE4",
+    "source": "https://en.wikipedia.org/wiki/File:2022_Finalissima_logo.png",
+    "contrast_on_bg": 1.02,
+    "on_dark_contrast": 8.06
+   }
+  },
+  "US Open Cup": {
+   "default": {
+    "color": "#c51b31",
+    "color2": "#22273f",
+    "on_dark": null,
+    "basis": "官方标志取色：Lamar Hunt U.S. Open Cup 标志矢量文件，红 #C51B31 + 深藏青 #22273F",
+    "source": "https://en.wikipedia.org/wiki/File:U.S._Open_Cup_logo.svg",
+    "contrast_on_bg": 3.35
+   }
+  },
+  "World Cup Qualifier": {
+   "default": {
+    "color": "#005ca4",
+    "color2": "#8cbae4",
+    "on_dark": "#8cbae4",
+    "basis": "官方标志取色：CONMEBOL 2017 版会标矢量文件（全蓝，#005CA4 + 浅蓝 #8CBAE4）。没查到南美区预选赛（Eliminatorias）单独的视觉识别，赛事页面和转播包装用 CONMEBOL 主品牌，故取 CONMEBOL 蓝。2005–2016 年 CONMEBOL 用的是旧会标（带各国国旗），没有单独给。on_dark 用 CONMEBOL 会标里的官方浅蓝 #8CBAE4（与中北美冠军杯的提亮蓝区分开）",
+    "source": "https://en.wikipedia.org/wiki/File:CONMEBOL_logo_(2017).svg",
+    "contrast_on_bg": 2.88,
+    "on_dark_contrast": 9.62
+   }
+  },
+  "South American U-20 Championship": {
+   "default": {
+    "color": null,
+    "color2": null,
+    "on_dark": null,
+    "basis": "没查到：2005 哥伦比亚南美青年锦标赛的会徽或官方配色（Wikipedia 条目无标志，媒体报道也没有提到配色）。需要的话可以按 CONMEBOL 蓝 #005CA4 兜底，但那不是本届的赛事色",
+    "source": null
+   }
+  },
+  "Trophée des Champions": {
+   "default": {
+    "color": null,
+    "color2": null,
+    "on_dark": null,
+    "basis": "没查到：2022 年特拉维夫那届用的是 2011–2023 的旧标志，Wikipedia 只收了 2024 新标志（且下载被限流），LFP 品牌中心的 2024 规范 PDF 403。旧标志配色未能确认，留空",
+    "source": "https://en.wikipedia.org/wiki/Troph%C3%A9e_des_Champions"
+   }
+  },
+  "MLS Cup": {
+   "default": {
+    "color": "#cfad67",
+    "color2": "#667f89",
+    "on_dark": null,
+    "basis": "官方标志取色：MLS Cup 标志矢量文件（Wikipedia 收录），奖杯金 #CFAD67 + 银灰蓝 #667F89。没找到「Audi MLS Cup Playoffs」季后赛单独的配色（季后赛字标为单色黑/白，官网用 MLS 通用样式），所以用 MLS Cup 标志的金色",
+    "source": "https://en.wikipedia.org/wiki/File:MLS_Cup_logo.svg",
+    "contrast_on_bg": 9.21
+   }
+  },
+  "Campeones Cup": {
+   "default": {
+    "color": "#8b734b",
+    "color2": null,
+    "on_dark": null,
+    "basis": "官方标志取色：leaguescup.com/campeonescup 页面的赛事字标 campeones-logo1.png，「ONE」部分为古铜金 #8B734B（同图里的红色是赞助商 Michelob ULTRA 的，不取）；2018 年新闻稿称金色「One」是品牌核心元素",
+    "source": "https://images.mlssoccer.com/image/upload/v1722465362/assets/campeones-cup/logo/campeones-logo1_p1rg8i.png",
+    "contrast_on_bg": 4.36
+   }
+  }
+ }
+}

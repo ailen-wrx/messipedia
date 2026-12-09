@@ -1,0 +1,22 @@
+# not part of the public repository
+clips/
+webapp/
+.venv/
+__pycache__/
+*.pyc
+*.part
+site/app.log
+site/app.pid
+site/refs/
+site/assets/kits/
+site/assets/fonts/kit/
+site/assets/fonts/kit-user/
+site/assets/logos/theme_tools/
+site/assets/logos/messipedia/make_wordmark.py
+site/web/_none/
+site/web/_tmp_cwc_preview/
+_page.html
+data/kit_feedback.json
+data/pes_kit_notes.json
+.*
+!.gitignore
